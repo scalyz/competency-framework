@@ -1,0 +1,37 @@
+name: "ML/AI Infrastructure Engineer"
+id: role-25
+version: "1.1"
+category: core
+typical_level_range: "L2-L3"
+primary_behaviour: "Builder"
+secondary_behaviour: "Explorer"
+description: >
+  Builds and maintains infrastructure for machine learning and AI
+  workloads. Designs ML pipelines, manages compute for training and
+  inference, and optimizes ML systems. Works with data science teams
+  to enable efficient ML operations.
+domain_requirements:
+  required:
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L2
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L2
+    - domain: "Infrastructure as Code"
+      minimum_level: L2
+    - domain: "Monitoring and Observability"
+      minimum_level: L2
+    - domain: "Containerisation"
+      minimum_level: L2
+    - domain: "Linux Systems Administration"
+      minimum_level: L1
+  recommended:
+    - domain: "Networking and Protocols"
+      minimum_level: L1
+    - domain: "Database Administration"
+      minimum_level: L1
+    - domain: "CI/CD Pipelines"
+      minimum_level: L1
+behaviour_profile:
+  builder: 0.65
+  guardian: 0.15
+  explorer: 0.20

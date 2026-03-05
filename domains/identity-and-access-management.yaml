@@ -1,0 +1,65 @@
+name: "Identity and Access Management"
+id: domain-13
+version: "1.1"
+status: active
+decay_tier: 2
+validity_months: 24
+description: >
+  OIDC, SAML, Vault, AWS IAM, Azure AD, and identity provisioning. Essential
+  for controlling access to systems and data, implementing least-privilege
+  principles, and managing user lifecycle.
+representative_technologies:
+  - OIDC
+  - SAML
+  - Vault
+  - AWS IAM
+  - Azure AD
+proficiency_expectations:
+  L1:
+    summary: "Uses IAM systems with guidance"
+    capabilities:
+      - "Creates users and assigns roles in IAM systems"
+      - "Understands identity federation concepts"
+      - "Configures basic SSO for applications"
+      - "Uses password managers and MFA"
+  L2:
+    summary: "Manages identity and access independently"
+    capabilities:
+      - "Implements OIDC/SAML for application authentication"
+      - "Designs role hierarchies and access policies"
+      - "Manages service accounts and API authentication"
+      - "Configures secrets management with Vault or similar"
+  L3:
+    summary: "Designs complex IAM solutions independently"
+    capabilities:
+      - "Designs multi-tenant IAM architectures"
+      - "Implements attribute-based access control"
+      - "Designs service-to-service authentication flows"
+      - "Implements audit logging and compliance monitoring"
+  L4:
+    summary: "Architects IAM platforms and strategies"
+    capabilities:
+      - "Designs organization-wide identity governance"
+      - "Establishes IAM policies and standards"
+      - "Evaluates and selects IAM platforms"
+      - "Designs identity and secrets management at scale"
+  L5:
+    summary: "Advances IAM practices and tooling"
+    capabilities:
+      - "Contributes to IAM platform or protocol development"
+      - "Designs IAM for extreme-scale organizations"
+      - "Recognized as authority in identity management"
+      - "Publishes or speaks on IAM and access control patterns"
+role_relevance:
+  - role: "Security Engineer"
+    minimum_level: L3
+    requirement: required
+  - role: "Platform Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Senior SRE"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Architect"
+    minimum_level: L2
+    requirement: required

@@ -1,0 +1,43 @@
+name: "FS Payment System SRE"
+id: role-29
+version: "1.1"
+category: financial-services
+typical_level_range: "L3-L4"
+primary_behaviour: "Guardian"
+secondary_behaviour: "Builder"
+description: >
+  Ensures reliability and performance of payment processing systems.
+  Manages payment gateway operations, handles settlement processes, and
+  responds to payment disruptions. Implements monitoring and incident
+  response specific to payment systems while ensuring regulatory compliance.
+domain_requirements:
+  required:
+    - domain: "Payment System Infrastructure"
+      minimum_level: L3
+    - domain: "Monitoring and Observability"
+      minimum_level: L4
+    - domain: "Incident Management"
+      minimum_level: L4
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L4
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L3
+    - domain: "Networking and Protocols"
+      minimum_level: L3
+    - domain: "Database Administration"
+      minimum_level: L3
+    - domain: "Infrastructure as Code"
+      minimum_level: L2
+    - domain: "CI/CD Pipelines"
+      minimum_level: L2
+    - domain: "Chaos Engineering and Resilience"
+      minimum_level: L3
+  recommended:
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L2
+    - domain: "Identity and Access Management"
+      minimum_level: L2
+behaviour_profile:
+  builder: 0.20
+  guardian: 0.70
+  explorer: 0.10

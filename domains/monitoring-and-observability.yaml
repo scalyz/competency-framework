@@ -1,0 +1,65 @@
+name: "Monitoring and Observability"
+id: domain-11
+version: "1.1"
+status: active
+decay_tier: 2
+validity_months: 24
+description: >
+  Prometheus, Grafana, Datadog, ELK, Jaeger, and comprehensive monitoring
+  and observability practices. Essential for understanding system behavior,
+  debugging issues, and maintaining reliability at scale.
+representative_technologies:
+  - Prometheus
+  - Grafana
+  - Datadog
+  - ELK
+  - Jaeger
+proficiency_expectations:
+  L1:
+    summary: "Uses monitoring and observability tools with guidance"
+    capabilities:
+      - "Reads dashboards and understands key metrics"
+      - "Sets up basic alerts and alert notifications"
+      - "Uses logs to understand system behavior"
+      - "Interprets basic distributed traces"
+  L2:
+    summary: "Implements monitoring solutions independently"
+    capabilities:
+      - "Designs Prometheus scrape configs and recording rules"
+      - "Creates Grafana dashboards and alert rules"
+      - "Instruments applications with metrics and logging"
+      - "Configures centralized logging with ELK or similar"
+  L3:
+    summary: "Designs comprehensive observability solutions independently"
+    capabilities:
+      - "Designs metrics architecture and collection strategies"
+      - "Implements advanced alerting with correlation and anomaly detection"
+      - "Instruments distributed tracing across systems"
+      - "Implements cost-optimized observability at scale"
+  L4:
+    summary: "Architects observability platforms and standards"
+    capabilities:
+      - "Designs organization-wide observability strategy"
+      - "Establishes metrics, logging, and tracing standards"
+      - "Evaluates and selects observability tools"
+      - "Defines SLOs, SLIs, and error budgets"
+  L5:
+    summary: "Advances observability practices and tooling"
+    capabilities:
+      - "Contributes to observability tool development"
+      - "Designs observability for extreme-scale systems"
+      - "Recognized as authority in observability practices"
+      - "Publishes or speaks on observability and SRE practices"
+role_relevance:
+  - role: "Senior SRE"
+    minimum_level: L3
+    requirement: required
+  - role: "Platform Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "DevOps Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Engineer"
+    minimum_level: L1
+    requirement: required

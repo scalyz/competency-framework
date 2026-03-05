@@ -1,0 +1,65 @@
+name: "Containerisation"
+id: domain-03
+version: "1.1"
+status: active
+decay_tier: 2
+validity_months: 24
+description: >
+  Docker, containerd, Buildah, Podman, and container image management.
+  Core technology for application packaging, deployment, and the foundation
+  for modern infrastructure practices.
+representative_technologies:
+  - Docker
+  - containerd
+  - Buildah
+  - Podman
+  - OCI
+proficiency_expectations:
+  L1:
+    summary: "Uses container basics with guidance"
+    capabilities:
+      - "Pulls, runs, and manages container images from registries"
+      - "Writes basic Dockerfiles for single-purpose applications"
+      - "Understands container networking and volume concepts"
+      - "Uses container logs and exec to troubleshoot running containers"
+  L2:
+    summary: "Creates and manages containers independently"
+    capabilities:
+      - "Writes optimized Dockerfiles with multi-stage builds"
+      - "Builds and pushes images to container registries"
+      - "Configures container resource limits and health checks"
+      - "Debugs container startup and runtime issues"
+  L3:
+    summary: "Designs container solutions and optimizes images"
+    capabilities:
+      - "Implements image signing and vulnerability scanning in pipelines"
+      - "Optimizes images for size and performance"
+      - "Manages image registries and implements retention policies"
+      - "Understands and implements OCI standards and specifications"
+  L4:
+    summary: "Defines container strategies and tooling"
+    capabilities:
+      - "Designs container image standards and naming conventions"
+      - "Establishes container security policies and compliance requirements"
+      - "Evaluates and selects container runtimes for production use"
+      - "Designs image build pipelines for multiple platforms"
+  L5:
+    summary: "Advances container technology and standards"
+    capabilities:
+      - "Contributes to OCI standards or container runtime development"
+      - "Designs container strategies for extreme-scale deployments"
+      - "Recognized as authority in containerization"
+      - "Publishes on container architecture and best practices"
+role_relevance:
+  - role: "DevOps Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Senior SRE"
+    minimum_level: L2
+    requirement: required
+  - role: "Platform Engineer"
+    minimum_level: L3
+    requirement: required

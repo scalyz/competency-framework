@@ -1,0 +1,65 @@
+name: "Database Administration"
+id: domain-15
+version: "1.1"
+status: active
+decay_tier: 2
+validity_months: 24
+description: >
+  PostgreSQL, MySQL, Redis, DynamoDB, MongoDB, and database management.
+  Essential for managing data persistence, ensuring reliability, and
+  optimizing database performance for applications.
+representative_technologies:
+  - PostgreSQL
+  - MySQL
+  - Redis
+  - DynamoDB
+  - MongoDB
+proficiency_expectations:
+  L1:
+    summary: "Uses databases with guidance"
+    capabilities:
+      - "Creates tables and manages basic schemas"
+      - "Understands relational database concepts"
+      - "Performs basic backups and restores"
+      - "Uses database monitoring tools"
+  L2:
+    summary: "Administers databases independently"
+    capabilities:
+      - "Designs database schemas and indexes"
+      - "Configures replication and failover"
+      - "Manages database security and permissions"
+      - "Tunes queries and monitors performance"
+  L3:
+    summary: "Designs complex database solutions independently"
+    capabilities:
+      - "Designs multi-region database architectures"
+      - "Implements sharding and partitioning strategies"
+      - "Optimizes databases for scale and availability"
+      - "Implements disaster recovery and point-in-time recovery"
+  L4:
+    summary: "Architects database platforms and strategies"
+    capabilities:
+      - "Designs organization-wide database standards"
+      - "Evaluates and selects databases for production use"
+      - "Establishes database governance and compliance"
+      - "Defines database backup and recovery policies"
+  L5:
+    summary: "Advances database technologies and practices"
+    capabilities:
+      - "Contributes to database engine development"
+      - "Designs databases for extreme-scale systems"
+      - "Recognized as authority in database architecture"
+      - "Publishes or speaks on database optimization and design"
+role_relevance:
+  - role: "Database Administrator"
+    minimum_level: L3
+    requirement: required
+  - role: "Senior SRE"
+    minimum_level: L2
+    requirement: required
+  - role: "Platform Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Engineer"
+    minimum_level: L1
+    requirement: required

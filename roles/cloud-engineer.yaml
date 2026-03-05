@@ -1,0 +1,37 @@
+name: "Cloud Engineer"
+id: role-2
+version: "1.1"
+category: core
+typical_level_range: "L2-L3"
+primary_behaviour: "Builder"
+secondary_behaviour: ""
+description: >
+  Designs and implements cloud infrastructure and applications. Manages
+  cloud resources, implements deployment pipelines, and maintains system
+  reliability. Works independently on moderately complex projects and
+  supports junior engineers through code review and mentoring.
+domain_requirements:
+  required:
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L2
+    - domain: "Linux Systems Administration"
+      minimum_level: L2
+    - domain: "CI/CD Pipelines"
+      minimum_level: L2
+    - domain: "Containerisation"
+      minimum_level: L2
+    - domain: "Infrastructure as Code"
+      minimum_level: L2
+    - domain: "Networking and Protocols"
+      minimum_level: L1
+    - domain: "Monitoring and Observability"
+      minimum_level: L1
+  recommended:
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L1
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L1
+behaviour_profile:
+  builder: 0.75
+  guardian: 0.15
+  explorer: 0.10

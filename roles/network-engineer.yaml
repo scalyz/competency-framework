@@ -1,0 +1,33 @@
+name: "Network Engineer"
+id: role-16
+version: "1.1"
+category: core
+typical_level_range: "L2-L3"
+primary_behaviour: "Guardian"
+secondary_behaviour: ""
+description: >
+  Designs and maintains network infrastructure and connectivity. Manages
+  network devices, optimizes network performance, and ensures network
+  security. Works independently on network configurations and supports
+  system reliability initiatives.
+domain_requirements:
+  required:
+    - domain: "Networking and Protocols"
+      minimum_level: L3
+    - domain: "Linux Systems Administration"
+      minimum_level: L1
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L1
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L2
+    - domain: "Identity and Access Management"
+      minimum_level: L1
+  recommended:
+    - domain: "Monitoring and Observability"
+      minimum_level: L1
+    - domain: "Infrastructure as Code"
+      minimum_level: L1
+behaviour_profile:
+  builder: 0.15
+  guardian: 0.80
+  explorer: 0.05

@@ -1,0 +1,39 @@
+name: "Senior FinOps Engineer"
+id: role-24
+version: "1.1"
+category: core
+typical_level_range: "L3-L4"
+primary_behaviour: "Builder"
+secondary_behaviour: "Explorer"
+description: >
+  Leads FinOps transformation and cost optimization strategies. Designs
+  cost management frameworks, drives organizational cost awareness, and
+  establishes financial governance practices. Mentors junior FinOps
+  engineers and influences cloud spend decisions.
+domain_requirements:
+  required:
+    - domain: "Cost Optimization and FinOps"
+      minimum_level: L4
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L3
+    - domain: "Monitoring and Observability"
+      minimum_level: L3
+    - domain: "Infrastructure as Code"
+      minimum_level: L2
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L2
+    - domain: "Containerisation"
+      minimum_level: L2
+    - domain: "CI/CD Pipelines"
+      minimum_level: L1
+  recommended:
+    - domain: "Linux Systems Administration"
+      minimum_level: L2
+    - domain: "Incident Management"
+      minimum_level: L1
+    - domain: "Database Administration"
+      minimum_level: L1
+behaviour_profile:
+  builder: 0.70
+  guardian: 0.10
+  explorer: 0.20

@@ -1,0 +1,66 @@
+name: "Networking and Protocols"
+id: domain-02
+version: "1.1"
+status: active
+decay_tier: 1
+validity_months: 36
+description: >
+  TCP/IP stack, DNS, BGP, TLS 1.3, HTTP/2-3, routing protocols, and network
+  troubleshooting. Essential for designing scalable infrastructure and
+  understanding service communication patterns.
+representative_technologies:
+  - TCP/IP
+  - DNS
+  - BGP
+  - TLS 1.3
+  - "HTTP/2"
+  - "HTTP/3"
+proficiency_expectations:
+  L1:
+    summary: "Understands basic network concepts and troubleshoots with guidance"
+    capabilities:
+      - "Explains OSI model layers and TCP/IP stack basics"
+      - "Uses ping, traceroute, and netstat to diagnose connectivity issues"
+      - "Understands DNS resolution and basic DNS record types"
+      - "Configures static IP addresses and basic network settings"
+  L2:
+    summary: "Administers networks independently for standard configurations"
+    capabilities:
+      - "Configures routing, subnetting, and VLANS for small to medium networks"
+      - "Troubleshoots TCP/IP issues using packet capture tools"
+      - "Understands TLS handshake and certificate management basics"
+      - "Configures DNS servers and resolvers for reliability"
+  L3:
+    summary: "Designs complex network solutions independently"
+    capabilities:
+      - "Designs BGP configurations for multi-datacenter connectivity"
+      - "Implements network segmentation and zero-trust principles"
+      - "Optimizes HTTP/2 and HTTP/3 for performance"
+      - "Performs advanced network performance analysis and troubleshooting"
+  L4:
+    summary: "Architects network infrastructure and standards"
+    capabilities:
+      - "Designs WAN architectures for global-scale operations"
+      - "Establishes network security policies and DDoS mitigation strategies"
+      - "Defines routing policies and BGP optimization strategies"
+      - "Evaluates emerging protocols and technologies for production adoption"
+  L5:
+    summary: "Defines state of practice in networking"
+    capabilities:
+      - "Contributes to protocol development or standards bodies"
+      - "Designs network architectures for extreme-scale environments"
+      - "Recognized as authority in networking and protocol design"
+      - "Publishes or speaks on networking architecture and optimization"
+role_relevance:
+  - role: "Network Engineer"
+    minimum_level: L4
+    requirement: required
+  - role: "Senior SRE"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Architect"
+    minimum_level: L3
+    requirement: required
+  - role: "DevOps Engineer"
+    minimum_level: L1
+    requirement: required

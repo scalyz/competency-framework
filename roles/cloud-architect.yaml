@@ -1,0 +1,45 @@
+name: "Cloud Architect"
+id: role-4
+version: "1.1"
+category: core
+typical_level_range: "L4-L5"
+primary_behaviour: "Explorer"
+secondary_behaviour: "Guardian"
+description: >
+  Designs enterprise-scale cloud solutions and technology strategies.
+  Evaluates emerging technologies, manages architectural governance, and
+  drives cloud transformation initiatives. Influences organizational
+  technology direction and establishes architectural standards.
+domain_requirements:
+  required:
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L4
+    - domain: "Linux Systems Administration"
+      minimum_level: L3
+    - domain: "Networking and Protocols"
+      minimum_level: L3
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L4
+    - domain: "Infrastructure as Code"
+      minimum_level: L3
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L3
+    - domain: "Monitoring and Observability"
+      minimum_level: L3
+    - domain: "Incident Management"
+      minimum_level: L3
+    - domain: "Database Administration"
+      minimum_level: L2
+    - domain: "Identity and Access Management"
+      minimum_level: L3
+  recommended:
+    - domain: "Chaos Engineering and Resilience"
+      minimum_level: L2
+    - domain: "Messaging and Event Streaming"
+      minimum_level: L2
+    - domain: "Cost Optimization and FinOps"
+      minimum_level: L2
+behaviour_profile:
+  builder: 0.20
+  guardian: 0.35
+  explorer: 0.45

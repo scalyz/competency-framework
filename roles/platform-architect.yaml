@@ -1,0 +1,45 @@
+name: "Platform Architect"
+id: role-10
+version: "1.1"
+category: core
+typical_level_range: "L4-L5"
+primary_behaviour: "Explorer"
+secondary_behaviour: "Builder"
+description: >
+  Designs enterprise-wide platform strategies and technology foundations.
+  Evaluates emerging platform technologies, drives organizational platform
+  adoption, and establishes platform engineering best practices. Shapes
+  platform architecture across organizational boundaries.
+domain_requirements:
+  required:
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L4
+    - domain: "Infrastructure as Code"
+      minimum_level: L4
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L4
+    - domain: "CI/CD Pipelines"
+      minimum_level: L3
+    - domain: "Monitoring and Observability"
+      minimum_level: L4
+    - domain: "Linux Systems Administration"
+      minimum_level: L3
+    - domain: "Containerisation"
+      minimum_level: L3
+    - domain: "Networking and Protocols"
+      minimum_level: L3
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L3
+    - domain: "Incident Management"
+      minimum_level: L3
+  recommended:
+    - domain: "Database Administration"
+      minimum_level: L2
+    - domain: "Identity and Access Management"
+      minimum_level: L2
+    - domain: "Chaos Engineering and Resilience"
+      minimum_level: L2
+behaviour_profile:
+  builder: 0.30
+  guardian: 0.25
+  explorer: 0.45

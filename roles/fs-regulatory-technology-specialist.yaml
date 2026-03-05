@@ -1,0 +1,43 @@
+name: "FS Regulatory Technology Specialist"
+id: role-31
+version: "1.1"
+category: financial-services
+typical_level_range: "L3-L4"
+primary_behaviour: "Guardian"
+secondary_behaviour: "Builder"
+description: >
+  Implements regulatory technology solutions and ensures compliance.
+  Manages regulatory reporting systems, implements compliance controls,
+  and maintains audit trails. Works with compliance teams to translate
+  regulatory requirements into technical solutions.
+domain_requirements:
+  required:
+    - domain: "Regulatory Technology Infrastructure"
+      minimum_level: L4
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L4
+    - domain: "Identity and Access Management"
+      minimum_level: L3
+    - domain: "Monitoring and Observability"
+      minimum_level: L3
+    - domain: "Database Administration"
+      minimum_level: L3
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L2
+    - domain: "Infrastructure as Code"
+      minimum_level: L2
+    - domain: "Linux Systems Administration"
+      minimum_level: L2
+    - domain: "Incident Management"
+      minimum_level: L2
+  recommended:
+    - domain: "Networking and Protocols"
+      minimum_level: L2
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L1
+    - domain: "Messaging and Event Streaming"
+      minimum_level: L2
+behaviour_profile:
+  builder: 0.30
+  guardian: 0.65
+  explorer: 0.05

@@ -1,0 +1,65 @@
+name: "GitOps and Source Control"
+id: domain-10
+version: "1.1"
+status: active
+decay_tier: 2
+validity_months: 24
+description: >
+  Git, ArgoCD, Flux, Kustomize, and declarative configuration management.
+  Foundation for collaborative development and automated, auditable infrastructure
+  changes using version control as source of truth.
+representative_technologies:
+  - Git
+  - ArgoCD
+  - Flux
+  - Kustomize
+  - GitHub
+proficiency_expectations:
+  L1:
+    summary: "Uses source control with guidance"
+    capabilities:
+      - "Creates branches, commits, and opens pull requests"
+      - "Understands merge strategies and conflict resolution"
+      - "Follows established branch and commit conventions"
+      - "Reviews simple pull requests and provides feedback"
+  L2:
+    summary: "Manages source control and GitOps independently"
+    capabilities:
+      - "Designs Git workflows and branching strategies"
+      - "Implements GitOps with ArgoCD or Flux for deployments"
+      - "Manages secrets in Git using encrypted storage"
+      - "Uses Kustomize for configuration management"
+  L3:
+    summary: "Designs complex GitOps solutions independently"
+    capabilities:
+      - "Designs multi-cluster GitOps architectures"
+      - "Implements advanced Git workflows with multiple environments"
+      - "Manages policy as code in Git repositories"
+      - "Implements Git-based disaster recovery and infrastructure restoration"
+  L4:
+    summary: "Architects GitOps platforms and standards"
+    capabilities:
+      - "Designs organization-wide GitOps strategies"
+      - "Establishes Git repository governance and naming conventions"
+      - "Evaluates and selects GitOps tools for enterprise"
+      - "Defines pull request review and approval processes"
+  L5:
+    summary: "Advances GitOps and version control practices"
+    capabilities:
+      - "Contributes to GitOps tools or Git platforms"
+      - "Designs GitOps architectures for extreme-scale organizations"
+      - "Recognized as authority in GitOps practices"
+      - "Publishes or speaks on GitOps and infrastructure patterns"
+role_relevance:
+  - role: "DevOps Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Platform Engineer"
+    minimum_level: L3
+    requirement: required
+  - role: "Cloud Engineer"
+    minimum_level: L1
+    requirement: required
+  - role: "Senior SRE"
+    minimum_level: L2
+    requirement: required

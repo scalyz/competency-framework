@@ -1,0 +1,65 @@
+name: "Edge Computing and CDN"
+id: domain-22
+version: "1.1"
+status: active
+decay_tier: 3
+validity_months: 18
+description: >
+  CloudFront, Cloudflare Workers, Fastly, edge computing, and CDN services.
+  Brings computation and content delivery closer to users for reduced latency,
+  improved performance, and enhanced security.
+representative_technologies:
+  - CloudFront
+  - Cloudflare Workers
+  - Fastly
+  - Akamai
+  - Vercel
+proficiency_expectations:
+  L1:
+    summary: "Uses CDN services with guidance"
+    capabilities:
+      - "Configures CDN for content distribution"
+      - "Understands caching policies and TTL"
+      - "Monitors CDN performance and cache hit rates"
+      - "Configures basic CDN security and access controls"
+  L2:
+    summary: "Manages edge and CDN solutions independently"
+    capabilities:
+      - "Designs CDN architectures for global distribution"
+      - "Implements edge computing with Workers or similar"
+      - "Optimizes cache behavior and purging strategies"
+      - "Implements DDoS protection at the edge"
+  L3:
+    summary: "Designs complex edge solutions independently"
+    capabilities:
+      - "Designs multi-region edge computing architectures"
+      - "Implements sophisticated edge computing workloads"
+      - "Optimizes edge for performance and cost"
+      - "Implements edge-based security and compliance controls"
+  L4:
+    summary: "Architects edge platforms and strategies"
+    capabilities:
+      - "Designs organization-wide edge computing strategy"
+      - "Establishes edge computing standards and patterns"
+      - "Evaluates CDN and edge computing platforms"
+      - "Defines edge computing adoption and migration"
+  L5:
+    summary: "Advances edge computing and CDN"
+    capabilities:
+      - "Contributes to edge computing platform development"
+      - "Designs edge architectures for extreme-scale deployments"
+      - "Recognized as authority in edge computing"
+      - "Publishes or speaks on edge computing patterns"
+role_relevance:
+  - role: "Cloud Architect"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Engineer"
+    minimum_level: L1
+    requirement: required
+  - role: "Platform Engineer"
+    minimum_level: L1
+    requirement: optional
+  - role: "Senior SRE"
+    minimum_level: L1
+    requirement: optional

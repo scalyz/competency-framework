@@ -1,0 +1,65 @@
+name: "Messaging and Event Streaming"
+id: domain-16
+version: "1.1"
+status: active
+decay_tier: 2
+validity_months: 24
+description: >
+  Kafka, RabbitMQ, SQS/SNS, Pulsar, and asynchronous messaging patterns.
+  Critical for building loosely-coupled, scalable systems with reliable
+  message delivery and event-driven architectures.
+representative_technologies:
+  - Kafka
+  - RabbitMQ
+  - SQS/SNS
+  - Pulsar
+  - NATS
+proficiency_expectations:
+  L1:
+    summary: "Uses messaging systems with guidance"
+    capabilities:
+      - "Produces and consumes messages from queues"
+      - "Understands publish-subscribe and queue patterns"
+      - "Configures basic message routing"
+      - "Monitors message throughput and latency"
+  L2:
+    summary: "Manages messaging systems independently"
+    capabilities:
+      - "Designs message schemas and protocols"
+      - "Configures topic partitioning and replication"
+      - "Implements message-driven application patterns"
+      - "Manages consumer groups and offsets"
+  L3:
+    summary: "Designs complex messaging solutions independently"
+    capabilities:
+      - "Designs multi-datacenter messaging architectures"
+      - "Implements exactly-once and at-least-once delivery guarantees"
+      - "Implements event sourcing and stream processing"
+      - "Optimizes messaging for throughput and latency"
+  L4:
+    summary: "Architects messaging platforms and strategies"
+    capabilities:
+      - "Designs organization-wide messaging infrastructure"
+      - "Establishes messaging standards and protocols"
+      - "Evaluates and selects messaging systems"
+      - "Defines event schemas and governance"
+  L5:
+    summary: "Advances messaging and event streaming"
+    capabilities:
+      - "Contributes to messaging platform development"
+      - "Designs messaging for extreme-scale systems"
+      - "Recognized as authority in event-driven architecture"
+      - "Publishes or speaks on messaging patterns"
+role_relevance:
+  - role: "Platform Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Senior SRE"
+    minimum_level: L2
+    requirement: required
+  - role: "DevOps Engineer"
+    minimum_level: L1
+    requirement: required
+  - role: "Cloud Engineer"
+    minimum_level: L1
+    requirement: required

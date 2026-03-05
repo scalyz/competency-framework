@@ -1,0 +1,47 @@
+name: "Senior SRE"
+id: role-12
+version: "1.1"
+category: core
+typical_level_range: "L3-L4"
+primary_behaviour: "Guardian"
+secondary_behaviour: "Builder"
+description: >
+  Responsible for the reliability, performance, and operational excellence of
+  production systems. Designs and implements monitoring, alerting, and incident
+  response processes. Leads incident management and post-mortem analysis.
+  Mentors junior SREs and defines operational standards.
+domain_requirements:
+  required:
+    - domain: "Linux Systems Administration"
+      minimum_level: L3
+    - domain: "Networking and Protocols"
+      minimum_level: L3
+    - domain: "Containerisation"
+      minimum_level: L3
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L3
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L3
+    - domain: "Infrastructure as Code"
+      minimum_level: L2
+    - domain: "CI/CD Pipelines"
+      minimum_level: L2
+    - domain: "Monitoring and Observability"
+      minimum_level: L4
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L3
+    - domain: "Identity and Access Management"
+      minimum_level: L2
+    - domain: "Incident Management"
+      minimum_level: L4
+    - domain: "Chaos Engineering and Resilience"
+      minimum_level: L3
+  recommended:
+    - domain: "Database Administration"
+      minimum_level: L2
+    - domain: "Messaging and Event Streaming"
+      minimum_level: L2
+behaviour_profile:
+  builder: 0.25
+  guardian: 0.55
+  explorer: 0.20

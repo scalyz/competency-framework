@@ -1,0 +1,200 @@
+module: financial-services
+version: "1.1"
+description: >
+  Mapping between financial services regulatory requirements and Scalyz
+  competency domains. This alignment enables organisations to demonstrate
+  which technical competencies cover which regulatory obligations.
+
+regulatory_frameworks:
+
+  - name: "DORA (Digital Operational Resilience Act)"
+    jurisdiction: "European Union"
+    effective_date: "2025-01-17"
+    alignments:
+      - article: "Article 5 — ICT risk management framework"
+        description: "Financial entities shall have a sound, comprehensive and well-documented ICT risk management framework"
+        aligned_domains:
+          - domain: "Security Hardening and Compliance"
+            minimum_level: L3
+            rationale: "Risk identification, vulnerability management, and compliance controls"
+          - domain: "Identity and Access Management"
+            minimum_level: L3
+            rationale: "Access control as a core ICT risk management measure"
+          - domain: "Incident Management"
+            minimum_level: L3
+            rationale: "Incident response capability as part of risk management"
+          - domain: "Monitoring and Observability"
+            minimum_level: L3
+            rationale: "Detection and monitoring of ICT risks"
+
+      - article: "Article 6 — ICT systems, protocols and tools"
+        description: "Financial entities shall use and maintain updated ICT systems, protocols and tools"
+        aligned_domains:
+          - domain: "Infrastructure as Code"
+            minimum_level: L3
+            rationale: "Managed, versioned infrastructure ensuring systems are maintained and updated"
+          - domain: "CI/CD Pipelines"
+            minimum_level: L3
+            rationale: "Controlled deployment processes for system updates"
+          - domain: "Container Orchestration (Kubernetes)"
+            minimum_level: L3
+            rationale: "Orchestration of containerised workloads supporting system resilience"
+          - domain: "GitOps and Source Control"
+            minimum_level: L2
+            rationale: "Version control and change management for ICT systems"
+
+      - article: "Article 7 — Identification"
+        description: "Financial entities shall identify, classify and adequately document all ICT-supported business functions"
+        aligned_domains:
+          - domain: "Monitoring and Observability"
+            minimum_level: L3
+            rationale: "Asset discovery, service mapping, and dependency documentation"
+          - domain: "Cloud Computing (primary provider)"
+            minimum_level: L3
+            rationale: "Understanding and documenting cloud-hosted business functions"
+
+      - article: "Article 9 — Protection and prevention"
+        description: "Financial entities shall ensure the protection and prevention of ICT systems"
+        aligned_domains:
+          - domain: "Security Hardening and Compliance"
+            minimum_level: L3
+            rationale: "System hardening, patch management, vulnerability prevention"
+          - domain: "Identity and Access Management"
+            minimum_level: L3
+            rationale: "Authentication, authorisation, least-privilege enforcement"
+          - domain: "Networking and Protocols"
+            minimum_level: L3
+            rationale: "Network segmentation, encryption in transit, firewall management"
+
+      - article: "Article 10 — Detection"
+        description: "Financial entities shall have mechanisms to promptly detect anomalous activities"
+        aligned_domains:
+          - domain: "Monitoring and Observability"
+            minimum_level: L4
+            rationale: "Anomaly detection, alerting, SLI/SLO monitoring"
+          - domain: "Security Hardening and Compliance"
+            minimum_level: L3
+            rationale: "Security event detection and audit logging"
+
+      - article: "Article 11 — Response and recovery"
+        description: "Financial entities shall put in place a comprehensive ICT business continuity policy"
+        aligned_domains:
+          - domain: "Incident Management"
+            minimum_level: L4
+            rationale: "Incident response, escalation, communication during incidents"
+          - domain: "Chaos Engineering and Resilience"
+            minimum_level: L3
+            rationale: "Disaster recovery testing, resilience validation, failover procedures"
+          - domain: "CI/CD Pipelines"
+            minimum_level: L3
+            rationale: "Deployment rollback capability for rapid recovery"
+
+      - article: "Article 13 — Learning and evolving"
+        description: "Financial entities shall gather information on vulnerabilities and incidents and learn from them"
+        aligned_domains:
+          - domain: "Incident Management"
+            minimum_level: L3
+            rationale: "Post-mortem analysis, root cause documentation, lessons learned"
+
+      - article: "Article 28 — General principles of ICT third-party risk management"
+        description: "Financial entities shall manage ICT third-party risk as an integral part of ICT risk"
+        aligned_domains:
+          - domain: "Cloud Computing — AWS"
+            minimum_level: L3
+            rationale: "Cloud provider risk assessment and management"
+          - domain: "Cloud Computing — Azure"
+            minimum_level: L3
+            rationale: "Cloud provider risk assessment and management"
+          - domain: "Cloud Computing — GCP"
+            minimum_level: L3
+            rationale: "Cloud provider risk assessment and management"
+          - domain: "Infrastructure as Code"
+            minimum_level: L3
+            rationale: "Reproducible infrastructure reducing vendor dependency risk"
+
+  - name: "NIS2 (Network and Information Security Directive 2)"
+    jurisdiction: "European Union"
+    effective_date: "2024-10-18"
+    alignments:
+      - article: "Article 21 — Cybersecurity risk-management measures"
+        description: "Essential and important entities shall take appropriate and proportionate measures to manage cybersecurity risks"
+        aligned_domains:
+          - domain: "Security Hardening and Compliance"
+            minimum_level: L3
+            rationale: "Comprehensive security engineering and compliance"
+          - domain: "Identity and Access Management"
+            minimum_level: L3
+            rationale: "Access control policies and enforcement"
+          - domain: "Networking and Protocols"
+            minimum_level: L3
+            rationale: "Network security, segmentation, and encryption"
+          - domain: "Incident Management"
+            minimum_level: L3
+            rationale: "Incident handling and response capability"
+          - domain: "Monitoring and Observability"
+            minimum_level: L3
+            rationale: "Continuous monitoring and threat detection"
+
+      - article: "Article 23 — Reporting obligations"
+        description: "Entities shall notify significant incidents to the competent authority"
+        aligned_domains:
+          - domain: "Incident Management"
+            minimum_level: L3
+            rationale: "Structured incident reporting and communication"
+          - domain: "Monitoring and Observability"
+            minimum_level: L3
+            rationale: "Incident detection and classification capability"
+
+  - name: "PCI-DSS (Payment Card Industry Data Security Standard)"
+    jurisdiction: "Global"
+    version: "4.0"
+    alignments:
+      - article: "Requirement 1 — Install and maintain network security controls"
+        description: "Network security controls to protect cardholder data"
+        aligned_domains:
+          - domain: "Networking and Protocols"
+            minimum_level: L3
+            rationale: "Network architecture, segmentation, and firewall management"
+          - domain: "Security Hardening and Compliance"
+            minimum_level: L3
+            rationale: "Security control implementation and maintenance"
+
+      - article: "Requirement 6 — Develop and maintain secure systems and software"
+        description: "Security vulnerabilities are identified and addressed in system development"
+        aligned_domains:
+          - domain: "CI/CD Pipelines"
+            minimum_level: L3
+            rationale: "Secure development lifecycle, automated security scanning"
+          - domain: "Security Hardening and Compliance"
+            minimum_level: L3
+            rationale: "Vulnerability management and patching"
+          - domain: "API Gateway and Management"
+            minimum_level: L2
+            rationale: "Secure API development and exposure"
+
+      - article: "Requirement 10 — Log and monitor all access to system components and cardholder data"
+        description: "Logging mechanisms and monitoring of access"
+        aligned_domains:
+          - domain: "Monitoring and Observability"
+            minimum_level: L3
+            rationale: "Comprehensive logging, audit trails, and access monitoring"
+
+      - article: "Requirement 11 — Test security of systems and networks regularly"
+        description: "Regular testing of security controls"
+        aligned_domains:
+          - domain: "Chaos Engineering and Resilience"
+            minimum_level: L2
+            rationale: "Security testing, penetration testing, vulnerability scanning"
+          - domain: "Security Hardening and Compliance"
+            minimum_level: L3
+            rationale: "Regular security assessment and compliance validation"
+
+      - article: "Requirement 12 — Support information security with organisational policies"
+        description: "Policies and programmes to support information security"
+        aligned_domains:
+          - domain: "Incident Management"
+            minimum_level: L3
+            rationale: "Incident response plan and security awareness"
+          - domain: "Identity and Access Management"
+            minimum_level: L3
+            rationale: "Access control policies and personnel security"

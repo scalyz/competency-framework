@@ -1,0 +1,65 @@
+name: "Infrastructure as Code"
+id: domain-08
+version: "1.1"
+status: active
+decay_tier: 2
+validity_months: 24
+description: >
+  Terraform, Pulumi, CloudFormation, Ansible, and declarative infrastructure
+  provisioning. Essential for repeatable, versionable, and auditable
+  infrastructure management at scale.
+representative_technologies:
+  - Terraform
+  - Pulumi
+  - CloudFormation
+  - Ansible
+  - "Terraform Cloud"
+proficiency_expectations:
+  L1:
+    summary: "Uses IaC tools with guidance"
+    capabilities:
+      - "Writes basic Terraform configurations for simple resources"
+      - "Understands state management and remote backends"
+      - "Uses variables and outputs in configurations"
+      - "Applies and destroys infrastructure safely with guidance"
+  L2:
+    summary: "Manages infrastructure with IaC independently"
+    capabilities:
+      - "Designs modular Terraform structures with reusable modules"
+      - "Implements state management and locking strategies"
+      - "Uses data sources and dynamic configurations"
+      - "Writes Ansible playbooks for configuration management"
+  L3:
+    summary: "Designs complex IaC solutions independently"
+    capabilities:
+      - "Designs multi-environment Terraform architectures"
+      - "Implements policy as code with Sentinel or OPA"
+      - "Manages Terraform at scale with Terraform Cloud or Atlantis"
+      - "Implements drift detection and automated remediation"
+  L4:
+    summary: "Architects IaC strategies and standards"
+    capabilities:
+      - "Designs organization-wide IaC frameworks and patterns"
+      - "Establishes governance policies for infrastructure changes"
+      - "Evaluates and selects IaC tools for enterprise use"
+      - "Defines standards for code structure and module management"
+  L5:
+    summary: "Advances IaC tooling and practices"
+    capabilities:
+      - "Contributes to Terraform or IaC tool development"
+      - "Designs IaC architectures for extreme-scale environments"
+      - "Recognized as authority in infrastructure as code"
+      - "Publishes or speaks on IaC patterns and practices"
+role_relevance:
+  - role: "DevOps Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Senior SRE"
+    minimum_level: L2
+    requirement: required
+  - role: "Platform Engineer"
+    minimum_level: L3
+    requirement: required

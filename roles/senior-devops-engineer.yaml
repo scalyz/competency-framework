@@ -1,0 +1,43 @@
+name: "Senior DevOps Engineer"
+id: role-7
+version: "1.1"
+category: core
+typical_level_range: "L3-L4"
+primary_behaviour: "Builder"
+secondary_behaviour: "Guardian"
+description: >
+  Leads DevOps transformation and establishes operational standards.
+  Designs resilient deployment architectures, optimizes pipeline efficiency,
+  and drives automation initiatives. Mentors junior engineers and influences
+  organizational deployment practices.
+domain_requirements:
+  required:
+    - domain: "CI/CD Pipelines"
+      minimum_level: L3
+    - domain: "Linux Systems Administration"
+      minimum_level: L3
+    - domain: "Infrastructure as Code"
+      minimum_level: L3
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L3
+    - domain: "Containerisation"
+      minimum_level: L3
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L2
+    - domain: "Monitoring and Observability"
+      minimum_level: L3
+    - domain: "Networking and Protocols"
+      minimum_level: L2
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L3
+    - domain: "Incident Management"
+      minimum_level: L2
+    - domain: "Database Administration"
+      minimum_level: L2
+  recommended:
+    - domain: "Chaos Engineering and Resilience"
+      minimum_level: L2
+behaviour_profile:
+  builder: 0.68
+  guardian: 0.22
+  explorer: 0.10

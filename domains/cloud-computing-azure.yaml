@@ -1,0 +1,66 @@
+name: "Cloud Computing - Azure"
+id: domain-06
+version: "1.1"
+status: active
+decay_tier: 3
+validity_months: 18
+description: >
+  AKS, Azure AD, VNets, Azure Policy, Azure SQL, and Microsoft Azure services.
+  Enterprise-focused cloud platform with strong hybrid capabilities and
+  Azure DevOps tooling integration.
+representative_technologies:
+  - AKS
+  - Azure AD
+  - VNets
+  - Azure Policy
+  - Azure SQL
+  - App Service
+proficiency_expectations:
+  L1:
+    summary: "Uses Azure services with guidance"
+    capabilities:
+      - "Creates and manages virtual machines and scale sets"
+      - "Configures VNets, subnets, and network security groups"
+      - "Creates and manages storage accounts and blobs"
+      - "Understands Azure AD and basic identity management"
+  L2:
+    summary: "Manages Azure infrastructure independently"
+    capabilities:
+      - "Designs VNet topologies with multi-region deployments"
+      - "Implements Azure AD identity and access management"
+      - "Deploys applications using AKS"
+      - "Configures Azure SQL Database and managed databases"
+  L3:
+    summary: "Designs complex Azure solutions independently"
+    capabilities:
+      - "Designs multi-region Azure architectures with failover"
+      - "Implements Azure Policy for governance and compliance"
+      - "Optimizes Azure Cosmos DB and other NoSQL databases"
+      - "Implements advanced security with Azure Firewall and DDoS Protection"
+  L4:
+    summary: "Architects Azure platforms and standards"
+    capabilities:
+      - "Designs Azure landing zones and subscription strategies"
+      - "Establishes Azure governance frameworks and cost controls"
+      - "Evaluates Azure services for enterprise adoption"
+      - "Defines Azure architecture standards across the organization"
+  L5:
+    summary: "Advances Azure infrastructure practices"
+    capabilities:
+      - "Contributes to Azure service development or tooling projects"
+      - "Designs Azure architectures for extreme-scale deployments"
+      - "Recognized as authority in Azure architecture"
+      - "Publishes or speaks on Azure enterprise patterns"
+role_relevance:
+  - role: "Cloud Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Architect"
+    minimum_level: L4
+    requirement: required
+  - role: "Senior SRE"
+    minimum_level: L2
+    requirement: required
+  - role: "Platform Engineer"
+    minimum_level: L2
+    requirement: required

@@ -1,0 +1,35 @@
+name: "Platform Engineer"
+id: role-8
+version: "1.1"
+category: core
+typical_level_range: "L2-L3"
+primary_behaviour: "Builder"
+secondary_behaviour: ""
+description: >
+  Builds and maintains internal developer platforms. Creates abstractions
+  that improve developer productivity, manages platform components, and
+  documents platform capabilities. Works collaboratively with development
+  teams to understand and address platform needs.
+domain_requirements:
+  required:
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L2
+    - domain: "Infrastructure as Code"
+      minimum_level: L2
+    - domain: "CI/CD Pipelines"
+      minimum_level: L2
+    - domain: "Monitoring and Observability"
+      minimum_level: L2
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L2
+    - domain: "Linux Systems Administration"
+      minimum_level: L1
+  recommended:
+    - domain: "Containerisation"
+      minimum_level: L2
+    - domain: "Networking and Protocols"
+      minimum_level: L1
+behaviour_profile:
+  builder: 0.80
+  guardian: 0.10
+  explorer: 0.10

@@ -1,0 +1,65 @@
+name: "Chaos Engineering and Resilience"
+id: domain-20
+version: "1.1"
+status: active
+decay_tier: 2
+validity_months: 24
+description: >
+  Chaos Monkey, Litmus, Gremlin, Toxiproxy, and resilience testing practices.
+  Proactive approach to discovering and fixing failures before they impact
+  users by deliberately injecting faults into systems.
+representative_technologies:
+  - Chaos Monkey
+  - Litmus
+  - Gremlin
+  - Toxiproxy
+  - PowerfulSeal
+proficiency_expectations:
+  L1:
+    summary: "Understands chaos engineering with guidance"
+    capabilities:
+      - "Understands chaos engineering concepts and benefits"
+      - "Participates in chaos engineering experiments"
+      - "Identifies potential failure modes in systems"
+      - "Follows chaos experiment runbooks"
+  L2:
+    summary: "Designs and runs chaos experiments independently"
+    capabilities:
+      - "Designs chaos experiments for applications"
+      - "Implements fault injection in development and staging"
+      - "Measures system resilience and recovery"
+      - "Documents chaos experiment results and learnings"
+  L3:
+    summary: "Designs comprehensive resilience strategies independently"
+    capabilities:
+      - "Designs chaos engineering programs for organizations"
+      - "Implements game days and failure scenario testing"
+      - "Designs systems for chaos resilience"
+      - "Implements automated resilience testing in pipelines"
+  L4:
+    summary: "Architects resilience strategies and programs"
+    capabilities:
+      - "Designs organization-wide resilience testing framework"
+      - "Establishes chaos engineering standards and processes"
+      - "Evaluates chaos engineering tools and platforms"
+      - "Defines resilience targets and success metrics"
+  L5:
+    summary: "Advances chaos engineering practices"
+    capabilities:
+      - "Contributes to chaos engineering tool development"
+      - "Designs resilience strategies for extreme-scale systems"
+      - "Recognized as authority in chaos engineering"
+      - "Publishes or speaks on resilience testing"
+role_relevance:
+  - role: "Senior SRE"
+    minimum_level: L2
+    requirement: required
+  - role: "Platform Engineer"
+    minimum_level: L2
+    requirement: optional
+  - role: "DevOps Engineer"
+    minimum_level: L1
+    requirement: optional
+  - role: "Cloud Architect"
+    minimum_level: L1
+    requirement: required

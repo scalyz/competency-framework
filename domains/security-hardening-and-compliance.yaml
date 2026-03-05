@@ -1,0 +1,65 @@
+name: "Security Hardening and Compliance"
+id: domain-12
+version: "1.1"
+status: active
+decay_tier: 2
+validity_months: 24
+description: >
+  CIS Benchmarks, Falco, OPA, Trivy, vulnerability scanning, and security
+  hardening practices. Critical for protecting systems, applications, and data
+  against threats and meeting compliance requirements.
+representative_technologies:
+  - CIS Benchmarks
+  - Falco
+  - OPA
+  - Trivy
+  - Vault
+proficiency_expectations:
+  L1:
+    summary: "Applies basic security practices with guidance"
+    capabilities:
+      - "Follows security checklists and hardening guidelines"
+      - "Runs vulnerability scans and interprets results"
+      - "Applies security patches and updates"
+      - "Understands basic threat models and security controls"
+  L2:
+    summary: "Implements security controls independently"
+    capabilities:
+      - "Implements CIS Benchmarks for systems and applications"
+      - "Configures secrets management and rotation"
+      - "Implements container image scanning in pipelines"
+      - "Configures network policies and firewall rules"
+  L3:
+    summary: "Designs comprehensive security solutions independently"
+    capabilities:
+      - "Implements policy as code with OPA for infrastructure"
+      - "Designs defense-in-depth security architectures"
+      - "Implements runtime security monitoring with Falco"
+      - "Conducts threat modeling and security architecture reviews"
+  L4:
+    summary: "Architects security strategies and compliance"
+    capabilities:
+      - "Designs organization-wide security frameworks"
+      - "Establishes compliance standards and audit processes"
+      - "Evaluates security tools for enterprise adoption"
+      - "Defines security policies and governance structures"
+  L5:
+    summary: "Advances security practices and standards"
+    capabilities:
+      - "Contributes to security standards or tool development"
+      - "Designs security architectures for extreme-scale systems"
+      - "Recognized as authority in infrastructure security"
+      - "Publishes or speaks on security and compliance practices"
+role_relevance:
+  - role: "Senior SRE"
+    minimum_level: L2
+    requirement: required
+  - role: "Security Engineer"
+    minimum_level: L3
+    requirement: required
+  - role: "Platform Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Architect"
+    minimum_level: L2
+    requirement: required

@@ -1,0 +1,66 @@
+name: "Cloud Computing - AWS"
+id: domain-05
+version: "1.1"
+status: active
+decay_tier: 3
+validity_months: 18
+description: >
+  EC2, EKS, VPC, IAM, S3, Lambda, and AWS services ecosystem. The largest
+  public cloud provider with extensive service offerings for compute, storage,
+  networking, and application deployment.
+representative_technologies:
+  - EC2
+  - EKS
+  - VPC
+  - IAM
+  - S3
+  - Lambda
+proficiency_expectations:
+  L1:
+    summary: "Uses AWS services with guidance"
+    capabilities:
+      - "Launches and manages EC2 instances and security groups"
+      - "Creates and manages S3 buckets and object storage"
+      - "Understands VPC networking and subnets"
+      - "Uses AWS IAM for basic access control"
+  L2:
+    summary: "Manages AWS infrastructure independently"
+    capabilities:
+      - "Designs and implements VPC architectures with multi-AZ deployments"
+      - "Implements IAM policies and roles for least-privilege access"
+      - "Deploys applications using EKS or EC2 with auto-scaling"
+      - "Configures RDS, DynamoDB, and other managed services"
+  L3:
+    summary: "Designs complex AWS solutions independently"
+    capabilities:
+      - "Designs multi-region AWS architectures with disaster recovery"
+      - "Implements advanced networking with VPC peering and Transit Gateway"
+      - "Optimizes Lambda for scale and cost efficiency"
+      - "Implements AWS security best practices and compliance controls"
+  L4:
+    summary: "Architects AWS platforms and standards"
+    capabilities:
+      - "Designs AWS landing zones and multi-account strategies"
+      - "Establishes AWS security and governance frameworks"
+      - "Evaluates AWS services for production adoption"
+      - "Defines AWS usage standards and cost optimization strategies"
+  L5:
+    summary: "Advances AWS infrastructure practices"
+    capabilities:
+      - "Contributes to AWS service development or open-source projects"
+      - "Designs AWS architectures for extreme-scale deployments"
+      - "Recognized as authority in AWS architecture"
+      - "Publishes or speaks on AWS patterns and best practices"
+role_relevance:
+  - role: "Cloud Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Architect"
+    minimum_level: L4
+    requirement: required
+  - role: "Senior SRE"
+    minimum_level: L2
+    requirement: required
+  - role: "DevOps Engineer"
+    minimum_level: L2
+    requirement: required

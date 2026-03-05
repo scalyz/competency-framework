@@ -1,0 +1,39 @@
+name: "Senior Infrastructure Engineer"
+id: role-15
+version: "1.1"
+category: core
+typical_level_range: "L3-L4"
+primary_behaviour: "Builder"
+secondary_behaviour: "Guardian"
+description: >
+  Designs infrastructure solutions and establishes infrastructure standards.
+  Leads infrastructure modernization initiatives, optimizes resource usage,
+  and ensures compliance and security. Mentors junior engineers and drives
+  infrastructure improvements.
+domain_requirements:
+  required:
+    - domain: "Linux Systems Administration"
+      minimum_level: L3
+    - domain: "Infrastructure as Code"
+      minimum_level: L3
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L3
+    - domain: "Networking and Protocols"
+      minimum_level: L3
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L2
+    - domain: "Monitoring and Observability"
+      minimum_level: L2
+    - domain: "Containerisation"
+      minimum_level: L2
+  recommended:
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L1
+    - domain: "Database Administration"
+      minimum_level: L1
+    - domain: "Incident Management"
+      minimum_level: L1
+behaviour_profile:
+  builder: 0.70
+  guardian: 0.22
+  explorer: 0.08

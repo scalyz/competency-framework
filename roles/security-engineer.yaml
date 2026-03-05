@@ -1,0 +1,35 @@
+name: "Security Engineer"
+id: role-18
+version: "1.1"
+category: core
+typical_level_range: "L2-L3"
+primary_behaviour: "Guardian"
+secondary_behaviour: ""
+description: >
+  Implements and maintains security controls and practices. Performs
+  security assessments, hardenes systems, and responds to security
+  incidents. Works collaboratively to integrate security into development
+  and operational processes.
+domain_requirements:
+  required:
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L3
+    - domain: "Linux Systems Administration"
+      minimum_level: L2
+    - domain: "Identity and Access Management"
+      minimum_level: L2
+    - domain: "Networking and Protocols"
+      minimum_level: L2
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L1
+  recommended:
+    - domain: "Incident Management"
+      minimum_level: L2
+    - domain: "Infrastructure as Code"
+      minimum_level: L1
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L1
+behaviour_profile:
+  builder: 0.25
+  guardian: 0.70
+  explorer: 0.05

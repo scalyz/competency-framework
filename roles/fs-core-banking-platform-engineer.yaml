@@ -1,0 +1,43 @@
+name: "FS Core Banking Platform Engineer"
+id: role-28
+version: "1.1"
+category: financial-services
+typical_level_range: "L3-L4"
+primary_behaviour: "Builder"
+secondary_behaviour: "Guardian"
+description: >
+  Builds and maintains core banking platform infrastructure. Designs
+  payment processing systems, manages transaction ledgers, and ensures
+  data consistency. Ensures compliance with financial regulations and
+  implements security controls specific to banking systems.
+domain_requirements:
+  required:
+    - domain: "Core Banking Platform Engineering"
+      minimum_level: L3
+    - domain: "Database Administration"
+      minimum_level: L3
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L3
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L4
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L2
+    - domain: "Infrastructure as Code"
+      minimum_level: L2
+    - domain: "Monitoring and Observability"
+      minimum_level: L3
+    - domain: "Messaging and Event Streaming"
+      minimum_level: L2
+    - domain: "Incident Management"
+      minimum_level: L3
+  recommended:
+    - domain: "Identity and Access Management"
+      minimum_level: L3
+    - domain: "Networking and Protocols"
+      minimum_level: L2
+    - domain: "Chaos Engineering and Resilience"
+      minimum_level: L2
+behaviour_profile:
+  builder: 0.60
+  guardian: 0.35
+  explorer: 0.05

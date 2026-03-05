@@ -1,0 +1,37 @@
+name: "DevOps Engineer"
+id: role-6
+version: "1.1"
+category: core
+typical_level_range: "L2-L3"
+primary_behaviour: "Builder"
+secondary_behaviour: ""
+description: >
+  Designs and implements deployment pipelines and operational automation.
+  Manages infrastructure, monitors system health, and improves deployment
+  processes. Works independently on operational challenges and collaborates
+  with development teams to enable continuous delivery.
+domain_requirements:
+  required:
+    - domain: "CI/CD Pipelines"
+      minimum_level: L2
+    - domain: "Linux Systems Administration"
+      minimum_level: L2
+    - domain: "Infrastructure as Code"
+      minimum_level: L2
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L2
+    - domain: "Containerisation"
+      minimum_level: L2
+    - domain: "Monitoring and Observability"
+      minimum_level: L2
+    - domain: "Networking and Protocols"
+      minimum_level: L1
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L1
+  recommended:
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L1
+behaviour_profile:
+  builder: 0.78
+  guardian: 0.12
+  explorer: 0.10

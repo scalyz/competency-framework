@@ -1,0 +1,65 @@
+name: "API Gateway and Management"
+id: domain-18
+version: "1.1"
+status: active
+decay_tier: 2
+validity_months: 24
+description: >
+  Kong, AWS API Gateway, Apigee, and API management platforms. Essential
+  for exposing, securing, versioning, and monitoring APIs; managing rate
+  limiting and authentication across service boundaries.
+representative_technologies:
+  - Kong
+  - AWS API Gateway
+  - Apigee
+  - Tyk
+  - Ambassador
+proficiency_expectations:
+  L1:
+    summary: "Uses API gateways with guidance"
+    capabilities:
+      - "Configures basic routing and endpoints"
+      - "Understands rate limiting and throttling concepts"
+      - "Applies basic authentication to APIs"
+      - "Monitors API traffic and usage"
+  L2:
+    summary: "Manages API gateways independently"
+    capabilities:
+      - "Designs API gateway architectures"
+      - "Configures authentication and authorization"
+      - "Implements rate limiting and quota management"
+      - "Manages API versioning and deprecation"
+  L3:
+    summary: "Designs complex API solutions independently"
+    capabilities:
+      - "Designs multi-region API gateway deployments"
+      - "Implements advanced routing and traffic management"
+      - "Implements API analytics and monetization features"
+      - "Implements API security policies and compliance"
+  L4:
+    summary: "Architects API platforms and strategies"
+    capabilities:
+      - "Designs organization-wide API management strategy"
+      - "Establishes API standards and governance"
+      - "Evaluates and selects API management platforms"
+      - "Defines API versioning and lifecycle policies"
+  L5:
+    summary: "Advances API management and gateway"
+    capabilities:
+      - "Contributes to API gateway or management tool development"
+      - "Designs API platforms for extreme-scale organizations"
+      - "Recognized as authority in API architecture"
+      - "Publishes or speaks on API management practices"
+role_relevance:
+  - role: "Platform Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Senior SRE"
+    minimum_level: L1
+    requirement: required
+  - role: "Cloud Architect"
+    minimum_level: L2
+    requirement: required

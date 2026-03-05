@@ -1,0 +1,49 @@
+name: "Principal SRE"
+id: role-13
+version: "1.1"
+category: core
+typical_level_range: "L4-L5"
+primary_behaviour: "Guardian"
+secondary_behaviour: "Explorer"
+description: >
+  Sets organizational reliability standards and drives SRE culture. Designs
+  resilience strategies at scale, establishes incident management practices,
+  and influences reliability across the organization. Leads SRE teams and
+  shapes reliability engineering vision.
+domain_requirements:
+  required:
+    - domain: "Linux Systems Administration"
+      minimum_level: L4
+    - domain: "Networking and Protocols"
+      minimum_level: L4
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L4
+    - domain: "Monitoring and Observability"
+      minimum_level: L4
+    - domain: "Incident Management"
+      minimum_level: L4
+    - domain: "Chaos Engineering and Resilience"
+      minimum_level: L4
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L4
+    - domain: "Infrastructure as Code"
+      minimum_level: L3
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L4
+    - domain: "Database Administration"
+      minimum_level: L3
+    - domain: "Identity and Access Management"
+      minimum_level: L3
+    - domain: "CI/CD Pipelines"
+      minimum_level: L3
+  recommended:
+    - domain: "Messaging and Event Streaming"
+      minimum_level: L3
+    - domain: "Containerisation"
+      minimum_level: L3
+    - domain: "Cost Optimization and FinOps"
+      minimum_level: L2
+behaviour_profile:
+  builder: 0.20
+  guardian: 0.60
+  explorer: 0.20

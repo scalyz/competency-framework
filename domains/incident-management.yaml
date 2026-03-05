@@ -1,0 +1,65 @@
+name: "Incident Management"
+id: domain-14
+version: "1.1"
+status: active
+decay_tier: 1
+validity_months: 36
+description: >
+  PagerDuty, Opsgenie, post-mortem frameworks, incident response procedures,
+  and on-call management. Core competency for responding to outages, managing
+  escalations, and learning from failures.
+representative_technologies:
+  - PagerDuty
+  - Opsgenie
+  - Incident.io
+  - Statuspage
+  - Runbooks
+proficiency_expectations:
+  L1:
+    summary: "Participates in incident response with guidance"
+    capabilities:
+      - "Follows runbooks and documented incident procedures"
+      - "Participates in incident bridges and updates status page"
+      - "Escalates issues appropriately"
+      - "Documents incident timeline and actions taken"
+  L2:
+    summary: "Manages incidents independently"
+    capabilities:
+      - "Declares and manages incident response"
+      - "Creates runbooks for common incidents"
+      - "Uses on-call tools for escalation and communication"
+      - "Conducts post-mortems and identifies action items"
+  L3:
+    summary: "Leads complex incidents and improves processes"
+    capabilities:
+      - "Leads incident response for critical outages"
+      - "Designs incident response procedures and playbooks"
+      - "Implements blameless post-mortem culture"
+      - "Analyzes incident patterns and drives preventive improvements"
+  L4:
+    summary: "Designs incident management strategies"
+    capabilities:
+      - "Designs organization-wide incident response framework"
+      - "Establishes on-call rotations and escalation policies"
+      - "Evaluates and selects incident management tools"
+      - "Defines incident severity levels and SLAs"
+  L5:
+    summary: "Advances incident management practices"
+    capabilities:
+      - "Contributes to incident management tool development"
+      - "Designs incident management for extreme-scale systems"
+      - "Recognized as authority in incident response"
+      - "Publishes or speaks on incident management practices"
+role_relevance:
+  - role: "Senior SRE"
+    minimum_level: L3
+    requirement: required
+  - role: "DevOps Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Platform Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "On-Call Engineer"
+    minimum_level: L2
+    requirement: required

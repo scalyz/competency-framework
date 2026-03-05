@@ -1,0 +1,42 @@
+name: "Senior ML/AI Infrastructure Engineer"
+id: role-26
+version: "1.1"
+category: core
+typical_level_range: "L3-L4"
+primary_behaviour: "Builder"
+secondary_behaviour: "Explorer"
+description: >
+  Architects ML/AI infrastructure and platforms. Designs scalable ML
+  systems, optimizes ML workflows, and establishes ML engineering standards.
+  Leads ML infrastructure initiatives and mentors junior engineers.
+domain_requirements:
+  required:
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L3
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L3
+    - domain: "Infrastructure as Code"
+      minimum_level: L3
+    - domain: "Monitoring and Observability"
+      minimum_level: L3
+    - domain: "Containerisation"
+      minimum_level: L3
+    - domain: "Linux Systems Administration"
+      minimum_level: L2
+    - domain: "Networking and Protocols"
+      minimum_level: L2
+    - domain: "Database Administration"
+      minimum_level: L2
+    - domain: "CI/CD Pipelines"
+      minimum_level: L2
+  recommended:
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L1
+    - domain: "Cost Optimization and FinOps"
+      minimum_level: L1
+    - domain: "Incident Management"
+      minimum_level: L1
+behaviour_profile:
+  builder: 0.60
+  guardian: 0.15
+  explorer: 0.25

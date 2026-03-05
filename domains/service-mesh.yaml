@@ -1,0 +1,65 @@
+name: "Service Mesh"
+id: domain-17
+version: "1.1"
+status: active
+decay_tier: 2
+validity_months: 24
+description: >
+  Istio, Linkerd, Consul Connect, and service mesh patterns. Advanced
+  networking layer for managing service-to-service communication, observability,
+  security, and resilience in microservices architectures.
+representative_technologies:
+  - Istio
+  - Linkerd
+  - Consul Connect
+  - Envoy
+  - Kuma
+proficiency_expectations:
+  L1:
+    summary: "Uses service mesh with guidance"
+    capabilities:
+      - "Understands service mesh concepts and benefits"
+      - "Configures basic VirtualServices and DestinationRules"
+      - "Monitors service mesh metrics and traces"
+      - "Applies simple traffic policies"
+  L2:
+    summary: "Manages service mesh independently"
+    capabilities:
+      - "Designs and deploys service mesh in Kubernetes"
+      - "Implements traffic management and routing policies"
+      - "Configures mutual TLS and security policies"
+      - "Implements retry, timeout, and circuit breaker patterns"
+  L3:
+    summary: "Designs complex service mesh solutions independently"
+    capabilities:
+      - "Designs multi-cluster service mesh architectures"
+      - "Implements advanced traffic management and canary deployments"
+      - "Implements service-to-service authorization policies"
+      - "Optimizes service mesh performance and cost"
+  L4:
+    summary: "Architects service mesh platforms and strategies"
+    capabilities:
+      - "Designs organization-wide service mesh standards"
+      - "Establishes service mesh governance and policies"
+      - "Evaluates and selects service meshes for production"
+      - "Defines service mesh adoption and migration strategies"
+  L5:
+    summary: "Advances service mesh technology"
+    capabilities:
+      - "Contributes to service mesh or Envoy development"
+      - "Designs service meshes for extreme-scale deployments"
+      - "Recognized as authority in service mesh architecture"
+      - "Publishes or speaks on service mesh patterns"
+role_relevance:
+  - role: "Platform Engineer"
+    minimum_level: L3
+    requirement: required
+  - role: "Senior SRE"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Architect"
+    minimum_level: L2
+    requirement: required
+  - role: "DevOps Engineer"
+    minimum_level: L2
+    requirement: optional

@@ -1,0 +1,68 @@
+name: "Linux Systems Administration"
+id: domain-01
+version: "1.1"
+status: active
+decay_tier: 1
+validity_months: 36
+description: >
+  Kernel, process management, filesystems, networking stack, package management,
+  systemd, security hardening. The foundational domain for virtually all
+  infrastructure engineering roles.
+representative_technologies:
+  - RHEL
+  - Ubuntu
+  - systemd
+  - cgroups
+  - SELinux
+proficiency_expectations:
+  L1:
+    summary: "Performs basic administration tasks with guidance"
+    capabilities:
+      - "Navigates the filesystem and manages files using standard utilities"
+      - "Uses package managers to install and remove software"
+      - "Reads logs using journalctl and understands log rotation"
+      - "Follows documented procedures for common administrative tasks"
+  L2:
+    summary: "Administers systems independently for standard operations"
+    capabilities:
+      - "Configures services using systemd unit files and service management"
+      - "Manages users, groups, permissions, and sudo access controls"
+      - "Troubleshoots common service failures and startup issues"
+      - "Applies security updates and implements basic hardening practices"
+  L3:
+    summary: "Handles complex system issues independently"
+    capabilities:
+      - "Diagnoses performance issues using perf, systemstat, and kernel metrics"
+      - "Configures advanced networking including bonding, bridges, and firewall rules"
+      - "Automates system configuration and provisioning at scale"
+      - "Implements security hardening beyond baseline including AppArmor/SELinux"
+  L4:
+    summary: "Designs system architectures and standards"
+    capabilities:
+      - "Designs and maintains base OS images with configuration management"
+      - "Architects system-level security policies for the organization"
+      - "Defines and enforces Linux administration standards across teams"
+      - "Evaluates and selects distributions and kernel versions for production"
+  L5:
+    summary: "Defines state of practice in systems engineering"
+    capabilities:
+      - "Contributes to Linux kernel or distribution development"
+      - "Designs system architectures for extreme-scale environments"
+      - "Recognized as authority in Linux systems engineering"
+      - "Publishes papers or speaks at conferences on systems engineering"
+role_relevance:
+  - role: "Senior SRE"
+    minimum_level: L3
+    requirement: required
+  - role: "Cloud Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Architect"
+    minimum_level: L3
+    requirement: required
+  - role: "Systems Engineer"
+    minimum_level: L3
+    requirement: required
+  - role: "DevOps Engineer"
+    minimum_level: L2
+    requirement: required

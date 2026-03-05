@@ -1,0 +1,179 @@
+module: financial-services
+version: "1.1"
+description: >
+  Industry-specific competency domains for Financial Services. These domains
+  extend the core 23-domain catalogue with technology areas that are specific
+  to banking, insurance, capital markets, and payments infrastructure.
+
+domains:
+
+  - name: "Core Banking Platform Engineering"
+    id: fs-domain-01
+    status: active
+    decay_tier: 2
+    validity_months: 24
+    description: >
+      Engineering and operation of core banking platforms, including mainframe-to-cloud
+      migration, payment processing infrastructure, account management systems,
+      transaction processing engines, and the integration layers that connect
+      modern cloud infrastructure with legacy core banking systems. This domain
+      covers both the technical capability to operate these systems and the
+      understanding of banking-specific constraints: transaction atomicity,
+      regulatory reporting requirements, settlement cycles, and the operational
+      risk implications of core banking system failures.
+    representative_technologies:
+      - Temenos T24/Transact
+      - Finastra
+      - Thought Machine Vault
+      - IBM z/OS (migration context)
+      - SWIFT messaging
+      - ISO 20022
+    proficiency_expectations:
+      L1:
+        summary: "Understands core banking concepts and can perform guided operational tasks"
+        capabilities:
+          - "Describes the basic architecture of a core banking platform"
+          - "Performs routine operational tasks with supervision"
+          - "Understands the concept of transaction atomicity in banking context"
+          - "Follows incident escalation procedures for core banking issues"
+      L2:
+        summary: "Operates core banking infrastructure independently for standard tasks"
+        capabilities:
+          - "Manages deployment processes for core banking components"
+          - "Monitors core banking system health and responds to standard alerts"
+          - "Understands settlement cycles and their infrastructure implications"
+          - "Troubleshoots common integration issues between banking systems"
+      L3:
+        summary: "Handles complex core banking infrastructure issues independently"
+        capabilities:
+          - "Diagnoses complex transaction processing failures"
+          - "Manages core banking platform upgrades and migrations"
+          - "Designs integration patterns between core banking and cloud services"
+          - "Implements disaster recovery procedures for banking platforms"
+      L4:
+        summary: "Designs core banking infrastructure architecture"
+        capabilities:
+          - "Architects mainframe-to-cloud migration strategies for banking platforms"
+          - "Designs high-availability payment processing infrastructure"
+          - "Defines core banking platform standards for the organisation"
+          - "Evaluates and selects core banking technology platforms"
+      L5:
+        summary: "Defines state of practice in core banking platform engineering"
+        capabilities:
+          - "Leads industry-level modernisation of core banking infrastructure"
+          - "Designs next-generation core banking architectures"
+          - "Recognised as authority in banking platform engineering"
+          - "Advises regulators on core banking technology standards"
+
+  - name: "Regulatory Technology Infrastructure"
+    id: fs-domain-02
+    status: active
+    decay_tier: 2
+    validity_months: 24
+    description: >
+      Engineering and operation of technology infrastructure that supports
+      regulatory compliance in financial services. This includes regulatory
+      reporting pipelines, compliance monitoring systems, KYC/AML processing
+      infrastructure, transaction surveillance systems, and the data
+      architecture that underpins regulatory submissions. The domain covers
+      both the technical capability to build and operate these systems and
+      the understanding of regulatory data requirements, submission timelines,
+      and the consequences of reporting failures.
+    representative_technologies:
+      - XBRL reporting engines
+      - AML/KYC platforms
+      - Regulatory data warehouses
+      - Transaction monitoring systems
+      - Compliance workflow engines
+    proficiency_expectations:
+      L1:
+        summary: "Understands regulatory technology concepts and assists with operational tasks"
+        capabilities:
+          - "Describes the purpose of key regulatory reporting systems"
+          - "Performs routine data validation tasks under guidance"
+          - "Understands basic regulatory submission timelines"
+          - "Follows procedures for regulatory data handling"
+      L2:
+        summary: "Operates regulatory technology infrastructure independently"
+        capabilities:
+          - "Manages regulatory reporting pipeline executions"
+          - "Monitors data quality in regulatory data feeds"
+          - "Troubleshoots common regulatory reporting failures"
+          - "Maintains regulatory data infrastructure components"
+      L3:
+        summary: "Handles complex regulatory technology challenges independently"
+        capabilities:
+          - "Designs and implements regulatory reporting pipelines"
+          - "Diagnoses data quality issues across regulatory data chains"
+          - "Implements compliance monitoring alerting and automation"
+          - "Manages regulatory reporting system upgrades and migrations"
+      L4:
+        summary: "Designs regulatory technology architecture"
+        capabilities:
+          - "Architects enterprise-wide regulatory data platforms"
+          - "Designs automated compliance monitoring frameworks"
+          - "Defines data governance standards for regulatory reporting"
+          - "Evaluates and integrates regulatory technology solutions"
+      L5:
+        summary: "Defines state of practice in regulatory technology"
+        capabilities:
+          - "Shapes industry standards for regulatory technology infrastructure"
+          - "Designs next-generation compliance automation architectures"
+          - "Advises on regulatory technology strategy at the board level"
+          - "Recognised as authority in regulatory technology engineering"
+
+  - name: "Trading System Reliability"
+    id: fs-domain-03
+    status: active
+    decay_tier: 3
+    validity_months: 18
+    description: >
+      Engineering and operation of trading system infrastructure with emphasis
+      on ultra-low latency requirements, market data processing, order management
+      systems, and the specific reliability challenges of financial trading
+      environments. This domain covers performance engineering for trading
+      systems, market data feed infrastructure, exchange connectivity, and
+      the operational discipline required to maintain systems where microsecond
+      latency differences have material financial impact.
+    representative_technologies:
+      - FIX protocol
+      - Market data feeds (Bloomberg, Reuters)
+      - Order management systems
+      - Low-latency networking (kernel bypass, DPDK)
+      - Co-location infrastructure
+    proficiency_expectations:
+      L1:
+        summary: "Understands trading system concepts and performs guided tasks"
+        capabilities:
+          - "Describes basic trading system architecture and data flows"
+          - "Monitors trading system health dashboards"
+          - "Follows incident procedures for trading system issues"
+          - "Understands the concept of market hours and trading windows"
+      L2:
+        summary: "Operates trading infrastructure independently for standard tasks"
+        capabilities:
+          - "Manages market data feed connectivity and monitoring"
+          - "Performs trading system restarts and standard recovery procedures"
+          - "Monitors latency metrics and escalates anomalies"
+          - "Maintains trading system configuration under change control"
+      L3:
+        summary: "Handles complex trading infrastructure issues independently"
+        capabilities:
+          - "Diagnoses latency issues in trading system infrastructure"
+          - "Manages exchange connectivity failover and recovery"
+          - "Implements monitoring for trading-specific SLIs (latency percentiles, fill rates)"
+          - "Designs disaster recovery procedures for trading systems"
+      L4:
+        summary: "Designs trading system infrastructure architecture"
+        capabilities:
+          - "Architects low-latency trading infrastructure"
+          - "Designs market data distribution systems at scale"
+          - "Defines performance engineering standards for trading systems"
+          - "Evaluates co-location and networking strategies for latency optimisation"
+      L5:
+        summary: "Defines state of practice in trading system reliability"
+        capabilities:
+          - "Designs next-generation trading infrastructure architectures"
+          - "Leads industry-level trading technology innovation"
+          - "Recognised as authority in trading system performance engineering"
+          - "Advises on exchange technology infrastructure standards"

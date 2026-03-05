@@ -1,0 +1,225 @@
+module: financial-services
+version: "1.1"
+description: >
+  Extended role profiles for financial services engineering positions.
+  These roles include both core framework domains and industry-specific
+  domains from the Financial Services module.
+
+roles:
+
+  - name: "Core Banking Platform Engineer"
+    id: fs-role-01
+    typical_level_range: "L3-L4"
+    primary_behaviour: "Builder"
+    secondary_behaviour: "Guardian"
+    description: >
+      Engineers and operates core banking platform infrastructure. Manages
+      the integration between modern cloud infrastructure and legacy banking
+      systems. Handles core banking platform deployments, upgrades, and
+      migration projects. Requires both deep infrastructure capability and
+      understanding of banking-specific constraints.
+    domain_requirements:
+      required:
+        - domain: "Core Banking Platform Engineering"
+          minimum_level: L3
+        - domain: "Linux Systems Administration"
+          minimum_level: L3
+        - domain: "Containerisation"
+          minimum_level: L3
+        - domain: "Container Orchestration (Kubernetes)"
+          minimum_level: L3
+        - domain: "Cloud Computing (primary provider)"
+          minimum_level: L3
+        - domain: "Infrastructure as Code"
+          minimum_level: L3
+        - domain: "CI/CD Pipelines"
+          minimum_level: L3
+        - domain: "Monitoring and Observability"
+          minimum_level: L3
+        - domain: "Database Administration"
+          minimum_level: L3
+        - domain: "Security Hardening and Compliance"
+          minimum_level: L3
+      recommended:
+        - domain: "Incident Management"
+          minimum_level: L3
+        - domain: "Messaging and Event Streaming"
+          minimum_level: L2
+    behaviour_profile:
+      builder: 0.40
+      guardian: 0.45
+      explorer: 0.15
+
+  - name: "Payment System SRE"
+    id: fs-role-02
+    typical_level_range: "L3-L4"
+    primary_behaviour: "Guardian"
+    secondary_behaviour: "Builder"
+    description: >
+      Responsible for the reliability and operational resilience of payment
+      processing infrastructure. Ensures payment systems meet availability,
+      latency, and correctness SLAs. Manages incident response for payment
+      failures, designs monitoring for payment-specific metrics, and maintains
+      disaster recovery capability for payment processing.
+    domain_requirements:
+      required:
+        - domain: "Core Banking Platform Engineering"
+          minimum_level: L3
+        - domain: "Incident Management"
+          minimum_level: L4
+        - domain: "Monitoring and Observability"
+          minimum_level: L4
+        - domain: "Linux Systems Administration"
+          minimum_level: L3
+        - domain: "Networking and Protocols"
+          minimum_level: L3
+        - domain: "Container Orchestration (Kubernetes)"
+          minimum_level: L3
+        - domain: "Cloud Computing (primary provider)"
+          minimum_level: L3
+        - domain: "Security Hardening and Compliance"
+          minimum_level: L3
+        - domain: "Chaos Engineering and Resilience"
+          minimum_level: L3
+        - domain: "Database Administration"
+          minimum_level: L3
+      recommended:
+        - domain: "Messaging and Event Streaming"
+          minimum_level: L3
+        - domain: "Infrastructure as Code"
+          minimum_level: L2
+    behaviour_profile:
+      builder: 0.25
+      guardian: 0.55
+      explorer: 0.20
+
+  - name: "Trading Infrastructure Engineer"
+    id: fs-role-03
+    typical_level_range: "L3-L5"
+    primary_behaviour: "Builder"
+    secondary_behaviour: "Guardian"
+    description: >
+      Designs, builds, and operates trading system infrastructure with
+      emphasis on ultra-low latency, high throughput, and absolute reliability.
+      Manages market data infrastructure, exchange connectivity, and the
+      performance engineering required to maintain competitive trading systems.
+    domain_requirements:
+      required:
+        - domain: "Trading System Reliability"
+          minimum_level: L3
+        - domain: "Linux Systems Administration"
+          minimum_level: L3
+        - domain: "Networking and Protocols"
+          minimum_level: L4
+        - domain: "Monitoring and Observability"
+          minimum_level: L3
+        - domain: "Cloud Computing (primary provider)"
+          minimum_level: L3
+        - domain: "Security Hardening and Compliance"
+          minimum_level: L3
+        - domain: "Incident Management"
+          minimum_level: L3
+      recommended:
+        - domain: "Containerisation"
+          minimum_level: L2
+        - domain: "Database Administration"
+          minimum_level: L2
+        - domain: "Messaging and Event Streaming"
+          minimum_level: L3
+    behaviour_profile:
+      builder: 0.40
+      guardian: 0.40
+      explorer: 0.20
+
+  - name: "Regulatory Technology Specialist"
+    id: fs-role-04
+    typical_level_range: "L3-L4"
+    primary_behaviour: "Guardian"
+    secondary_behaviour: "Builder"
+    description: >
+      Engineers and operates regulatory technology infrastructure including
+      regulatory reporting pipelines, compliance monitoring systems, and
+      KYC/AML processing platforms. Ensures regulatory submissions are
+      accurate, timely, and meet data quality requirements. Requires deep
+      understanding of regulatory data requirements alongside technical
+      infrastructure capability.
+    domain_requirements:
+      required:
+        - domain: "Regulatory Technology Infrastructure"
+          minimum_level: L3
+        - domain: "Database Administration"
+          minimum_level: L3
+        - domain: "Monitoring and Observability"
+          minimum_level: L3
+        - domain: "CI/CD Pipelines"
+          minimum_level: L3
+        - domain: "Cloud Computing (primary provider)"
+          minimum_level: L3
+        - domain: "Security Hardening and Compliance"
+          minimum_level: L3
+        - domain: "Identity and Access Management"
+          minimum_level: L3
+      recommended:
+        - domain: "Infrastructure as Code"
+          minimum_level: L2
+        - domain: "Messaging and Event Streaming"
+          minimum_level: L2
+        - domain: "Incident Management"
+          minimum_level: L2
+    behaviour_profile:
+      builder: 0.25
+      guardian: 0.55
+      explorer: 0.20
+
+  - name: "Financial Cloud Architect"
+    id: fs-role-05
+    typical_level_range: "L4-L5"
+    primary_behaviour: "Explorer"
+    secondary_behaviour: "Guardian"
+    description: >
+      Designs cloud infrastructure architecture for financial services
+      organisations, balancing performance, reliability, security, cost,
+      and regulatory compliance. Defines the cloud strategy, evaluates
+      cloud services against regulatory constraints, and architects
+      solutions that meet both technical and compliance requirements.
+      Requires both deep technical architecture capability and thorough
+      understanding of financial services regulatory context.
+    domain_requirements:
+      required:
+        - domain: "Cloud Computing (primary provider)"
+          minimum_level: L4
+        - domain: "Core Banking Platform Engineering"
+          minimum_level: L3
+        - domain: "Regulatory Technology Infrastructure"
+          minimum_level: L3
+        - domain: "Container Orchestration (Kubernetes)"
+          minimum_level: L4
+        - domain: "Infrastructure as Code"
+          minimum_level: L4
+        - domain: "Networking and Protocols"
+          minimum_level: L4
+        - domain: "Security Hardening and Compliance"
+          minimum_level: L4
+        - domain: "Identity and Access Management"
+          minimum_level: L4
+        - domain: "Monitoring and Observability"
+          minimum_level: L3
+        - domain: "Incident Management"
+          minimum_level: L3
+        - domain: "Cost Engineering (FinOps)"
+          minimum_level: L3
+        - domain: "Chaos Engineering and Resilience"
+          minimum_level: L3
+      recommended:
+        - domain: "Database Administration"
+          minimum_level: L3
+        - domain: "Messaging and Event Streaming"
+          minimum_level: L3
+        - domain: "Service Mesh"
+          minimum_level: L2
+        - domain: "API Gateway and Management"
+          minimum_level: L3
+    behaviour_profile:
+      builder: 0.15
+      guardian: 0.40
+      explorer: 0.45

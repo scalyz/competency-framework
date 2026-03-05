@@ -1,0 +1,65 @@
+name: "Cost Engineering - FinOps"
+id: domain-19
+version: "1.1"
+status: active
+decay_tier: 2
+validity_months: 24
+description: >
+  CloudHealth, Spot.io, AWS Cost Explorer, Azure Cost Management, and
+  FinOps practices. Critical for optimizing cloud spending, implementing
+  cost controls, and maximizing ROI on cloud infrastructure.
+representative_technologies:
+  - CloudHealth
+  - Spot.io
+  - AWS Cost Explorer
+  - Azure Cost Management
+  - Kubecost
+proficiency_expectations:
+  L1:
+    summary: "Understands cloud costs with guidance"
+    capabilities:
+      - "Reads cloud cost reports and understands billing"
+      - "Identifies obvious cost optimization opportunities"
+      - "Uses cloud cost estimation tools"
+      - "Understands resource tagging for cost allocation"
+  L2:
+    summary: "Manages cloud costs independently"
+    capabilities:
+      - "Implements cost allocation and chargeback models"
+      - "Identifies and implements cost optimization opportunities"
+      - "Uses reserved instances and savings plans"
+      - "Implements cost monitoring and alerting"
+  L3:
+    summary: "Designs cost optimization solutions independently"
+    capabilities:
+      - "Implements FinOps practices and cost governance"
+      - "Designs cost optimization strategies across cloud"
+      - "Implements commitment discounts and optimization"
+      - "Analyzes cost patterns and predicts future spending"
+  L4:
+    summary: "Architects cost management strategies"
+    capabilities:
+      - "Designs organization-wide FinOps framework"
+      - "Establishes cost management policies and processes"
+      - "Evaluates cost management tools and platforms"
+      - "Defines cost optimization targets and budgets"
+  L5:
+    summary: "Advances FinOps practices and tools"
+    capabilities:
+      - "Contributes to FinOps tool development"
+      - "Designs cost optimization for extreme-scale organizations"
+      - "Recognized as authority in cloud cost management"
+      - "Publishes or speaks on FinOps practices"
+role_relevance:
+  - role: "Cloud Architect"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Engineer"
+    minimum_level: L1
+    requirement: required
+  - role: "Senior SRE"
+    minimum_level: L1
+    requirement: required
+  - role: "DevOps Engineer"
+    minimum_level: L1
+    requirement: required

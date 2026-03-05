@@ -1,0 +1,65 @@
+name: "CI/CD Pipelines"
+id: domain-09
+version: "1.1"
+status: active
+decay_tier: 2
+validity_months: 24
+description: >
+  GitHub Actions, GitLab CI, Jenkins, ArgoCD, and continuous integration/deployment
+  pipelines. Critical for automating code quality checks, testing, building, and
+  releasing software at scale.
+representative_technologies:
+  - GitHub Actions
+  - GitLab CI
+  - Jenkins
+  - ArgoCD
+  - Spinnaker
+proficiency_expectations:
+  L1:
+    summary: "Uses CI/CD pipelines with guidance"
+    capabilities:
+      - "Triggers builds and deploys using existing pipelines"
+      - "Understands pipeline stages and job concepts"
+      - "Reviews build logs and identifies common failures"
+      - "Makes simple configuration changes to pipeline definitions"
+  L2:
+    summary: "Builds and manages CI/CD pipelines independently"
+    capabilities:
+      - "Designs multi-stage pipelines for build, test, and deploy"
+      - "Implements automated testing and quality gates in pipelines"
+      - "Configures artifact repositories and image registries"
+      - "Manages pipeline secrets and credentials securely"
+  L3:
+    summary: "Designs complex CI/CD solutions independently"
+    capabilities:
+      - "Designs multi-environment deployment pipelines with approvals"
+      - "Implements GitOps workflows with ArgoCD or Flux"
+      - "Optimizes build performance and caching strategies"
+      - "Implements pipeline security scanning and compliance checks"
+  L4:
+    summary: "Architects CI/CD platforms and strategies"
+    capabilities:
+      - "Designs organization-wide CI/CD infrastructure"
+      - "Establishes pipeline standards and governance"
+      - "Evaluates and selects CI/CD tools for enterprise"
+      - "Defines release and deployment strategies"
+  L5:
+    summary: "Advances CI/CD tooling and practices"
+    capabilities:
+      - "Contributes to CI/CD platform development"
+      - "Designs CI/CD architectures for extreme-scale organizations"
+      - "Recognized as authority in CI/CD and deployment"
+      - "Publishes or speaks on CI/CD patterns and practices"
+role_relevance:
+  - role: "DevOps Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Platform Engineer"
+    minimum_level: L3
+    requirement: required
+  - role: "Senior SRE"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Engineer"
+    minimum_level: L1
+    requirement: required

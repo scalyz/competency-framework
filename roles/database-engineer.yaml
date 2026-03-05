@@ -1,0 +1,33 @@
+name: "Database Engineer"
+id: role-21
+version: "1.1"
+category: core
+typical_level_range: "L2-L3"
+primary_behaviour: "Builder"
+secondary_behaviour: ""
+description: >
+  Designs and maintains database infrastructure and schemas. Optimizes
+  database performance, manages backups and recovery, and supports data
+  consistency requirements. Works with development teams to ensure
+  efficient data access patterns.
+domain_requirements:
+  required:
+    - domain: "Database Administration"
+      minimum_level: L3
+    - domain: "Linux Systems Administration"
+      minimum_level: L1
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L1
+    - domain: "Infrastructure as Code"
+      minimum_level: L1
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L1
+  recommended:
+    - domain: "Monitoring and Observability"
+      minimum_level: L1
+    - domain: "Networking and Protocols"
+      minimum_level: L1
+behaviour_profile:
+  builder: 0.80
+  guardian: 0.12
+  explorer: 0.08

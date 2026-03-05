@@ -1,0 +1,49 @@
+name: "FS Financial Cloud Architect"
+id: role-32
+version: "1.1"
+category: financial-services
+typical_level_range: "L4-L5"
+primary_behaviour: "Explorer"
+secondary_behaviour: "Guardian"
+description: >
+  Designs enterprise financial cloud solutions and technology strategies.
+  Evaluates financial cloud technologies, manages compliance architecture,
+  and drives financial cloud transformation. Ensures security and regulatory
+  requirements are embedded in cloud architectures.
+domain_requirements:
+  required:
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L4
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L4
+    - domain: "Regulatory Technology Infrastructure"
+      minimum_level: L3
+    - domain: "Identity and Access Management"
+      minimum_level: L4
+    - domain: "Database Administration"
+      minimum_level: L3
+    - domain: "Infrastructure as Code"
+      minimum_level: L4
+    - domain: "Monitoring and Observability"
+      minimum_level: L4
+    - domain: "Linux Systems Administration"
+      minimum_level: L3
+    - domain: "Networking and Protocols"
+      minimum_level: L3
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L3
+    - domain: "Core Banking Platform Engineering"
+      minimum_level: L2
+    - domain: "Incident Management"
+      minimum_level: L3
+  recommended:
+    - domain: "Chaos Engineering and Resilience"
+      minimum_level: L3
+    - domain: "Cost Optimization and FinOps"
+      minimum_level: L2
+    - domain: "Trading Infrastructure Engineering"
+      minimum_level: L2
+behaviour_profile:
+  builder: 0.20
+  guardian: 0.40
+  explorer: 0.40

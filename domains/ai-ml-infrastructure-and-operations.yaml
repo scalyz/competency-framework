@@ -1,0 +1,65 @@
+name: "AI/ML Infrastructure and Operations"
+id: domain-23
+version: "1.1"
+status: active
+decay_tier: 3
+validity_months: 18
+description: >
+  Kubeflow, MLflow, SageMaker, GPU scheduling, model serving, and machine
+  learning operations. Essential for deploying, scaling, and operating ML
+  models and training infrastructure in production.
+representative_technologies:
+  - Kubeflow
+  - MLflow
+  - SageMaker
+  - GPU scheduling
+  - Model serving
+proficiency_expectations:
+  L1:
+    summary: "Uses ML infrastructure with guidance"
+    capabilities:
+      - "Deploys models to serving platforms"
+      - "Understands GPU resource management"
+      - "Monitors model performance and inference metrics"
+      - "Configures basic model serving endpoints"
+  L2:
+    summary: "Manages ML infrastructure independently"
+    capabilities:
+      - "Designs training infrastructure for ML models"
+      - "Implements model serving and inference pipelines"
+      - "Manages GPU clusters and resource allocation"
+      - "Implements model versioning and experiment tracking"
+  L3:
+    summary: "Designs complex ML solutions independently"
+    capabilities:
+      - "Designs multi-region ML infrastructure"
+      - "Implements advanced serving patterns and optimization"
+      - "Implements feature stores and data pipelines"
+      - "Optimizes ML workloads for cost and performance"
+  L4:
+    summary: "Architects ML platforms and strategies"
+    capabilities:
+      - "Designs organization-wide ML platform"
+      - "Establishes ML infrastructure standards"
+      - "Evaluates ML platforms and tools"
+      - "Defines ML operations and governance"
+  L5:
+    summary: "Advances ML infrastructure and operations"
+    capabilities:
+      - "Contributes to ML platform and tool development"
+      - "Designs ML infrastructure for extreme-scale deployments"
+      - "Recognized as authority in MLOps"
+      - "Publishes or speaks on ML infrastructure patterns"
+role_relevance:
+  - role: "ML Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Platform Engineer"
+    minimum_level: L2
+    requirement: optional
+  - role: "Cloud Architect"
+    minimum_level: L1
+    requirement: optional
+  - role: "Data Engineer"
+    minimum_level: L1
+    requirement: required

@@ -1,0 +1,41 @@
+name: "Senior Platform Engineer"
+id: role-9
+version: "1.1"
+category: core
+typical_level_range: "L3-L4"
+primary_behaviour: "Builder"
+secondary_behaviour: "Guardian"
+description: >
+  Architects internal developer platforms and sets platform standards.
+  Drives platform evolution, ensures scalability and reliability, and
+  advocates for developer experience. Leads platform engineering initiatives
+  and mentors junior platform engineers.
+domain_requirements:
+  required:
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L3
+    - domain: "Infrastructure as Code"
+      minimum_level: L3
+    - domain: "CI/CD Pipelines"
+      minimum_level: L3
+    - domain: "Monitoring and Observability"
+      minimum_level: L3
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L3
+    - domain: "Linux Systems Administration"
+      minimum_level: L2
+    - domain: "Containerisation"
+      minimum_level: L3
+    - domain: "Networking and Protocols"
+      minimum_level: L2
+  recommended:
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L2
+    - domain: "Incident Management"
+      minimum_level: L2
+    - domain: "Database Administration"
+      minimum_level: L1
+behaviour_profile:
+  builder: 0.70
+  guardian: 0.20
+  explorer: 0.10

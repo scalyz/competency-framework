@@ -1,0 +1,31 @@
+name: "Junior DevOps Engineer"
+id: role-5
+version: "1.1"
+category: core
+typical_level_range: "L1-L2"
+primary_behaviour: "Builder"
+secondary_behaviour: ""
+description: >
+  Supports deployment and operational processes under guidance. Learns
+  DevOps tools and practices, assists with CI/CD pipeline maintenance,
+  and helps manage infrastructure changes. Gains experience with
+  automation and operational tooling.
+domain_requirements:
+  required:
+    - domain: "CI/CD Pipelines"
+      minimum_level: L1
+    - domain: "Linux Systems Administration"
+      minimum_level: L1
+    - domain: "Infrastructure as Code"
+      minimum_level: L1
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L1
+    - domain: "Containerisation"
+      minimum_level: L1
+  recommended:
+    - domain: "Monitoring and Observability"
+      minimum_level: L1
+behaviour_profile:
+  builder: 0.85
+  guardian: 0.10
+  explorer: 0.05

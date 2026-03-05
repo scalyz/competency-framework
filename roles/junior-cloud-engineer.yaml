@@ -1,0 +1,31 @@
+name: "Junior Cloud Engineer"
+id: role-1
+version: "1.1"
+category: core
+typical_level_range: "L1-L2"
+primary_behaviour: "Builder"
+secondary_behaviour: ""
+description: >
+  Develops and deploys applications on cloud platforms under supervision.
+  Learns cloud infrastructure concepts, manages basic cloud resources, and
+  follows established deployment procedures. Contributes to development tasks
+  and gains hands-on experience with cloud technologies.
+domain_requirements:
+  required:
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L2
+    - domain: "Linux Systems Administration"
+      minimum_level: L1
+    - domain: "CI/CD Pipelines"
+      minimum_level: L1
+    - domain: "Containerisation"
+      minimum_level: L1
+    - domain: "Infrastructure as Code"
+      minimum_level: L1
+  recommended:
+    - domain: "Monitoring and Observability"
+      minimum_level: L1
+behaviour_profile:
+  builder: 0.80
+  guardian: 0.10
+  explorer: 0.10

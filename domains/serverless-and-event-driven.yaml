@@ -1,0 +1,65 @@
+name: "Serverless and Event-Driven Architecture"
+id: domain-21
+version: "1.1"
+status: active
+decay_tier: 2
+validity_months: 24
+description: >
+  AWS Lambda, Azure Functions, Google Cloud Functions, Step Functions, and
+  event-driven application patterns. Enables building scalable, cost-efficient
+  applications without managing server infrastructure.
+representative_technologies:
+  - AWS Lambda
+  - Azure Functions
+  - Google Cloud Functions
+  - Step Functions
+  - EventBridge
+proficiency_expectations:
+  L1:
+    summary: "Uses serverless functions with guidance"
+    capabilities:
+      - "Deploys functions to serverless platforms"
+      - "Understands function triggers and event sources"
+      - "Configures function environment and dependencies"
+      - "Debugs function execution and logs"
+  L2:
+    summary: "Designs serverless solutions independently"
+    capabilities:
+      - "Designs event-driven application architectures"
+      - "Implements serverless workflows with Step Functions"
+      - "Configures function scaling and concurrency"
+      - "Implements error handling and retries"
+  L3:
+    summary: "Designs complex serverless solutions independently"
+    capabilities:
+      - "Designs multi-region serverless architectures"
+      - "Implements sophisticated workflow patterns"
+      - "Optimizes serverless for cost and performance"
+      - "Implements serverless security and compliance"
+  L4:
+    summary: "Architects serverless platforms and strategies"
+    capabilities:
+      - "Designs organization-wide serverless strategy"
+      - "Establishes serverless standards and patterns"
+      - "Evaluates serverless platforms and tools"
+      - "Defines serverless adoption and migration approaches"
+  L5:
+    summary: "Advances serverless and event-driven"
+    capabilities:
+      - "Contributes to serverless platform development"
+      - "Designs serverless for extreme-scale deployments"
+      - "Recognized as authority in serverless architecture"
+      - "Publishes or speaks on serverless patterns"
+role_relevance:
+  - role: "Cloud Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Architect"
+    minimum_level: L2
+    requirement: required
+  - role: "Platform Engineer"
+    minimum_level: L1
+    requirement: required
+  - role: "Senior SRE"
+    minimum_level: L1
+    requirement: required

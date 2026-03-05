@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "Scalyz Competency Matrix Framework"
+message: "If you use or reference this framework, please cite it as below."
+type: dataset
+authors:
+  - name: "Scalyz Technical Board"
+    website: "https://scalyz.com"
+repository-code: "https://github.com/scalyz/competency-framework"
+url: "https://scalyz.com/framework"
+license: "LicenseRef-SOFL-1"
+version: "1.1.0"
+date-released: "2026-03-05"
+abstract: >
+  The Scalyz Competency Matrix Framework is an open, governed standard for
+  evidence-based technical skill validation. It evaluates engineering
+  competency across three layers — Declarative (what you claim), Behavioural
+  (how you work), and Proven (what you demonstrate) — producing an auditable
+  Coherence Score. The framework covers 23 technical domains, 27 engineering
+  roles, and 5 proficiency levels, with a dedicated Financial Services module
+  aligned with DORA, NIS2, and PCI-DSS regulatory requirements.
+keywords:
+  - competency-framework
+  - technical-assessment
+  - skills-validation
+  - cloud-engineering
+  - kubernetes
+  - devops
+  - sre
+  - platform-engineering
+  - financial-services
+  - dora-compliance
+  - evidence-based-hiring

@@ -1,0 +1,53 @@
+name: "Staff/Distinguished Engineer"
+id: role-27
+version: "1.1"
+category: core
+typical_level_range: "L4-L5"
+primary_behaviour: "Explorer"
+secondary_behaviour: "Guardian"
+description: >
+  Sets technical vision and drives organizational engineering excellence.
+  Evaluates strategic technologies, designs system-wide architectures,
+  and influences engineering culture. Leads cross-functional initiatives
+  and shapes long-term technical direction.
+domain_requirements:
+  required:
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L4
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L4
+    - domain: "Infrastructure as Code"
+      minimum_level: L4
+    - domain: "Monitoring and Observability"
+      minimum_level: L4
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L4
+    - domain: "Linux Systems Administration"
+      minimum_level: L4
+    - domain: "Networking and Protocols"
+      minimum_level: L4
+    - domain: "Incident Management"
+      minimum_level: L4
+    - domain: "Database Administration"
+      minimum_level: L3
+    - domain: "CI/CD Pipelines"
+      minimum_level: L3
+    - domain: "Identity and Access Management"
+      minimum_level: L3
+    - domain: "Containerisation"
+      minimum_level: L3
+    - domain: "Chaos Engineering and Resilience"
+      minimum_level: L3
+    - domain: "Cost Optimization and FinOps"
+      minimum_level: L2
+  recommended:
+    - domain: "Messaging and Event Streaming"
+      minimum_level: L3
+    - domain: "Distributed Systems Design"
+      minimum_level: L3
+    - domain: "API Design and Governance"
+      minimum_level: L2
+behaviour_profile:
+  builder: 0.15
+  guardian: 0.30
+  explorer: 0.55

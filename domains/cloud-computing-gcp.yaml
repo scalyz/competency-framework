@@ -1,0 +1,66 @@
+name: "Cloud Computing - GCP"
+id: domain-07
+version: "1.1"
+status: active
+decay_tier: 3
+validity_months: 18
+description: >
+  GKE, VPC, IAM, Cloud SQL, GCS, Cloud Run, and Google Cloud Platform services.
+  Developer-friendly cloud platform with strong data analytics and AI/ML
+  capabilities.
+representative_technologies:
+  - GKE
+  - VPC
+  - IAM
+  - Cloud SQL
+  - GCS
+  - Cloud Run
+proficiency_expectations:
+  L1:
+    summary: "Uses GCP services with guidance"
+    capabilities:
+      - "Creates and manages Compute Engine instances"
+      - "Configures VPCs, subnets, and firewall rules"
+      - "Creates and manages Cloud Storage buckets"
+      - "Understands Cloud IAM basics and roles"
+  L2:
+    summary: "Manages GCP infrastructure independently"
+    capabilities:
+      - "Designs VPC topologies with cross-region networking"
+      - "Implements Cloud IAM policies for least-privilege access"
+      - "Deploys applications using GKE"
+      - "Configures Cloud SQL and Firestore for applications"
+  L3:
+    summary: "Designs complex GCP solutions independently"
+    capabilities:
+      - "Designs multi-region GCP architectures with disaster recovery"
+      - "Implements Shared VPC for multi-project networking"
+      - "Optimizes BigQuery and Dataflow for analytics workloads"
+      - "Implements advanced security with Cloud Armor and VPC SC"
+  L4:
+    summary: "Architects GCP platforms and standards"
+    capabilities:
+      - "Designs GCP organization structures and project hierarchies"
+      - "Establishes GCP security policies and compliance frameworks"
+      - "Evaluates GCP services for enterprise adoption"
+      - "Defines GCP architecture standards and best practices"
+  L5:
+    summary: "Advances GCP infrastructure practices"
+    capabilities:
+      - "Contributes to GCP open-source projects or services"
+      - "Designs GCP architectures for extreme-scale deployments"
+      - "Recognized as authority in GCP architecture"
+      - "Publishes or speaks on GCP patterns and innovation"
+role_relevance:
+  - role: "Cloud Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Architect"
+    minimum_level: L4
+    requirement: required
+  - role: "Data Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Senior SRE"
+    minimum_level: L2
+    requirement: required

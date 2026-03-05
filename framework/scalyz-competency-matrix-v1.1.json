@@ -1,0 +1,2176 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "framework_name": "Scalyz Competency Matrix",
+    "created_date": "2026-03-04",
+    "author": "Scalyz Advisory Council",
+    "license": "Proprietary",
+    "compatibility": ["mcp_v1", "rest_api", "graphql", "agent_native"],
+    "extensibility_notes": {
+      "v2_roadmap": ["Enhanced AI/ML competency domains", "Real-time skill graph updates", "Predictive skill gap analysis", "Integration with learning platforms"],
+      "deprecated_in_v2": []
+    }
+  },
+  "proficiency_levels": {
+    "description": "EU-Aligned proficiency framework (EQF/e-CF inspired, original model)",
+    "levels": [
+      {
+        "id": 1,
+        "name": "Assisted",
+        "eqf_alignment": "~4",
+        "ecf_alignment": "e-1",
+        "description": "Works under supervision, follows established procedures, handles routine and well-defined tasks",
+        "technical_expectations": {
+          "knowledge": "Foundational understanding of core concepts",
+          "application": "Applies standard procedures in familiar contexts",
+          "problem_solving": "Resolves issues using provided guidelines"
+        },
+        "decision_scope": "Routine operational decisions with supervision",
+        "incident_capability": "Can follow incident scripts; escalates novel situations",
+        "architecture_understanding": "Understands assigned component architecture",
+        "governance_exposure": "Follows policies; limited policy input",
+        "autonomy": "Low - requires direction and oversight",
+        "responsibility": "Task execution within defined scope",
+        "complexity": "Routine, well-documented tasks",
+        "business_impact": "Operational; low risk if overseen",
+        "risk_exposure": "Low - mitigated by supervision"
+      },
+      {
+        "id": 2,
+        "name": "Operational",
+        "eqf_alignment": "~5",
+        "ecf_alignment": "e-2",
+        "description": "Independent in standard contexts, recognizes common issues, applies known solutions effectively",
+        "technical_expectations": {
+          "knowledge": "Solid understanding of core and intermediate concepts",
+          "application": "Applies solutions independently in routine scenarios",
+          "problem_solving": "Diagnoses and resolves common issues"
+        },
+        "decision_scope": "Routine operational and tactical decisions",
+        "incident_capability": "Handles on-call incidents; documents escalations",
+        "architecture_understanding": "Understands system architecture; recognizes patterns",
+        "governance_exposure": "Participates in policy compliance; suggests improvements",
+        "autonomy": "High for routine work; escalates novel situations",
+        "responsibility": "Task completion and quality assurance",
+        "complexity": "Routine and standard scenarios",
+        "business_impact": "Direct operational impact; moderate risk",
+        "risk_exposure": "Moderate - requires monitoring and periodic review"
+      },
+      {
+        "id": 3,
+        "name": "Reliable",
+        "eqf_alignment": "~6",
+        "ecf_alignment": "e-3",
+        "description": "Autonomous in complex contexts, mentors others, handles novel failures, demonstrates cross-domain awareness",
+        "technical_expectations": {
+          "knowledge": "Deep understanding of domain and adjacent domains",
+          "application": "Innovates solutions for novel problems",
+          "problem_solving": "Root cause analysis; designs preventive measures"
+        },
+        "decision_scope": "Complex decisions with cross-team coordination",
+        "incident_capability": "Leads incident response; authors postmortems",
+        "architecture_understanding": "Designs system improvements; identifies refactoring opportunities",
+        "governance_exposure": "Co-owns policy development; influences standards",
+        "autonomy": "Full autonomy with accountability",
+        "responsibility": "Domain expertise and mentoring; quality gatekeeping",
+        "complexity": "Complex, ambiguous, cross-domain challenges",
+        "business_impact": "Strategic operational improvements; moderate-to-high impact",
+        "risk_exposure": "Moderate-to-high; mitigated by expertise and documentation"
+      },
+      {
+        "id": 4,
+        "name": "Advanced",
+        "eqf_alignment": "~7",
+        "ecf_alignment": "e-4",
+        "description": "Architects systems and solutions, influences cross-team strategy, defines standards and best practices, demonstrates strategic thinking",
+        "technical_expectations": {
+          "knowledge": "Expert-level understanding; thought leader status",
+          "application": "Architects transformative solutions; balances trade-offs",
+          "problem_solving": "Solves complex multi-domain problems; foresees consequences"
+        },
+        "decision_scope": "Strategic decisions; enterprise architecture",
+        "incident_capability": "Leads organizational response; shapes incident prevention culture",
+        "architecture_understanding": "Designs enterprise systems; technology radar stewardship",
+        "governance_exposure": "Owns governance frameworks; influences organizational policy",
+        "autonomy": "Full autonomy; accountable for strategic outcomes",
+        "responsibility": "Architecture, standards, cross-team leadership, mentoring",
+        "complexity": "Enterprise-scale, multi-year initiatives",
+        "business_impact": "High impact; shapes organizational capability",
+        "risk_exposure": "High; requires strategic risk management"
+      },
+      {
+        "id": 5,
+        "name": "Expert",
+        "eqf_alignment": "~8",
+        "ecf_alignment": "e-5",
+        "description": "Industry authority, shapes organizational strategy, designs governance frameworks, drives innovation and thought leadership",
+        "technical_expectations": {
+          "knowledge": "Industry authority; pioneering contributions",
+          "application": "Defines new approaches; transforms practice domains",
+          "problem_solving": "Solves previously unsolved problems; creates new methodologies"
+        },
+        "decision_scope": "Organizational strategy and governance",
+        "incident_capability": "Sets incident culture and prevention philosophy",
+        "architecture_understanding": "Sets technology strategy; influences industry directions",
+        "governance_exposure": "Owns risk and compliance frameworks; industry influence",
+        "autonomy": "Full autonomy; thought leader influence",
+        "responsibility": "Organizational strategy, governance design, innovation, industry impact",
+        "complexity": "Organizational and industry transformations",
+        "business_impact": "Transformational; shapes competitive position",
+        "risk_exposure": "Enterprise-scale risk; requires governance oversight"
+      }
+    ]
+  },
+  "competency_domains": [
+    {
+      "id": "operating_systems",
+      "name": "Operating Systems",
+      "category": "infrastructure",
+      "description": "Linux and Windows OS administration, kernel tuning, system optimization",
+      "key_competencies": [
+        {
+          "name": "Linux System Administration",
+          "description": "Installation, configuration, troubleshooting of Linux distributions",
+          "observable_behaviors": ["Performs system installations", "Manages user accounts and permissions", "Tunes kernel parameters", "Diagnoses boot issues"],
+          "measurable_outcomes": ["System uptime >99.5%", "Incident resolution <30min", "Configuration change success rate >95%"]
+        },
+        {
+          "name": "Windows System Administration",
+          "description": "Active Directory, Group Policy, Windows Server configuration",
+          "observable_behaviors": ["Manages AD user/computer objects", "Applies group policies", "Configures Windows services", "Troubleshoots authentication"],
+          "measurable_outcomes": ["Domain health score >95%", "Policy compliance verification", "User provisioning <1hr"]
+        },
+        {
+          "name": "Performance Tuning",
+          "description": "CPU, memory, disk I/O optimization at OS level",
+          "observable_behaviors": ["Uses profiling tools", "Adjusts I/O schedulers", "Optimizes memory usage", "Identifies bottlenecks"],
+          "measurable_outcomes": ["20-40% performance improvement", "Resource utilization optimization", "Baseline metrics documented"]
+        },
+        {
+          "name": "Filesystem Management",
+          "description": "Partition schemes, quotas, permissions, filesystem selection",
+          "observable_behaviors": ["Creates logical volumes", "Sets filesystem quotas", "Manages mount points", "Performs filesystem checks"],
+          "measurable_outcomes": ["Data integrity >99.99%", "Quota compliance verified", "Recovery time <1hr"]
+        },
+        {
+          "name": "Patch Management",
+          "description": "Security updates, kernel patches, version upgrades",
+          "observable_behaviors": ["Tests patches in staging", "Deploys patches with rollback", "Documents patch history", "Verifies patch installation"],
+          "measurable_outcomes": ["Critical patches deployed <48hrs", "Zero unplanned downtime", "CVE coverage >98%"]
+        },
+        {
+          "name": "Boot & Startup Optimization",
+          "description": "Boot sequence, startup services, systemd/init configuration",
+          "observable_behaviors": ["Disables unnecessary services", "Configures boot parameters", "Troubleshoots boot failures", "Documents startup procedures"],
+          "measurable_outcomes": ["Boot time <5min", "Service startup success >99%", "Documented recovery procedures"]
+        }
+      ],
+      "risk_indicators": [
+        "Unpatched systems",
+        "Missing security baselines",
+        "High system load without investigation",
+        "Uncontrolled user access"
+      ]
+    },
+    {
+      "id": "networking",
+      "name": "Networking",
+      "category": "infrastructure",
+      "description": "TCP/IP, routing, switching, firewall configuration, network design",
+      "key_competencies": [
+        {
+          "name": "TCP/IP Fundamentals",
+          "description": "IP addressing, subnetting, routing protocols, DNS/DHCP",
+          "observable_behaviors": ["Designs IP schemes", "Calculates subnets", "Troubleshoots routing", "Configures DNS records"],
+          "measurable_outcomes": ["IP utilization 60-80%", "DNS resolution <100ms", "Routing convergence <5min"]
+        },
+        {
+          "name": "Firewall & Network Security",
+          "description": "Firewall rules, ACLs, DLP, network segmentation",
+          "observable_behaviors": ["Creates firewall policies", "Implements network segments", "Monitors traffic patterns", "Conducts rule audits"],
+          "measurable_outcomes": ["Policy compliance >98%", "Security incidents prevented", "Audit trails complete"]
+        },
+        {
+          "name": "Switching & VLAN Management",
+          "description": "Switch configuration, VLAN tagging, STP, port security",
+          "observable_behaviors": ["Configures VLAN trunks", "Sets port security policies", "Optimizes spanning tree", "Troubleshoots layer 2 issues"],
+          "measurable_outcomes": ["Zero spanning tree loops", "Port security violations prevented", "VLAN isolation verified"]
+        },
+        {
+          "name": "Network Troubleshooting",
+          "description": "Packet analysis, network diagnostics, latency investigation",
+          "observable_behaviors": ["Uses packet analyzers", "Traces network paths", "Identifies latency sources", "Documents findings"],
+          "measurable_outcomes": ["MTTR <30min", "Root cause identification >95%", "Network availability >99.9%"]
+        },
+        {
+          "name": "Load Balancing & HA",
+          "description": "Load balancer configuration, failover strategies, health checks",
+          "observable_behaviors": ["Configures load balancing algorithms", "Tests failover scenarios", "Monitors pool health", "Handles session persistence"],
+          "measurable_outcomes": ["Load distribution evenness >90%", "Failover time <5sec", "Health check accuracy >99%"]
+        },
+        {
+          "name": "Network Monitoring",
+          "description": "NetFlow, sFlow, packet capture, bandwidth monitoring",
+          "observable_behaviors": ["Analyzes traffic patterns", "Identifies anomalies", "Generates usage reports", "Alerts on thresholds"],
+          "measurable_outcomes": ["Anomaly detection accuracy >90%", "Traffic trending visible", "Capacity planning informed"]
+        }
+      ],
+      "risk_indicators": [
+        "Unmonitored network segments",
+        "Overly permissive firewall rules",
+        "Network performance degradation",
+        "Unknown devices on network"
+      ]
+    },
+    {
+      "id": "cloud_computing",
+      "name": "Cloud Computing",
+      "category": "cloud_native",
+      "description": "AWS, Azure, GCP cloud platforms, cloud architecture, multi-cloud strategies",
+      "key_competencies": [
+        {
+          "name": "Cloud Platform Services",
+          "description": "EC2, RDS, S3, networking, IAM across major cloud providers",
+          "observable_behaviors": ["Provisions cloud instances", "Configures managed services", "Sets up networking", "Manages cloud resources"],
+          "measurable_outcomes": ["Resource provisioning <5min", "Cost optimization 20-30%", "Service availability >99.9%"]
+        },
+        {
+          "name": "Cloud Cost Management",
+          "description": "Reserved instances, spot pricing, cost allocation, budgeting",
+          "observable_behaviors": ["Analyzes cloud billing", "Recommends cost optimizations", "Implements auto-scaling", "Tracks spending trends"],
+          "measurable_outcomes": ["Cost reduction 15-25%", "Budget variance <10%", "ROI improvements documented"]
+        },
+        {
+          "name": "Cloud Security & Compliance",
+          "description": "IAM policies, encryption, audit logging, compliance frameworks",
+          "observable_behaviors": ["Configures IAM roles", "Enables encryption at rest/transit", "Sets up CloudTrail", "Performs compliance audits"],
+          "measurable_outcomes": ["Compliance score >95%", "Zero unauthorized access", "Audit findings remediated"]
+        },
+        {
+          "name": "Multi-Cloud Strategy",
+          "description": "Cloud vendor selection, workload portability, vendor lock-in avoidance",
+          "observable_behaviors": ["Evaluates cloud vendors", "Designs portable architectures", "Manages multi-cloud deployments", "Documents cloud decisions"],
+          "measurable_outcomes": ["Vendor lock-in minimized", "Workload portability enabled", "Cost competitiveness maintained"]
+        },
+        {
+          "name": "Disaster Recovery in Cloud",
+          "description": "RPO/RTO planning, cross-region replication, backup strategies",
+          "observable_behaviors": ["Tests DR scenarios", "Configures replication", "Documents recovery procedures", "Validates RTO/RPO"],
+          "measurable_outcomes": ["RTO <1hr", "RPO <15min", "DR test success rate 100%"]
+        },
+        {
+          "name": "Cloud Networking",
+          "description": "VPC design, security groups, NAT, VPN, ExpressRoute",
+          "observable_behaviors": ["Designs VPC architectures", "Configures network isolation", "Sets up hybrid connectivity", "Troubleshoots connectivity"],
+          "measurable_outcomes": ["Network latency <50ms", "Availability >99.9%", "Security group coverage 100%"]
+        }
+      ],
+      "risk_indicators": [
+        "Overly permissive cloud IAM policies",
+        "Unencrypted data at rest/transit",
+        "Uncontrolled cloud costs",
+        "Missing cloud audit trails"
+      ]
+    },
+    {
+      "id": "virtualization_containers",
+      "name": "Virtualization & Containers",
+      "category": "cloud_native",
+      "description": "VM management, Docker, Kubernetes, container orchestration",
+      "key_competencies": [
+        {
+          "name": "Hypervisor Management",
+          "description": "VMware vSphere, Hyper-V, KVM administration",
+          "observable_behaviors": ["Provisions VMs", "Manages resource allocation", "Performs live migrations", "Configures HA/DRS"],
+          "measurable_outcomes": ["VM provisioning <10min", "Resource utilization >70%", "Unplanned downtime <1hr/year"]
+        },
+        {
+          "name": "Docker & Container Basics",
+          "description": "Container images, Docker Compose, image registries, container networking",
+          "observable_behaviors": ["Builds Docker images", "Runs containers", "Uses Docker Compose", "Manages image registries"],
+          "measurable_outcomes": ["Image build time <5min", "Container startup <3sec", "Registry security enforced"]
+        },
+        {
+          "name": "Kubernetes Orchestration",
+          "description": "K8s cluster management, workload deployment, networking, storage",
+          "observable_behaviors": ["Deploys K8s clusters", "Manages namespaces", "Configures ingress", "Manages persistent storage"],
+          "measurable_outcomes": ["Cluster uptime >99.99%", "Pod scheduling success >99.5%", "Network policies enforced"]
+        },
+        {
+          "name": "Container Security",
+          "description": "Image scanning, runtime security, RBAC, network policies",
+          "observable_behaviors": ["Scans images for vulnerabilities", "Enforces pod security", "Configures RBAC", "Implements network policies"],
+          "measurable_outcomes": ["CVE detection >95%", "Policy violations detected 100%", "Audit compliance maintained"]
+        },
+        {
+          "name": "Container Networking",
+          "description": "Service discovery, load balancing, network plugins, DNS",
+          "observable_behaviors": ["Configures services", "Deploys ingress controllers", "Troubleshoots networking", "Manages DNS"],
+          "measurable_outcomes": ["Service discovery <100ms", "Network latency <50ms", "Zero connectivity issues"]
+        },
+        {
+          "name": "Container Storage",
+          "description": "Persistent volumes, storage classes, data management",
+          "observable_behaviors": ["Manages persistent volumes", "Configures storage classes", "Performs backups", "Troubleshoots storage"],
+          "measurable_outcomes": ["Storage availability >99.9%", "Data consistency verified", "Backup success rate 100%"]
+        }
+      ],
+      "risk_indicators": [
+        "Unscanned container images",
+        "Missing resource limits",
+        "Uncontrolled container proliferation",
+        "Inadequate storage planning"
+      ]
+    },
+    {
+      "id": "devops_cicd",
+      "name": "DevOps & CI/CD",
+      "category": "development",
+      "description": "CI/CD pipelines, automation, deployment strategies, release management",
+      "key_competencies": [
+        {
+          "name": "CI/CD Pipeline Design",
+          "description": "Build automation, testing integration, deployment orchestration",
+          "observable_behaviors": ["Designs pipelines", "Integrates tests", "Automates deployments", "Monitors pipeline metrics"],
+          "measurable_outcomes": ["Build time <10min", "Deployment frequency >daily", "Failure rate <5%"]
+        },
+        {
+          "name": "Jenkins/GitLab CI Administration",
+          "description": "Jenkins agents, pipelines, GitLab CI configuration",
+          "observable_behaviors": ["Configures CI systems", "Creates pipelines", "Manages agents", "Debugs pipeline failures"],
+          "measurable_outcomes": ["Pipeline uptime >99.9%", "Execution time optimized", "Scalability achieved"]
+        },
+        {
+          "name": "Artifact Management",
+          "description": "Package repositories, versioning, artifact lifecycle",
+          "observable_behaviors": ["Manages artifact repositories", "Implements versioning", "Maintains artifact policies", "Performs housekeeping"],
+          "measurable_outcomes": ["Artifact retrieval <5sec", "Version accuracy 100%", "Storage efficiency optimized"]
+        },
+        {
+          "name": "Deployment Strategies",
+          "description": "Blue-green, canary, rolling deployments, rollback procedures",
+          "observable_behaviors": ["Implements deployment strategies", "Plans rollbacks", "Monitors deployments", "Documents procedures"],
+          "measurable_outcomes": ["Zero-downtime deployments achieved", "Rollback time <5min", "User impact minimized"]
+        },
+        {
+          "name": "Release Management",
+          "description": "Version control, release planning, change management coordination",
+          "observable_behaviors": ["Plans releases", "Coordinates changes", "Manages dependencies", "Documents releases"],
+          "measurable_outcomes": ["On-time releases >90%", "Change success rate >95%", "Communication complete"]
+        },
+        {
+          "name": "Automated Testing Integration",
+          "description": "Unit testing, integration testing, end-to-end testing automation",
+          "observable_behaviors": ["Writes test automation", "Integrates test stages", "Analyzes test results", "Maintains test suites"],
+          "measurable_outcomes": ["Code coverage >80%", "Test execution <15min", "Defect detection early"]
+        }
+      ],
+      "risk_indicators": [
+        "Manual deployment processes",
+        "Inadequate test coverage",
+        "Long build times",
+        "Inadequate artifact retention"
+      ]
+    },
+    {
+      "id": "infrastructure_as_code",
+      "name": "Infrastructure as Code",
+      "category": "infrastructure",
+      "description": "Terraform, CloudFormation, Ansible, infrastructure templating and automation",
+      "key_competencies": [
+        {
+          "name": "Terraform/CloudFormation",
+          "description": "IaC tool proficiency, state management, modularity",
+          "observable_behaviors": ["Writes infrastructure code", "Manages state files", "Creates reusable modules", "Plans/applies changes"],
+          "measurable_outcomes": ["Infrastructure deployment <10min", "Drift detection enabled", "99%+ consistency"]
+        },
+        {
+          "name": "Ansible Automation",
+          "description": "Playbook development, roles, idempotency, inventory management",
+          "observable_behaviors": ["Develops playbooks", "Creates roles", "Manages inventory", "Executes configurations"],
+          "measurable_outcomes": ["Playbook execution time <30min", "Idempotency verified", "Configuration drift <1%"]
+        },
+        {
+          "name": "Version Control for IaC",
+          "description": "Git workflows, code review, branching strategies for infrastructure",
+          "observable_behaviors": ["Uses git workflows", "Reviews code changes", "Manages branches", "Documents changes"],
+          "measurable_outcomes": ["Change tracking 100%", "Review coverage >95%", "Audit trail complete"]
+        },
+        {
+          "name": "IaC Testing & Validation",
+          "description": "Infrastructure validation, linting, security scanning",
+          "observable_behaviors": ["Tests infrastructure code", "Scans for security issues", "Validates syntax", "Performs pre-flight checks"],
+          "measurable_outcomes": ["Test success >99%", "Security issues caught >90%", "Defects prevented pre-deployment"]
+        },
+        {
+          "name": "Configuration Management",
+          "description": "Declarative configuration, state consistency, secrets management",
+          "observable_behaviors": ["Manages configurations", "Maintains consistency", "Handles secrets securely", "Documents baselines"],
+          "measurable_outcomes": ["Configuration drift <1%", "Consistency audit >99%", "Secrets rotation verified"]
+        },
+        {
+          "name": "IaC Documentation",
+          "description": "Code documentation, architecture diagrams, runbooks",
+          "observable_behaviors": ["Documents code", "Creates diagrams", "Writes runbooks", "Maintains wikis"],
+          "measurable_outcomes": ["Documentation completeness >90%", "Clarity verified by peers", "Onboarding time reduced"]
+        }
+      ],
+      "risk_indicators": [
+        "Manual infrastructure changes",
+        "State file inconsistencies",
+        "Lack of IaC testing",
+        "Secrets in code repositories"
+      ]
+    },
+    {
+      "id": "security_hardening",
+      "name": "Security Hardening",
+      "category": "security",
+      "description": "System hardening, vulnerability management, security baselines, CIS benchmarks",
+      "key_competencies": [
+        {
+          "name": "CIS Benchmarks Implementation",
+          "description": "Applying Center for Internet Security benchmarks to systems",
+          "observable_behaviors": ["Applies CIS controls", "Documents hardening", "Verifies compliance", "Remediates gaps"],
+          "measurable_outcomes": ["Benchmark score >90%", "Compliance verified quarterly", "Findings remediated <30days"]
+        },
+        {
+          "name": "Vulnerability Management",
+          "description": "Scanning, assessment, remediation, patch prioritization",
+          "observable_behaviors": ["Runs vulnerability scans", "Assesses findings", "Prioritizes patches", "Tracks remediation"],
+          "measurable_outcomes": ["Scan frequency quarterly+", "Critical CVEs patched <48hrs", "Remediation rate >95%"]
+        },
+        {
+          "name": "Host-Based Security",
+          "description": "Host firewalls, SELinux/AppArmor, filesystem permissions, file integrity",
+          "observable_behaviors": ["Configures host firewalls", "Enforces MAC policies", "Sets permissions correctly", "Monitors integrity"],
+          "measurable_outcomes": ["Policy violations <1%", "Integrity alerts acted upon", "Unauthorized access prevented"]
+        },
+        {
+          "name": "Secrets Management",
+          "description": "Password vaults, API key rotation, secrets in code prevention",
+          "observable_behaviors": ["Uses secrets managers", "Rotates credentials", "Audits secret access", "Prevents secret leaks"],
+          "measurable_outcomes": ["Secrets never in code", "Rotation interval <90days", "Access audit trail complete"]
+        },
+        {
+          "name": "Compliance Frameworks",
+          "description": "PCI-DSS, HIPAA, SOC 2, regulatory requirements",
+          "observable_behaviors": ["Maps controls to frameworks", "Documents compliance", "Conducts audits", "Remediates findings"],
+          "measurable_outcomes": ["Compliance audit >95%", "Evidence maintained", "Findings resolved promptly"]
+        },
+        {
+          "name": "Security Baseline Maintenance",
+          "description": "Creating and enforcing golden images, configuration standards",
+          "observable_behaviors": ["Creates baseline images", "Defines standards", "Enforces policies", "Manages exceptions"],
+          "measurable_outcomes": ["Baseline drift <5%", "Exception tracking 100%", "Periodic reviews completed"]
+        }
+      ],
+      "risk_indicators": [
+        "Unpatched systems",
+        "Weak access controls",
+        "Unapproved software installations",
+        "Missing audit logging"
+      ]
+    },
+    {
+      "id": "identity_access_management",
+      "name": "Identity & Access Management",
+      "category": "security",
+      "description": "IAM policies, RBAC, SAML/OAuth, MFA, privileged account management",
+      "key_competencies": [
+        {
+          "name": "IAM Policy Design",
+          "description": "Role-based and attribute-based access control policy design",
+          "observable_behaviors": ["Designs RBAC models", "Creates attribute policies", "Documents access rules", "Reviews access patterns"],
+          "measurable_outcomes": ["Policy coverage 100%", "Least privilege compliance >95%", "Exception management <5%"]
+        },
+        {
+          "name": "Directory Services",
+          "description": "Active Directory, LDAP administration, user/group management",
+          "observable_behaviors": ["Manages AD objects", "Configures LDAP", "Maintains organizational units", "Manages group policies"],
+          "measurable_outcomes": ["Directory availability >99.9%", "User provisioning <1hr", "Replication lag <5min"]
+        },
+        {
+          "name": "SSO & Federation",
+          "description": "SAML, OAuth 2.0, OpenID Connect implementation",
+          "observable_behaviors": ["Configures SSO", "Manages federation", "Tests SAML flows", "Troubleshoots auth issues"],
+          "measurable_outcomes": ["SSO adoption >90%", "Auth success rate >99.5%", "Login time <5sec"]
+        },
+        {
+          "name": "Multi-Factor Authentication",
+          "description": "MFA deployment, TOTP, hardware tokens, MFA policies",
+          "observable_behaviors": ["Deploys MFA", "Manages MFA devices", "Enforces policies", "Handles MFA recovery"],
+          "measurable_outcomes": ["MFA enrollment >95%", "Auth success rate >99%", "Account lockout recovery <5min"]
+        },
+        {
+          "name": "Privileged Access Management",
+          "description": "PAM solutions, privileged account oversight, session recording",
+          "observable_behaviors": ["Implements PAM", "Manages privileged accounts", "Records sessions", "Audits access"],
+          "measurable_outcomes": ["Privileged account tracking 100%", "Session recordings complete", "Unauthorized access prevented"]
+        },
+        {
+          "name": "Access Governance",
+          "description": "Access reviews, entitlement management, segregation of duties",
+          "observable_behaviors": ["Conducts access reviews", "Manages entitlements", "Enforces SoD", "Documents justifications"],
+          "measurable_outcomes": ["Review completion >95%", "SoD violations <1%", "Audit compliance verified"]
+        }
+      ],
+      "risk_indicators": [
+        "Overly permissive access policies",
+        "Orphaned accounts",
+        "Weak authentication",
+        "Missing access reviews"
+      ]
+    },
+    {
+      "id": "observability_monitoring",
+      "name": "Observability & Monitoring",
+      "category": "operations",
+      "description": "Metrics collection, log aggregation, distributed tracing, alerting",
+      "key_competencies": [
+        {
+          "name": "Metrics Collection & Visualization",
+          "description": "Prometheus, Grafana, metrics pipeline design",
+          "observable_behaviors": ["Configures metrics collection", "Creates dashboards", "Sets retention policies", "Tunes scrape intervals"],
+          "measurable_outcomes": ["Metrics resolution <1sec", "Query performance <100ms", "Dashboard availability >99.9%"]
+        },
+        {
+          "name": "Log Aggregation",
+          "description": "ELK/Splunk/Loki implementation, log parsing, retention",
+          "observable_behaviors": ["Configures log collectors", "Creates log parsers", "Manages indices", "Retains appropriately"],
+          "measurable_outcomes": ["Log ingestion >10K EPS", "Query latency <5sec", "Retention policy compliance 100%"]
+        },
+        {
+          "name": "Distributed Tracing",
+          "description": "OpenTelemetry, Jaeger, trace analysis, latency investigation",
+          "observable_behaviors": ["Instruments applications", "Configures trace collection", "Analyzes traces", "Optimizes spans"],
+          "measurable_outcomes": ["Trace sampling configured", "Root cause identification >80%", "Latency visibility complete"]
+        },
+        {
+          "name": "Alert Design & Management",
+          "description": "Alert rules, thresholds, escalation policies, alert fatigue reduction",
+          "observable_behaviors": ["Creates alert rules", "Tunes thresholds", "Sets up escalations", "Reviews alert quality"],
+          "measurable_outcomes": ["Alert signal-to-noise >70%", "Response time <5min", "Alert fatigue minimized"]
+        },
+        {
+          "name": "Health Checks & Synthetic Monitoring",
+          "description": "Uptime monitoring, synthetic transactions, API health checks",
+          "observable_behaviors": ["Creates health checks", "Implements synthetic tests", "Monitors endpoints", "Analyzes trends"],
+          "measurable_outcomes": ["Uptime monitoring >99%", "Health check latency <5sec", "False positive rate <1%"]
+        },
+        {
+          "name": "Observability Architecture",
+          "description": "Agent deployment, data pipelines, retention strategies",
+          "observable_behaviors": ["Designs monitoring architecture", "Configures agents", "Manages data flow", "Optimizes costs"],
+          "measurable_outcomes": ["Agent reliability >99.9%", "Data loss <0.1%", "Cost optimization 20%+"]
+        }
+      ],
+      "risk_indicators": [
+        "Blind spots in monitoring coverage",
+        "Alert fatigue causing blindness",
+        "Data loss in pipelines",
+        "Performance degradation of monitoring systems"
+      ]
+    },
+    {
+      "id": "incident_problem_management",
+      "name": "Incident & Problem Management",
+      "category": "operations",
+      "description": "Incident response, problem management, root cause analysis, knowledge capture",
+      "key_competencies": [
+        {
+          "name": "Incident Response Leadership",
+          "description": "Incident command, communication, decision-making during incidents",
+          "observable_behaviors": ["Leads incident calls", "Makes critical decisions", "Communicates clearly", "Maintains composure"],
+          "measurable_outcomes": ["MTTR <30min average", "Escalation decisions correct >95%", "Team satisfaction high"]
+        },
+        {
+          "name": "Root Cause Analysis",
+          "description": "5-Why analysis, fishbone diagrams, systemic failure identification",
+          "observable_behaviors": ["Conducts RCA", "Identifies root causes", "Traces system interactions", "Documents findings"],
+          "measurable_outcomes": ["RCA completion >95%", "Root cause identification accuracy >90%", "Systemic issues identified"]
+        },
+        {
+          "name": "Postmortem Process",
+          "description": "Blameless postmortems, action items, knowledge documentation",
+          "observable_behaviors": ["Facilitates postmortems", "Documents learnings", "Creates action items", "Tracks resolution"],
+          "measurable_outcomes": ["Postmortem completion 100%", "Action item completion >80%", "Repeat incidents <5%"]
+        },
+        {
+          "name": "On-Call Management",
+          "description": "On-call schedules, escalation policies, on-call tooling",
+          "observable_behaviors": ["Designs on-call schedules", "Sets escalations", "Tools configuration", "Tracks on-call metrics"],
+          "measurable_outcomes": ["Coverage 100%", "Response time <10min", "Burnout prevention measured"]
+        },
+        {
+          "name": "Problem Management",
+          "description": "Known error databases, problem tickets, change prevention",
+          "observable_behaviors": ["Maintains KEDB", "Categorizes problems", "Tracks problem trends", "Prevents changes"],
+          "measurable_outcomes": ["KEDB accuracy >90%", "Problem resolution faster", "Change prevention effective"]
+        },
+        {
+          "name": "Incident Metrics & Analytics",
+          "description": "MTTR, MTTF, incident trending, process improvements",
+          "observable_behaviors": ["Tracks incident metrics", "Analyzes trends", "Identifies patterns", "Recommends improvements"],
+          "measurable_outcomes": ["Metrics visibility complete", "Trend identification timely", "Improvements measured"]
+        }
+      ],
+      "risk_indicators": [
+        "Increasing incident frequency",
+        "Rising MTTR/MTTF",
+        "Repeat incidents",
+        "Missing postmortems"
+      ]
+    },
+    {
+      "id": "sre_reliability",
+      "name": "SRE & Reliability Engineering",
+      "category": "operations",
+      "description": "SLO/SLI/SLA definition, error budgets, capacity planning, chaos engineering",
+      "key_competencies": [
+        {
+          "name": "SLO/SLI Definition",
+          "description": "Service level objectives and indicators, business-aligned SLOs",
+          "observable_behaviors": ["Defines SLOs with business", "Selects SLIs", "Implements measurements", "Monitors compliance"],
+          "measurable_outcomes": ["SLO coverage complete", "SLI accuracy >99%", "Business alignment verified"]
+        },
+        {
+          "name": "Error Budget Management",
+          "description": "Error budget tracking, deployment gates, risk management",
+          "observable_behaviors": ["Tracks error budgets", "Gates deployments", "Communicates status", "Manages risk"],
+          "measurable_outcomes": ["Budget visibility real-time", "Deployment decisions informed", "Risk balance achieved"]
+        },
+        {
+          "name": "Capacity Planning",
+          "description": "Resource forecasting, growth projections, scaling strategies",
+          "observable_behaviors": ["Forecasts capacity", "Plans scaling", "Tests scaling", "Documents decisions"],
+          "measurable_outcomes": ["Forecast accuracy >85%", "Capacity ahead of demand", "Headroom maintained 30%+"]
+        },
+        {
+          "name": "Chaos Engineering",
+          "description": "Failure injection, resilience testing, chaos experiments",
+          "observable_behaviors": ["Designs chaos tests", "Executes experiments", "Analyzes results", "Remediates weaknesses"],
+          "measurable_outcomes": ["Experiment coverage broad", "Failures discovered >5/experiment", "System resilience improved"]
+        },
+        {
+          "name": "Observability for Reliability",
+          "description": "Instrumentation, dashboards, alerting for SRE goals",
+          "observable_behaviors": ["Instruments applications", "Creates reliability dashboards", "Alerts on SLO risk", "Troubleshoots"],
+          "measurable_outcomes": ["Instrumentation >80% code", "SLO risk visibility <5min", "Troubleshooting speed increased"]
+        },
+        {
+          "name": "Toil Reduction",
+          "description": "Automation of repetitive tasks, efficiency improvements",
+          "observable_behaviors": ["Identifies toil", "Automates tasks", "Measures time savings", "Documents solutions"],
+          "measurable_outcomes": ["Toil ratio <50%", "Automation coverage >80%", "Team velocity increased"]
+        }
+      ],
+      "risk_indicators": [
+        "SLO breaches increasing",
+        "Manual operational tasks",
+        "Low chaos test coverage",
+        "Insufficient capacity headroom"
+      ]
+    },
+    {
+      "id": "automation_scripting",
+      "name": "Automation & Scripting",
+      "category": "development",
+      "description": "Python, Bash, Ruby scripting, automation frameworks, task automation",
+      "key_competencies": [
+        {
+          "name": "Bash Scripting",
+          "description": "Shell script writing, command-line tools, pipeline management",
+          "observable_behaviors": ["Writes shell scripts", "Uses advanced features", "Debugs scripts", "Optimizes execution"],
+          "measurable_outcomes": ["Script execution <5sec", "Error handling complete", "Portability verified"]
+        },
+        {
+          "name": "Python Automation",
+          "description": "Python script development, libraries, CLI tools",
+          "observable_behaviors": ["Writes Python scripts", "Uses relevant libraries", "Handles errors", "Manages dependencies"],
+          "measurable_outcomes": ["Script execution time optimized", "Test coverage >70%", "Dependencies managed"]
+        },
+        {
+          "name": "Automation Frameworks",
+          "description": "Robot Framework, Kubernetes operators, custom frameworks",
+          "observable_behaviors": ["Selects frameworks", "Develops automation", "Maintains code", "Supports users"],
+          "measurable_outcomes": ["Framework adoption >80%", "Automation success >95%", "Support tickets reduced"]
+        },
+        {
+          "name": "Error Handling & Logging",
+          "description": "Exception handling, comprehensive logging, debugging",
+          "observable_behaviors": ["Handles errors gracefully", "Logs appropriately", "Debugs issues", "Provides diagnostics"],
+          "measurable_outcomes": ["Unhandled exceptions <1%", "Log signal-to-noise >70%", "MTTR decreased 50%"]
+        },
+        {
+          "name": "API Interaction",
+          "description": "REST APIs, HTTP clients, API authentication",
+          "observable_behaviors": ["Uses HTTP clients", "Handles authentication", "Manages retries", "Parses responses"],
+          "measurable_outcomes": ["API call success >99.5%", "Retry handling effective", "Error handling complete"]
+        },
+        {
+          "name": "Testing & Documentation",
+          "description": "Unit tests, integration tests, code documentation",
+          "observable_behaviors": ["Writes tests", "Tests edge cases", "Documents code", "Maintains examples"],
+          "measurable_outcomes": ["Test coverage >80%", "Documentation completeness >90%", "Usability verified"]
+        }
+      ],
+      "risk_indicators": [
+        "Brittle automation",
+        "Inadequate error handling",
+        "Undocumented scripts",
+        "Poor logging"
+      ]
+    },
+    {
+      "id": "databases",
+      "name": "Databases",
+      "category": "data",
+      "description": "Database design, SQL, NoSQL, performance tuning, replication, backup",
+      "key_competencies": [
+        {
+          "name": "Relational Database Design",
+          "description": "Schema design, normalization, index strategies",
+          "observable_behaviors": ["Designs schemas", "Optimizes structure", "Creates indices", "Performs normalization"],
+          "measurable_outcomes": ["Query performance <100ms", "Storage efficiency >80%", "Integrity constraints verified"]
+        },
+        {
+          "name": "SQL Query Optimization",
+          "description": "Query analysis, execution plans, query tuning",
+          "observable_behaviors": ["Analyzes slow queries", "Optimizes execution plans", "Tunes indices", "Documents decisions"],
+          "measurable_outcomes": ["Query time reduced 50%+", "Full table scans eliminated", "Resource usage optimized"]
+        },
+        {
+          "name": "Database Replication & HA",
+          "description": "Master-slave setup, multi-master, failover strategies",
+          "observable_behaviors": ["Sets up replication", "Configures failover", "Tests recovery", "Monitors replication lag"],
+          "measurable_outcomes": ["Replication lag <1sec", "RPO <1min", "Failover time <30sec"]
+        },
+        {
+          "name": "NoSQL Databases",
+          "description": "MongoDB, Cassandra, DynamoDB, document databases",
+          "observable_behaviors": ["Selects NoSQL database", "Designs schemas", "Tunes performance", "Manages scaling"],
+          "measurable_outcomes": ["Query latency <100ms", "Scalability demonstrated", "Consistency requirements met"]
+        },
+        {
+          "name": "Backup & Recovery",
+          "description": "Backup strategies, PITR, restore procedures",
+          "observable_behaviors": ["Creates backup policies", "Tests restores", "Maintains PITR", "Documents procedures"],
+          "measurable_outcomes": ["Backup success rate 100%", "Recovery time <1hr", "Data loss prevention verified"]
+        },
+        {
+          "name": "Database Security",
+          "description": "User authentication, encryption, audit logging, access control",
+          "observable_behaviors": ["Sets database permissions", "Enables encryption", "Configures auditing", "Reviews access"],
+          "measurable_outcomes": ["Unauthorized access prevented", "Encryption comprehensive", "Audit trail complete"]
+        }
+      ],
+      "risk_indicators": [
+        "Slow query performance",
+        "Missing backups",
+        "Replication lag",
+        "Inadequate access controls"
+      ]
+    },
+    {
+      "id": "api_integration",
+      "name": "API Integration & Development",
+      "category": "development",
+      "description": "REST API design, API clients, integration patterns, API management",
+      "key_competencies": [
+        {
+          "name": "REST API Design",
+          "description": "API endpoint design, versioning, resource modeling",
+          "observable_behaviors": ["Designs API endpoints", "Implements versioning", "Applies REST principles", "Documents APIs"],
+          "measurable_outcomes": ["API consistency verified", "Version compatibility maintained", "Documentation complete"]
+        },
+        {
+          "name": "HTTP & Request/Response",
+          "description": "HTTP methods, status codes, headers, payload handling",
+          "observable_behaviors": ["Uses HTTP correctly", "Handles status codes", "Manages headers", "Validates payloads"],
+          "measurable_outcomes": ["Status code accuracy 100%", "Header handling correct", "Payload validation complete"]
+        },
+        {
+          "name": "API Authentication & Security",
+          "description": "OAuth, API keys, JWT, rate limiting, input validation",
+          "observable_behaviors": ["Implements authentication", "Uses secure patterns", "Enforces rate limits", "Validates input"],
+          "measurable_outcomes": ["Unauthorized access prevented", "Rate limits effective", "Injection attacks prevented"]
+        },
+        {
+          "name": "API Clients & SDKs",
+          "description": "Client library development, SDK maintenance, documentation",
+          "observable_behaviors": ["Develops client libraries", "Maintains SDKs", "Provides examples", "Supports users"],
+          "measurable_outcomes": ["Library adoption >80%", "Error rate <1%", "Support overhead reduced"]
+        },
+        {
+          "name": "API Testing",
+          "description": "API test automation, integration testing, mocking",
+          "observable_behaviors": ["Writes API tests", "Tests integrations", "Uses mocks", "Handles edge cases"],
+          "measurable_outcomes": ["Test coverage >80%", "Execution time <5min", "Defect detection early"]
+        },
+        {
+          "name": "API Gateway & Management",
+          "description": "API gateway deployment, traffic management, developer portal",
+          "observable_behaviors": ["Configures API gateway", "Manages routing", "Enforces policies", "Supports developers"],
+          "measurable_outcomes": ["Gateway availability >99.9%", "Latency <50ms", "Developer satisfaction high"]
+        }
+      ],
+      "risk_indicators": [
+        "Weak API authentication",
+        "Missing rate limiting",
+        "Inadequate input validation",
+        "Poor API documentation"
+      ]
+    },
+    {
+      "id": "architecture_design",
+      "name": "Architecture & System Design",
+      "category": "governance",
+      "description": "System architecture, scalability design, fault tolerance, design patterns",
+      "key_competencies": [
+        {
+          "name": "Scalability Design",
+          "description": "Horizontal scaling, load distribution, stateless design",
+          "observable_behaviors": ["Designs scalable systems", "Plans load distribution", "Implements sharding", "Tests scaling"],
+          "measurable_outcomes": ["Linear scaling up to 10x", "Bottleneck identification complete", "Scaling automatic"]
+        },
+        {
+          "name": "Fault Tolerance & Resilience",
+          "description": "Redundancy, failover, circuit breakers, graceful degradation",
+          "observable_behaviors": ["Designs redundancy", "Implements failover", "Uses circuit breakers", "Degrades gracefully"],
+          "measurable_outcomes": ["Availability >99.9%", "Failover time <5sec", "Cascading failures prevented"]
+        },
+        {
+          "name": "Microservices Architecture",
+          "description": "Service decomposition, service communication, distributed transactions",
+          "observable_behaviors": ["Decomposes systems", "Designs service boundaries", "Manages dependencies", "Handles transactions"],
+          "measurable_outcomes": ["Service independence achieved", "Deployment frequency >daily", "End-to-end latency <500ms"]
+        },
+        {
+          "name": "Data Architecture",
+          "description": "Data flow design, database selection, eventual consistency",
+          "observable_behaviors": ["Designs data flows", "Selects databases", "Handles consistency", "Plans data retention"],
+          "measurable_outcomes": ["Data consistency achieved", "Query latency <100ms", "Retention policy compliance"]
+        },
+        {
+          "name": "Security Architecture",
+          "description": "Defense-in-depth, threat modeling, security boundaries",
+          "observable_behaviors": ["Conducts threat modeling", "Designs security zones", "Implements controls", "Validates design"],
+          "measurable_outcomes": ["Security audit >95%", "Threats mitigated >90%", "Compliance achieved"]
+        },
+        {
+          "name": "Technology Selection",
+          "description": "Framework/tool evaluation, trade-off analysis, vendor assessment",
+          "observable_behaviors": ["Evaluates technologies", "Analyzes trade-offs", "Documents decisions", "Justifies choices"],
+          "measurable_outcomes": ["Technology selections aligned with strategy", "Vendor lock-in minimized", "ROI achieved"]
+        }
+      ],
+      "risk_indicators": [
+        "Single points of failure",
+        "Inadequate scalability",
+        "Security design flaws",
+        "Poor technology choices"
+      ]
+    },
+    {
+      "id": "performance_engineering",
+      "name": "Performance Engineering",
+      "category": "operations",
+      "description": "Performance testing, profiling, optimization, capacity analysis",
+      "key_competencies": [
+        {
+          "name": "Performance Testing",
+          "description": "Load testing, stress testing, endurance testing, benchmarking",
+          "observable_behaviors": ["Designs test scenarios", "Runs load tests", "Analyzes results", "Identifies bottlenecks"],
+          "measurable_outcomes": ["Test coverage complete", "Performance baselines established", "Bottleneck analysis thorough"]
+        },
+        {
+          "name": "Profiling & Analysis",
+          "description": "CPU profiling, memory profiling, I/O analysis",
+          "observable_behaviors": ["Profiles applications", "Analyzes profiles", "Identifies hot spots", "Recommends optimizations"],
+          "measurable_outcomes": ["Hot spot identification >95% accurate", "Optimization recommendations accepted >80%"]
+        },
+        {
+          "name": "Application Optimization",
+          "description": "Code optimization, caching strategies, algorithm improvements",
+          "observable_behaviors": ["Optimizes code", "Implements caching", "Improves algorithms", "Validates improvements"],
+          "measurable_outcomes": ["Performance improvement 20-50%", "Code clarity maintained", "Regression tests pass"]
+        },
+        {
+          "name": "Database Performance",
+          "description": "Query optimization, indexing strategies, execution plan analysis",
+          "observable_behaviors": ["Analyzes slow queries", "Optimizes indices", "Tunes queries", "Tests improvements"],
+          "measurable_outcomes": ["Query time reduced 50%+", "Index bloat minimized", "Plans efficient"]
+        },
+        {
+          "name": "Infrastructure Performance",
+          "description": "Resource utilization, bottleneck identification, hardware optimization",
+          "observable_behaviors": ["Monitors utilization", "Identifies bottlenecks", "Tunes infrastructure", "Plans capacity"],
+          "measurable_outcomes": ["Utilization 70-80% optimal", "Bottlenecks eliminated", "Headroom maintained"]
+        },
+        {
+          "name": "Performance Monitoring",
+          "description": "Metric collection, trend analysis, regression detection",
+          "observable_behaviors": ["Collects metrics", "Analyzes trends", "Detects regressions", "Alerts appropriately"],
+          "measurable_outcomes": ["Metric coverage complete", "Regression detection >90%", "Alerts actionable"]
+        }
+      ],
+      "risk_indicators": [
+        "Performance degradation",
+        "Slow query trending",
+        "Resource exhaustion",
+        "Missing baselines"
+      ]
+    },
+    {
+      "id": "finops",
+      "name": "FinOps & Cost Management",
+      "category": "governance",
+      "description": "Cloud cost optimization, budgeting, chargeback, FinOps practices",
+      "key_competencies": [
+        {
+          "name": "Cloud Cost Analysis",
+          "description": "Cost breakdown, cost attribution, spending analysis",
+          "observable_behaviors": ["Analyzes cloud costs", "Attributes costs", "Identifies anomalies", "Trends spending"],
+          "measurable_outcomes": ["Cost visibility 100%", "Attribution accuracy >95%", "Anomaly detection timely"]
+        },
+        {
+          "name": "Cost Optimization",
+          "description": "Instance right-sizing, reserved instances, spot pricing, volume discounts",
+          "observable_behaviors": ["Right-sizes instances", "Uses RI/spot effectively", "Negotiates volume discounts", "Tracks savings"],
+          "measurable_outcomes": ["Cost reduction 15-30%", "Savings tracked >90%", "ROI >200%"]
+        },
+        {
+          "name": "FinOps Governance",
+          "description": "Budget controls, chargeback models, cost policies",
+          "observable_behaviors": ["Creates budgets", "Implements controls", "Manages chargeback", "Enforces policies"],
+          "measurable_outcomes": ["Budget variance <10%", "Overspend incidents <5/year", "Policy compliance >95%"]
+        },
+        {
+          "name": "Infrastructure Efficiency",
+          "description": "Resource consolidation, waste elimination, utilization optimization",
+          "observable_behaviors": ["Identifies waste", "Consolidates resources", "Eliminates unused", "Optimizes utilization"],
+          "measurable_outcomes": ["Waste eliminated >20%", "Consolidation successful", "Utilization improved 30%+"]
+        },
+        {
+          "name": "FinOps Tooling",
+          "description": "Cost management platforms, billing tools, forecasting",
+          "observable_behaviors": ["Uses FinOps tools", "Configures billing", "Forecasts costs", "Provides dashboards"],
+          "measurable_outcomes": ["Tool adoption >90%", "Forecast accuracy >85%", "Dashboard usage high"]
+        },
+        {
+          "name": "ROI Analysis",
+          "description": "Return on investment calculations, cost-benefit analysis",
+          "observable_behaviors": ["Calculates ROI", "Analyzes alternatives", "Justifies investments", "Tracks returns"],
+          "measurable_outcomes": ["ROI analysis complete before decisions", "Tracking >95%", "Post-investment reviews performed"]
+        }
+      ],
+      "risk_indicators": [
+        "Uncontrolled cloud spending",
+        "Underutilized resources",
+        "Missing cost visibility",
+        "No budget controls"
+      ]
+    },
+    {
+      "id": "compliance_governance",
+      "name": "Compliance & Governance",
+      "category": "governance",
+      "description": "Regulatory compliance, audit management, governance frameworks, risk management",
+      "key_competencies": [
+        {
+          "name": "Compliance Framework Implementation",
+          "description": "HIPAA, PCI-DSS, SOC 2, GDPR, ISO compliance",
+          "observable_behaviors": ["Maps requirements", "Implements controls", "Documents compliance", "Passes audits"],
+          "measurable_outcomes": ["Compliance score >95%", "Audit findings minimal", "Evidence maintained complete"]
+        },
+        {
+          "name": "Audit Management",
+          "description": "Audit planning, evidence collection, finding remediation",
+          "observable_behaviors": ["Plans audits", "Collects evidence", "Remediates findings", "Documents resolution"],
+          "measurable_outcomes": ["Audit findings <5", "Remediation time <30 days", "No repeat findings"]
+        },
+        {
+          "name": "Risk Management",
+          "description": "Risk assessment, risk registers, mitigation planning",
+          "observable_behaviors": ["Assesses risks", "Maintains risk register", "Plans mitigations", "Monitors status"],
+          "measurable_outcomes": ["Risk register comprehensive", "Mitigation plans in place", "Risk exposure trending down"]
+        },
+        {
+          "name": "Change Management",
+          "description": "Change control processes, CAB procedures, change tracking",
+          "observable_behaviors": ["Manages changes", "CAB coordination", "Tracks changes", "Communicates changes"],
+          "measurable_outcomes": ["Change approval rate >95%", "Unauthorized changes <1%", "Audit trail complete"]
+        },
+        {
+          "name": "Policy & Documentation",
+          "description": "Policy creation, procedures, operational runbooks",
+          "observable_behaviors": ["Creates policies", "Documents procedures", "Updates documentation", "Trains staff"],
+          "measurable_outcomes": ["Policy coverage complete", "Documentation >90% current", "Training completion >95%"]
+        },
+        {
+          "name": "Data Governance",
+          "description": "Data classification, retention policies, data handling",
+          "observable_behaviors": ["Classifies data", "Defines retention", "Enforces handling", "Audits compliance"],
+          "measurable_outcomes": ["Data classification 100%", "Retention compliance >98%", "Data breaches prevented"]
+        }
+      ],
+      "risk_indicators": [
+        "Audit findings increasing",
+        "Policy violations",
+        "Missing documentation",
+        "Incomplete risk register"
+      ]
+    },
+    {
+      "id": "data_engineering",
+      "name": "Data Engineering",
+      "category": "data",
+      "description": "Data pipelines, ETL/ELT, data quality, big data technologies",
+      "key_competencies": [
+        {
+          "name": "Data Pipeline Design",
+          "description": "ETL/ELT architecture, data flow design, orchestration",
+          "observable_behaviors": ["Designs pipelines", "Implements ETL/ELT", "Orchestrates jobs", "Monitors pipelines"],
+          "measurable_outcomes": ["Pipeline uptime >99.5%", "Data latency <1hr", "Orchestration automated >95%"]
+        },
+        {
+          "name": "Big Data Technologies",
+          "description": "Spark, Hadoop, data warehouses, distributed processing",
+          "observable_behaviors": ["Uses big data tools", "Designs distributed jobs", "Optimizes performance", "Manages clusters"],
+          "measurable_outcomes": ["Job execution optimized", "Cluster utilization >70%", "Processing time reduced"]
+        },
+        {
+          "name": "Data Quality",
+          "description": "Data validation, quality metrics, anomaly detection",
+          "observable_behaviors": ["Validates data", "Measures quality", "Detects anomalies", "Remediates issues"],
+          "measurable_outcomes": ["Data quality score >95%", "Issues detected >90%", "Resolution time <1day"]
+        },
+        {
+          "name": "Data Integration",
+          "description": "APIs, data connectors, third-party data sources",
+          "observable_behaviors": ["Integrates data sources", "Uses connectors", "Manages APIs", "Handles errors"],
+          "measurable_outcomes": ["Integration success >99%", "Latency <100ms per source", "Error handling >99.5%"]
+        },
+        {
+          "name": "Data Warehousing",
+          "description": "Data warehouse design, dimensional modeling, OLAP",
+          "observable_behaviors": ["Designs warehouse", "Creates dimensions", "Optimizes queries", "Manages growth"],
+          "measurable_outcomes": ["Query performance <5sec", "Storage efficiency >80%", "Scalability to 100B+ rows"]
+        },
+        {
+          "name": "Stream Processing",
+          "description": "Kafka, Flink, real-time data processing",
+          "observable_behaviors": ["Designs stream pipelines", "Implements processors", "Handles state", "Monitors streams"],
+          "measurable_outcomes": ["Latency <100ms", "Throughput >100K events/sec", "Data loss <0.1%"]
+        }
+      ],
+      "risk_indicators": [
+        "Data quality issues",
+        "Pipeline failures",
+        "Data staleness",
+        "Poor integration"
+      ]
+    },
+    {
+      "id": "ai_ml_infrastructure",
+      "name": "AI/ML Infrastructure",
+      "category": "data",
+      "description": "ML model serving, ML operations, GPU management, feature stores",
+      "key_competencies": [
+        {
+          "name": "ML Model Deployment",
+          "description": "Model serving, A/B testing, model versioning",
+          "observable_behaviors": ["Deploys models", "Implements A/B tests", "Versions models", "Monitors performance"],
+          "measurable_outcomes": ["Model deployment <5min", "A/B test infrastructure working", "Rollback time <1min"]
+        },
+        {
+          "name": "ML Operations (MLOps)",
+          "description": "Model training automation, retraining pipelines, drift detection",
+          "observable_behaviors": ["Automates training", "Implements retraining", "Detects drift", "Manages experiments"],
+          "measurable_outcomes": ["Training pipeline success >95%", "Drift detected <1day", "Experiment tracking complete"]
+        },
+        {
+          "name": "Feature Store Management",
+          "description": "Feature engineering, feature store setup, feature lineage",
+          "observable_behaviors": ["Engineers features", "Sets up feature store", "Tracks lineage", "Enables discovery"],
+          "measurable_outcomes": ["Feature reusability >80%", "Feature latency <100ms", "Lineage visibility complete"]
+        },
+        {
+          "name": "GPU & Hardware Management",
+          "description": "GPU cluster management, resource allocation, optimization",
+          "observable_behaviors": ["Manages GPU clusters", "Allocates resources", "Optimizes utilization", "Monitors health"],
+          "measurable_outcomes": ["Utilization >70%", "Allocation fairness >90%", "Hardware health >99%"]
+        },
+        {
+          "name": "Model Monitoring",
+          "description": "Model performance monitoring, prediction quality checks",
+          "observable_behaviors": ["Monitors predictions", "Tracks metrics", "Detects degradation", "Alerts on issues"],
+          "measurable_outcomes": ["Metric coverage complete", "Degradation detection <1day", "Alert accuracy >85%"]
+        },
+        {
+          "name": "Containerized ML",
+          "description": "Docker for ML, Kubernetes ML workloads, reproducibility",
+          "observable_behaviors": ["Containerizes models", "Deploys on Kubernetes", "Ensures reproducibility", "Tests containers"],
+          "measurable_outcomes": ["Container build time <10min", "Deployment success >99%", "Reproducibility verified"]
+        }
+      ],
+      "risk_indicators": [
+        "Model performance degradation",
+        "Data drift uncaught",
+        "GPU resource contention",
+        "Unreproducible models"
+      ]
+    },
+    {
+      "id": "application_deployment",
+      "name": "Application Deployment",
+      "category": "development",
+      "description": "Application deployment strategies, packaging, blue-green deployments, rollback procedures",
+      "key_competencies": [
+        {
+          "name": "Deployment Strategies",
+          "description": "Blue-green, canary, rolling deployments, A/B deployments",
+          "observable_behaviors": ["Implements strategies", "Tests deployments", "Handles rollbacks", "Monitors metrics"],
+          "measurable_outcomes": ["Deployment success >99%", "Rollback time <5min", "User impact minimized"]
+        },
+        {
+          "name": "Application Packaging",
+          "description": "Artifact creation, packaging formats, distribution",
+          "observable_behaviors": ["Creates packages", "Manages artifacts", "Distributes packages", "Maintains versions"],
+          "measurable_outcomes": ["Package creation <5min", "Integrity verified >99%", "Distribution reliable"]
+        },
+        {
+          "name": "Runtime Management",
+          "description": "Process management, resource limits, health checks",
+          "observable_behaviors": ["Manages processes", "Sets limits", "Implements health checks", "Handles restarts"],
+          "measurable_outcomes": ["Uptime >99.9%", "Resource limits enforced", "Restart handling correct"]
+        },
+        {
+          "name": "Configuration Management",
+          "description": "Application config, environment-specific settings, secrets",
+          "observable_behaviors": ["Manages configs", "Implements env-specific", "Handles secrets", "Validates configs"],
+          "measurable_outcomes": ["Config consistency 100%", "Secrets never in code", "Config validation >99%"]
+        },
+        {
+          "name": "Deployment Automation",
+          "description": "Automated deployments, deployment orchestration, scheduling",
+          "observable_behaviors": ["Automates deployments", "Orchestrates process", "Schedules releases", "Reports status"],
+          "measurable_outcomes": ["Manual effort <5% of deployments", "Orchestration success >99%", "Release predictability high"]
+        },
+        {
+          "name": "Zero-Downtime Deployments",
+          "description": "Database migrations, schema versioning, backwards compatibility",
+          "observable_behaviors": ["Plans migrations", "Implements versioning", "Tests compatibility", "Monitors impact"],
+          "measurable_outcomes": ["Deployment downtime 0sec", "Migration success 100%", "Rollback available"]
+        }
+      ],
+      "risk_indicators": [
+        "Deployment failures",
+        "Long deployment windows",
+        "Slow rollback capability",
+        "Configuration management gaps"
+      ]
+    },
+    {
+      "id": "middleware",
+      "name": "Middleware & Integration",
+      "category": "infrastructure",
+      "description": "Message brokers, service buses, middleware platforms, integration patterns",
+      "key_competencies": [
+        {
+          "name": "Message Broker Management",
+          "description": "Kafka, RabbitMQ, message queue administration",
+          "observable_behaviors": ["Configures brokers", "Manages topics/queues", "Monitors throughput", "Handles failures"],
+          "measurable_outcomes": ["Broker availability >99.9%", "Message latency <100ms", "Throughput capacity planned"]
+        },
+        {
+          "name": "Asynchronous Communication",
+          "description": "Message patterns, event-driven architecture, choreography",
+          "observable_behaviors": ["Implements patterns", "Designs events", "Manages choreography", "Handles failures"],
+          "measurable_outcomes": ["Message delivery >99.99%", "Decoupling achieved", "Scalability improved"]
+        },
+        {
+          "name": "Transaction & Consistency",
+          "description": "Distributed transactions, saga pattern, eventual consistency",
+          "observable_behaviors": ["Implements patterns", "Handles consistency", "Manages state", "Tests edge cases"],
+          "measurable_outcomes": ["Data consistency achieved", "Transaction success >99.9%", "Conflicts handled"]
+        },
+        {
+          "name": "Middleware Tuning",
+          "description": "Performance optimization, throughput maximization, latency reduction",
+          "observable_behaviors": ["Profiles middleware", "Tunes parameters", "Optimizes batching", "Tests improvements"],
+          "measurable_outcomes": ["Throughput +30%", "Latency -50%", "Resource efficiency improved"]
+        },
+        {
+          "name": "Integration Patterns",
+          "description": "Service integration, API patterns, choreography vs orchestration",
+          "observable_behaviors": ["Designs integrations", "Selects patterns", "Implements orchestration", "Validates design"],
+          "measurable_outcomes": ["Integration success >99%", "Coupling minimized", "Maintainability high"]
+        },
+        {
+          "name": "Dead Letter Handling",
+          "description": "Poison messages, retry logic, error handling",
+          "observable_behaviors": ["Implements retry", "Manages DLQ", "Handles poison", "Investigates issues"],
+          "measurable_outcomes": ["Message loss <0.1%", "Retry success >95%", "Investigation timely"]
+        }
+      ],
+      "risk_indicators": [
+        "Message loss",
+        "Middleware bottlenecks",
+        "Unhandled dead letters",
+        "Coupling between services"
+      ]
+    },
+    {
+      "id": "backup_disaster_recovery",
+      "name": "Backup & Disaster Recovery",
+      "category": "infrastructure",
+      "description": "Backup strategies, DR planning, recovery testing, RTO/RPO management",
+      "key_competencies": [
+        {
+          "name": "Backup Strategy Design",
+          "description": "Backup type selection, frequency, retention policies",
+          "observable_behaviors": ["Designs backup strategy", "Selects backup types", "Defines retention", "Documents strategy"],
+          "measurable_outcomes": ["Backup coverage 100%", "Retention policy clear", "Storage efficient"]
+        },
+        {
+          "name": "Backup Implementation",
+          "description": "Backup tool configuration, automated backups, verification",
+          "observable_behaviors": ["Configures backup tools", "Automates backups", "Verifies integrity", "Tests restores"],
+          "measurable_outcomes": ["Backup success rate >99.9%", "Verification automated", "Test frequency appropriate"]
+        },
+        {
+          "name": "DR Planning",
+          "description": "DR strategy, RPO/RTO definition, failover procedures",
+          "observable_behaviors": ["Plans DR strategy", "Defines RPO/RTO", "Documents procedures", "Communicates plan"],
+          "measurable_outcomes": ["DR plan documented", "RTO <1hr", "RPO <15min", "Stakeholder awareness high"]
+        },
+        {
+          "name": "Disaster Recovery Testing",
+          "description": "DR drills, failover testing, recovery validation",
+          "observable_behaviors": ["Conducts DR tests", "Tests failover", "Validates recovery", "Documents results"],
+          "measurable_outcomes": ["Test frequency >=quarterly", "Test success rate >90%", "Findings addressed promptly"]
+        },
+        {
+          "name": "Recovery Procedures",
+          "description": "Runbooks, recovery sequences, data restoration",
+          "observable_behaviors": ["Documents procedures", "Tests procedures", "Validates sequences", "Updates as needed"],
+          "measurable_outcomes": ["Runbook completeness >90%", "Recovery time <1hr", "Accuracy 100%"]
+        },
+        {
+          "name": "Geographically Distributed Backups",
+          "description": "Multi-region backup, cross-region replication, offsite storage",
+          "observable_behaviors": ["Replicates backups", "Uses multiple regions", "Validates availability", "Tests recovery"],
+          "measurable_outcomes": ["Backup sites >1", "Replication lag <1hr", "Recovery from any site viable"]
+        }
+      ],
+      "risk_indicators": [
+        "No tested backups",
+        "Single backup location",
+        "Undefined RTO/RPO",
+        "Backup failures"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "id": "system_administrator",
+      "name": "System Administrator",
+      "category": "infrastructure",
+      "description": "Manages OS-level infrastructure, user accounts, system security and stability",
+      "competency_requirements": [
+        {"domain_id": "operating_systems", "weight": 0.25, "minimum_level": 2},
+        {"domain_id": "security_hardening", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "backup_disaster_recovery", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "identity_access_management", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "automation_scripting", "weight": 0.15, "minimum_level": 1},
+        {"domain_id": "observability_monitoring", "weight": 0.10, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "linux_engineer",
+      "name": "Linux Engineer",
+      "category": "infrastructure",
+      "description": "Specializes in Linux system administration, kernel tuning, performance optimization",
+      "competency_requirements": [
+        {"domain_id": "operating_systems", "weight": 0.35, "minimum_level": 3},
+        {"domain_id": "automation_scripting", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "networking", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "security_hardening", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "performance_engineering", "weight": 0.10, "minimum_level": 2},
+        {"domain_id": "observability_monitoring", "weight": 0.05, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "windows_engineer",
+      "name": "Windows Engineer",
+      "category": "infrastructure",
+      "description": "Specializes in Windows Server administration, Active Directory, PowerShell",
+      "competency_requirements": [
+        {"domain_id": "operating_systems", "weight": 0.35, "minimum_level": 3},
+        {"domain_id": "identity_access_management", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "automation_scripting", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "security_hardening", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "networking", "weight": 0.10, "minimum_level": 1},
+        {"domain_id": "observability_monitoring", "weight": 0.05, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "network_engineer",
+      "name": "Network Engineer",
+      "category": "infrastructure",
+      "description": "Designs and manages network infrastructure, routing, security",
+      "competency_requirements": [
+        {"domain_id": "networking", "weight": 0.35, "minimum_level": 3},
+        {"domain_id": "security_hardening", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "cloud_computing", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "observability_monitoring", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "automation_scripting", "weight": 0.10, "minimum_level": 1},
+        {"domain_id": "operating_systems", "weight": 0.05, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "cloud_engineer",
+      "name": "Cloud Engineer",
+      "category": "cloud",
+      "description": "Manages cloud infrastructure, cloud services, multi-cloud architectures",
+      "competency_requirements": [
+        {"domain_id": "cloud_computing", "weight": 0.30, "minimum_level": 3},
+        {"domain_id": "infrastructure_as_code", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "security_hardening", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "networking", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "finops", "weight": 0.10, "minimum_level": 2},
+        {"domain_id": "observability_monitoring", "weight": 0.10, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "devops_engineer",
+      "name": "DevOps Engineer",
+      "category": "development",
+      "description": "Bridges development and operations, manages CI/CD, automation",
+      "competency_requirements": [
+        {"domain_id": "devops_cicd", "weight": 0.25, "minimum_level": 3},
+        {"domain_id": "infrastructure_as_code", "weight": 0.20, "minimum_level": 3},
+        {"domain_id": "automation_scripting", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "cloud_computing", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "observability_monitoring", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "application_deployment", "weight": 0.10, "minimum_level": 2}
+      ]
+    },
+    {
+      "id": "sre",
+      "name": "Site Reliability Engineer",
+      "category": "operations",
+      "description": "Focuses on system reliability, availability, performance, and automation",
+      "competency_requirements": [
+        {"domain_id": "sre_reliability", "weight": 0.25, "minimum_level": 3},
+        {"domain_id": "observability_monitoring", "weight": 0.20, "minimum_level": 3},
+        {"domain_id": "incident_problem_management", "weight": 0.15, "minimum_level": 3},
+        {"domain_id": "automation_scripting", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "performance_engineering", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "cloud_computing", "weight": 0.10, "minimum_level": 2}
+      ]
+    },
+    {
+      "id": "platform_engineer",
+      "name": "Platform Engineer",
+      "category": "infrastructure",
+      "description": "Builds and maintains platform infrastructure, abstractions for developers",
+      "competency_requirements": [
+        {"domain_id": "virtualization_containers", "weight": 0.20, "minimum_level": 3},
+        {"domain_id": "infrastructure_as_code", "weight": 0.20, "minimum_level": 3},
+        {"domain_id": "devops_cicd", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "cloud_computing", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "architecture_design", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "observability_monitoring", "weight": 0.15, "minimum_level": 2}
+      ]
+    },
+    {
+      "id": "kubernetes_engineer",
+      "name": "Kubernetes Engineer",
+      "category": "infrastructure",
+      "description": "Specializes in Kubernetes cluster management and orchestration",
+      "competency_requirements": [
+        {"domain_id": "virtualization_containers", "weight": 0.35, "minimum_level": 3},
+        {"domain_id": "cloud_computing", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "networking", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "security_hardening", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "observability_monitoring", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "automation_scripting", "weight": 0.05, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "security_engineer",
+      "name": "Security Engineer",
+      "category": "security",
+      "description": "Designs and implements security controls, threat modeling",
+      "competency_requirements": [
+        {"domain_id": "security_hardening", "weight": 0.25, "minimum_level": 3},
+        {"domain_id": "identity_access_management", "weight": 0.20, "minimum_level": 3},
+        {"domain_id": "compliance_governance", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "cloud_computing", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "observability_monitoring", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "networking", "weight": 0.10, "minimum_level": 2}
+      ]
+    },
+    {
+      "id": "soc_analyst",
+      "name": "SOC Analyst",
+      "category": "security",
+      "description": "Monitors security events, investigates incidents, threat analysis",
+      "competency_requirements": [
+        {"domain_id": "observability_monitoring", "weight": 0.25, "minimum_level": 2},
+        {"domain_id": "security_hardening", "weight": 0.25, "minimum_level": 2},
+        {"domain_id": "incident_problem_management", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "compliance_governance", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "identity_access_management", "weight": 0.10, "minimum_level": 1},
+        {"domain_id": "networking", "weight": 0.05, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "iam_engineer",
+      "name": "IAM Engineer",
+      "category": "security",
+      "description": "Manages identity and access control systems, authentication, authorization",
+      "competency_requirements": [
+        {"domain_id": "identity_access_management", "weight": 0.35, "minimum_level": 3},
+        {"domain_id": "security_hardening", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "compliance_governance", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "observability_monitoring", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "automation_scripting", "weight": 0.10, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "data_engineer",
+      "name": "Data Engineer",
+      "category": "data",
+      "description": "Builds data pipelines, data infrastructure, ETL systems",
+      "competency_requirements": [
+        {"domain_id": "data_engineering", "weight": 0.30, "minimum_level": 3},
+        {"domain_id": "databases", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "automation_scripting", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "cloud_computing", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "observability_monitoring", "weight": 0.10, "minimum_level": 2},
+        {"domain_id": "devops_cicd", "weight": 0.10, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "database_administrator",
+      "name": "Database Administrator",
+      "category": "data",
+      "description": "Manages database systems, performance, backup, recovery",
+      "competency_requirements": [
+        {"domain_id": "databases", "weight": 0.35, "minimum_level": 3},
+        {"domain_id": "backup_disaster_recovery", "weight": 0.20, "minimum_level": 3},
+        {"domain_id": "security_hardening", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "performance_engineering", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "observability_monitoring", "weight": 0.10, "minimum_level": 2},
+        {"domain_id": "automation_scripting", "weight": 0.05, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "backend_developer",
+      "name": "Backend Developer",
+      "category": "development",
+      "description": "Develops server-side applications, APIs, business logic",
+      "competency_requirements": [
+        {"domain_id": "api_integration", "weight": 0.25, "minimum_level": 2},
+        {"domain_id": "databases", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "automation_scripting", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "devops_cicd", "weight": 0.15, "minimum_level": 1},
+        {"domain_id": "observability_monitoring", "weight": 0.10, "minimum_level": 1},
+        {"domain_id": "security_hardening", "weight": 0.10, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "fullstack_developer",
+      "name": "Full-Stack Developer",
+      "category": "development",
+      "description": "Develops full application stack, frontend and backend",
+      "competency_requirements": [
+        {"domain_id": "api_integration", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "databases", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "automation_scripting", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "application_deployment", "weight": 0.15, "minimum_level": 1},
+        {"domain_id": "devops_cicd", "weight": 0.15, "minimum_level": 1},
+        {"domain_id": "observability_monitoring", "weight": 0.10, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "ai_engineer",
+      "name": "AI/ML Engineer",
+      "category": "data",
+      "description": "Develops AI/ML models, training, model development",
+      "competency_requirements": [
+        {"domain_id": "ai_ml_infrastructure", "weight": 0.30, "minimum_level": 2},
+        {"domain_id": "automation_scripting", "weight": 0.25, "minimum_level": 2},
+        {"domain_id": "data_engineering", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "devops_cicd", "weight": 0.15, "minimum_level": 1},
+        {"domain_id": "observability_monitoring", "weight": 0.10, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "mlops_engineer",
+      "name": "MLOps Engineer",
+      "category": "data",
+      "description": "Manages ML operations, model lifecycle, production ML systems",
+      "competency_requirements": [
+        {"domain_id": "ai_ml_infrastructure", "weight": 0.25, "minimum_level": 3},
+        {"domain_id": "devops_cicd", "weight": 0.25, "minimum_level": 3},
+        {"domain_id": "observability_monitoring", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "data_engineering", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "infrastructure_as_code", "weight": 0.10, "minimum_level": 2},
+        {"domain_id": "cloud_computing", "weight": 0.05, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "infrastructure_architect",
+      "name": "Infrastructure Architect",
+      "category": "architecture",
+      "description": "Designs enterprise infrastructure, cloud strategies, technical foundations",
+      "competency_requirements": [
+        {"domain_id": "architecture_design", "weight": 0.25, "minimum_level": 4},
+        {"domain_id": "cloud_computing", "weight": 0.20, "minimum_level": 3},
+        {"domain_id": "infrastructure_as_code", "weight": 0.15, "minimum_level": 3},
+        {"domain_id": "security_hardening", "weight": 0.15, "minimum_level": 3},
+        {"domain_id": "observability_monitoring", "weight": 0.10, "minimum_level": 2},
+        {"domain_id": "finops", "weight": 0.10, "minimum_level": 2},
+        {"domain_id": "compliance_governance", "weight": 0.05, "minimum_level": 2}
+      ]
+    },
+    {
+      "id": "enterprise_architect",
+      "name": "Enterprise Architect",
+      "category": "architecture",
+      "description": "Designs enterprise systems, strategy, technology governance",
+      "competency_requirements": [
+        {"domain_id": "architecture_design", "weight": 0.25, "minimum_level": 4},
+        {"domain_id": "cloud_computing", "weight": 0.15, "minimum_level": 3},
+        {"domain_id": "compliance_governance", "weight": 0.15, "minimum_level": 3},
+        {"domain_id": "finops", "weight": 0.15, "minimum_level": 3},
+        {"domain_id": "security_hardening", "weight": 0.15, "minimum_level": 3},
+        {"domain_id": "infrastructure_as_code", "weight": 0.10, "minimum_level": 2},
+        {"domain_id": "observability_monitoring", "weight": 0.05, "minimum_level": 2}
+      ]
+    },
+    {
+      "id": "solutions_architect",
+      "name": "Solutions Architect",
+      "category": "architecture",
+      "description": "Designs customer solutions, translates requirements to technical designs",
+      "competency_requirements": [
+        {"domain_id": "architecture_design", "weight": 0.25, "minimum_level": 3},
+        {"domain_id": "cloud_computing", "weight": 0.20, "minimum_level": 3},
+        {"domain_id": "api_integration", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "security_hardening", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "performance_engineering", "weight": 0.10, "minimum_level": 2},
+        {"domain_id": "devops_cicd", "weight": 0.10, "minimum_level": 2},
+        {"domain_id": "compliance_governance", "weight": 0.05, "minimum_level": 2}
+      ]
+    },
+    {
+      "id": "technical_project_manager",
+      "name": "Technical Project Manager",
+      "category": "management",
+      "description": "Manages technical projects, resource planning, technical coordination",
+      "competency_requirements": [
+        {"domain_id": "architecture_design", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "devops_cicd", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "cloud_computing", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "incident_problem_management", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "compliance_governance", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "finops", "weight": 0.10, "minimum_level": 2},
+        {"domain_id": "security_hardening", "weight": 0.10, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "incident_manager",
+      "name": "Incident Manager",
+      "category": "operations",
+      "description": "Manages incident response, coordination, communication",
+      "competency_requirements": [
+        {"domain_id": "incident_problem_management", "weight": 0.30, "minimum_level": 3},
+        {"domain_id": "observability_monitoring", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "sre_reliability", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "architecture_design", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "security_hardening", "weight": 0.10, "minimum_level": 1},
+        {"domain_id": "compliance_governance", "weight": 0.05, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "production_support_l2l3",
+      "name": "Production Support L2/L3",
+      "category": "operations",
+      "description": "Provides second/third-level production support, troubleshooting",
+      "competency_requirements": [
+        {"domain_id": "operating_systems", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "observability_monitoring", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "incident_problem_management", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "automation_scripting", "weight": 0.15, "minimum_level": 1},
+        {"domain_id": "databases", "weight": 0.10, "minimum_level": 1},
+        {"domain_id": "networking", "weight": 0.10, "minimum_level": 1},
+        {"domain_id": "application_deployment", "weight": 0.05, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "middleware_engineer",
+      "name": "Middleware Engineer",
+      "category": "infrastructure",
+      "description": "Manages middleware platforms, message brokers, integration",
+      "competency_requirements": [
+        {"domain_id": "middleware", "weight": 0.30, "minimum_level": 3},
+        {"domain_id": "automation_scripting", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "observability_monitoring", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "performance_engineering", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "security_hardening", "weight": 0.10, "minimum_level": 2},
+        {"domain_id": "operating_systems", "weight": 0.10, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "observability_engineer",
+      "name": "Observability Engineer",
+      "category": "operations",
+      "description": "Designs and implements observability solutions, monitoring",
+      "competency_requirements": [
+        {"domain_id": "observability_monitoring", "weight": 0.35, "minimum_level": 3},
+        {"domain_id": "automation_scripting", "weight": 0.20, "minimum_level": 2},
+        {"domain_id": "devops_cicd", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "performance_engineering", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "cloud_computing", "weight": 0.10, "minimum_level": 1},
+        {"domain_id": "architecture_design", "weight": 0.05, "minimum_level": 1}
+      ]
+    },
+    {
+      "id": "finops_analyst",
+      "name": "FinOps Analyst",
+      "category": "governance",
+      "description": "Analyzes cloud costs, recommends optimizations, manages budgets",
+      "competency_requirements": [
+        {"domain_id": "finops", "weight": 0.35, "minimum_level": 3},
+        {"domain_id": "cloud_computing", "weight": 0.25, "minimum_level": 2},
+        {"domain_id": "compliance_governance", "weight": 0.15, "minimum_level": 2},
+        {"domain_id": "observability_monitoring", "weight": 0.15, "minimum_level": 1},
+        {"domain_id": "architecture_design", "weight": 0.10, "minimum_level": 1}
+      ]
+    }
+  ],
+  "declarative_analysis": {
+    "extraction_dimensions": [
+      {
+        "id": "declared_skills",
+        "name": "Declared Skills",
+        "description": "Explicit skills listed in CV/profile",
+        "scoring_method": "Count matching competencies against domain definitions",
+        "weight": 0.25,
+        "scale": "0-100"
+      },
+      {
+        "id": "buzzword_density",
+        "name": "Buzzword Density",
+        "description": "Ratio of buzzwords to substantive technical content",
+        "scoring_method": "Calculate (substantive_mentions / total_mentions) * 100",
+        "weight": 0.15,
+        "scale": "0-100"
+      },
+      {
+        "id": "experience_depth",
+        "name": "Experience Depth",
+        "description": "Duration and progression in declared skills",
+        "scoring_method": "Years in role * specialization_coefficient",
+        "weight": 0.25,
+        "scale": "0-100"
+      },
+      {
+        "id": "tool_experience_coherence",
+        "name": "Tool Experience Coherence",
+        "description": "Consistency of tool experience with stated role",
+        "scoring_method": "Tools_aligned_with_role / total_tools",
+        "weight": 0.20,
+        "scale": "0-100"
+      },
+      {
+        "id": "production_exposure",
+        "name": "Production Exposure",
+        "description": "Evidence of production system involvement",
+        "scoring_method": "Scale based on incident handling, on-call, deployment experience",
+        "weight": 0.15,
+        "scale": "0-100"
+      }
+    ],
+    "declarative_coherence_score": {
+      "formula": "(declared_skills * 0.25 + buzzword_density * 0.15 + experience_depth * 0.25 + tool_coherence * 0.20 + production_exposure * 0.15) / 100",
+      "normalization": "min(max(score, 0), 100)",
+      "interpretation": "0-33% risky, 34-66% moderate, 67-100% strong"
+    },
+    "risk_flags": [
+      {
+        "name": "buzzword_inflation",
+        "description": "High ratio of buzzwords to substantive content",
+        "threshold": 0.3,
+        "remediation": "Request specific project examples"
+      },
+      {
+        "name": "experience_gap",
+        "description": "Large gap between declared and demonstrated experience",
+        "threshold": "detected via lab testing",
+        "remediation": "Conduct practical assessment"
+      },
+      {
+        "name": "tool_mismatch",
+        "description": "Tools don't align with stated specialization",
+        "threshold": 0.4,
+        "remediation": "Clarify tool selection rationale"
+      },
+      {
+        "name": "seniority_inflation",
+        "description": "Claimed level exceeds evidence",
+        "threshold": "detected via behavioral analysis",
+        "remediation": "Assess against proficiency model"
+      },
+      {
+        "name": "production_gap",
+        "description": "Minimal evidence of production system exposure",
+        "threshold": "no incidents, on-call, or deployments mentioned",
+        "remediation": "Request production experience details"
+      }
+    ]
+  },
+  "behavioral_layer": {
+    "team_roles": [
+      {
+        "id": "plant",
+        "name": "Plant (Creator/Innovator)",
+        "description": "Generates ideas, thinks creatively, challenges status quo",
+        "strengths": ["Innovation", "Lateral thinking", "Problem-solving creativity", "Strategic vision"],
+        "allowable_weaknesses": ["May overlook practical details", "Can be absent-minded", "May ignore implementation constraints"],
+        "technical_context_mapping": {
+          "best_for": ["Architecture design", "New technology evaluation", "Research and innovation", "Strategic planning"],
+          "roles": ["Infrastructure Architect", "Enterprise Architect", "Solutions Architect", "AI/ML Engineer"]
+        }
+      },
+      {
+        "id": "resource_investigator",
+        "name": "Resource Investigator (Explorer)",
+        "description": "Explores opportunities, networks, brings in information",
+        "strengths": ["Networking", "Opportunity spotting", "Communication", "Enthusiasm"],
+        "allowable_weaknesses": ["May lose interest after initial enthusiasm", "Can be over-optimistic", "May lose focus"],
+        "technical_context_mapping": {
+          "best_for": ["Vendor evaluation", "Tool selection", "Stakeholder engagement", "Cross-team collaboration"],
+          "roles": ["Solutions Architect", "Technical Project Manager", "Platform Engineer"]
+        }
+      },
+      {
+        "id": "coordinator",
+        "name": "Coordinator (Organizer)",
+        "description": "Brings order, delegates, focuses on goals",
+        "strengths": ["Organizing", "Delegation", "Goal-setting", "Facilitation"],
+        "allowable_weaknesses": ["May be overly controlling", "Can delegate unwisely", "May not handle complexity well"],
+        "technical_context_mapping": {
+          "best_for": ["Project management", "Process coordination", "Team leadership", "Incident command"],
+          "roles": ["Technical Project Manager", "Incident Manager", "SRE Manager"]
+        }
+      },
+      {
+        "id": "shaper",
+        "name": "Shaper (Driver)",
+        "description": "Drives action, pushes team forward, overcomes obstacles",
+        "strengths": ["Dynamism", "Determination", "Assertiveness", "Drive to achieve"],
+        "allowable_weaknesses": ["Can be abrasive", "May lack patience", "Can dominate discussions"],
+        "technical_context_mapping": {
+          "best_for": ["Crisis management", "Transformation initiatives", "Competitive environments", "High-pressure situations"],
+          "roles": ["Incident Manager", "Infrastructure Architect", "Enterprise Architect"]
+        }
+      },
+      {
+        "id": "monitor_evaluator",
+        "name": "Monitor-Evaluator (Analyzer)",
+        "description": "Analyzes options carefully, evaluates risks, maintains standards",
+        "strengths": ["Analysis", "Judgment", "Criticism", "Caution"],
+        "allowable_weaknesses": ["Can be over-analytical", "May lack initiative", "Can be overly critical"],
+        "technical_context_mapping": {
+          "best_for": ["Security analysis", "Compliance review", "Risk assessment", "Code review", "Architecture evaluation"],
+          "roles": ["Security Engineer", "Compliance Officer", "Observability Engineer", "Database Administrator"]
+        }
+      },
+      {
+        "id": "teamworker",
+        "name": "Teamworker (Supporter)",
+        "description": "Supports team members, promotes harmony, listens well",
+        "strengths": ["Cooperation", "Diplomacy", "Listening", "Support"],
+        "allowable_weaknesses": ["Difficulty making unpopular decisions", "Can be indecisive", "May be too accommodating"],
+        "technical_context_mapping": {
+          "best_for": ["Mentoring", "Knowledge sharing", "Team collaboration", "Support roles", "Onboarding"],
+          "roles": ["Production Support L2/L3", "Junior engineers in any role", "Knowledge management"]
+        }
+      },
+      {
+        "id": "implementer",
+        "name": "Implementer (Executor)",
+        "description": "Turns ideas into action, practical, reliable, methodical",
+        "strengths": ["Execution", "Reliability", "Discipline", "Consistency"],
+        "allowable_weaknesses": ["May lack flexibility", "Slow to adapt to change", "Limited innovation"],
+        "technical_context_mapping": {
+          "best_for": ["Operations", "Deployment", "Infrastructure automation", "Standard procedures", "On-call support"],
+          "roles": ["System Administrator", "Linux Engineer", "DevOps Engineer", "SRE", "Production Support"]
+        }
+      },
+      {
+        "id": "completer_finisher",
+        "name": "Completer-Finisher (Perfectionist)",
+        "description": "Ensures completion, attends to detail, quality-focused",
+        "strengths": ["Attention to detail", "Thoroughness", "Follow-through", "Quality focus"],
+        "allowable_weaknesses": ["May over-perfect", "Can miss big picture", "May be anxious"],
+        "technical_context_mapping": {
+          "best_for": ["Testing", "Documentation", "Code review", "Security hardening", "Disaster recovery testing"],
+          "roles": ["Security Engineer", "Database Administrator", "Observability Engineer", "QA-focused roles"]
+        }
+      },
+      {
+        "id": "specialist",
+        "name": "Specialist (Expert)",
+        "description": "Deep expertise in specific area, pride in technical knowledge",
+        "strengths": ["Expertise", "Specialization", "Technical depth", "Pride in work"],
+        "allowable_weaknesses": ["Limited breadth", "May be narrow-focused", "Can dismiss other perspectives"],
+        "technical_context_mapping": {
+          "best_for": ["Deep technical roles", "Specialized platforms", "Research", "Innovation in area of expertise"],
+          "roles": ["Kubernetes Engineer", "Database Administrator", "Security Engineer", "MLOps Engineer", "Data Engineer"]
+        }
+      }
+    ],
+    "context_weightings": {
+      "high_incident_environment": {
+        "description": "Incident-heavy environment requiring fast response",
+        "weighted_roles": [
+          {"role": "shaper", "weight": 0.20},
+          {"role": "implementer", "weight": 0.20},
+          {"role": "coordinator", "weight": 0.20},
+          {"role": "plant", "weight": 0.10},
+          {"role": "monitor_evaluator", "weight": 0.15},
+          {"role": "teamworker", "weight": 0.10},
+          {"role": "resource_investigator", "weight": 0.05}
+        ]
+      },
+      "autonomous_role": {
+        "description": "Independent work with minimal supervision",
+        "weighted_roles": [
+          {"role": "plant", "weight": 0.20},
+          {"role": "implementer", "weight": 0.20},
+          {"role": "specialist", "weight": 0.20},
+          {"role": "monitor_evaluator", "weight": 0.15},
+          {"role": "shaper", "weight": 0.15},
+          {"role": "completer_finisher", "weight": 0.10}
+        ]
+      },
+      "team_collaboration": {
+        "description": "High collaboration, cross-functional teamwork",
+        "weighted_roles": [
+          {"role": "teamworker", "weight": 0.20},
+          {"role": "coordinator", "weight": 0.20},
+          {"role": "resource_investigator", "weight": 0.15},
+          {"role": "plant", "weight": 0.15},
+          {"role": "implementer", "weight": 0.15},
+          {"role": "specialist", "weight": 0.10},
+          {"role": "shaper", "weight": 0.05}
+        ]
+      },
+      "leadership_exposure": {
+        "description": "Team leadership, mentoring, strategic influence",
+        "weighted_roles": [
+          {"role": "coordinator", "weight": 0.25},
+          {"role": "shaper", "weight": 0.20},
+          {"role": "plant", "weight": 0.15},
+          {"role": "monitor_evaluator", "weight": 0.15},
+          {"role": "specialist", "weight": 0.15},
+          {"role": "teamworker", "weight": 0.10}
+        ]
+      }
+    },
+    "behavioral_fit_score": {
+      "formula": "sum(context_weight * role_weight) for each role in person_profile",
+      "scale": "0-100",
+      "interpretation": "Measure of behavioral fit to specific context and role"
+    }
+  },
+  "immersive_validation": {
+    "task_weighting_model": {
+      "diagnosis": {
+        "weight": 0.25,
+        "description": "Problem identification and root cause analysis",
+        "time_allocation_minutes": 15
+      },
+      "remediation": {
+        "weight": 0.35,
+        "description": "Implementing solutions and fixes",
+        "time_allocation_minutes": 30
+      },
+      "documentation": {
+        "weight": 0.15,
+        "description": "Writing runbooks, postmortems, knowledge",
+        "time_allocation_minutes": 10
+      },
+      "architecture_critique": {
+        "weight": 0.15,
+        "description": "Evaluating system design, providing feedback",
+        "time_allocation_minutes": 10
+      },
+      "live_troubleshooting": {
+        "weight": 0.10,
+        "description": "Real-time problem-solving under pressure",
+        "time_allocation_minutes": 5
+      }
+    },
+    "dependency_stacking_logic": {
+      "description": "How cascading tasks build on previous performance",
+      "rules": [
+        "Task 2 requires Task 1 to be at proficiency level 2+",
+        "Task 3 requires Task 2 at level 3+",
+        "Final score multiplied by task_completion_ratio",
+        "Failed prerequisite cascades through remaining tasks"
+      ]
+    },
+    "error_impact_scoring": {
+      "critical_miss": {
+        "description": "Fundamental misunderstanding or wrong solution",
+        "multiplier": 0.0,
+        "impact": "No credit for attempted task"
+      },
+      "partial_solution": {
+        "description": "Incomplete or partially correct solution",
+        "multiplier": 0.5,
+        "impact": "Half credit"
+      },
+      "workaround": {
+        "description": "Solution that works but not optimal or temporary",
+        "multiplier": 0.7,
+        "impact": "Reduced credit, flagged for optimization"
+      },
+      "optimal_fix": {
+        "description": "Complete, optimal solution addressing root cause",
+        "multiplier": 1.0,
+        "impact": "Full credit"
+      }
+    },
+    "completion_efficiency": {
+      "description": "Time-based scoring curve",
+      "formula": "base_score * (1 - (time_taken - time_expected) / time_expected) ^ 0.5",
+      "bounds": "min(1.0, max(0.5, result))",
+      "interpretation": "Rewards faster completion without penalizing thorough approaches"
+    },
+    "proof_score_formula": {
+      "description": "Weighted combination of task performance",
+      "formula": "(diagnosis_score * 0.25 + remediation_score * 0.35 + documentation_score * 0.15 + critique_score * 0.15 + live_score * 0.10) * efficiency_multiplier * dependency_multiplier",
+      "scale": "0-100",
+      "interpretation": "Comprehensive measure of practical capability"
+    }
+  },
+  "coherence_model": {
+    "input_scores": [
+      {
+        "id": "declarative_score",
+        "name": "Declarative Score",
+        "source": "CV, resume, profile analysis",
+        "weight": 0.25,
+        "scale": "0-100"
+      },
+      {
+        "id": "behavioral_prediction",
+        "name": "Behavioral Prediction",
+        "source": "Belbin-inspired assessment or interview",
+        "weight": 0.20,
+        "scale": "0-100"
+      },
+      {
+        "id": "lab_proven_score",
+        "name": "Lab Proven Score",
+        "source": "Immersive validation tasks",
+        "weight": 0.55,
+        "scale": "0-100"
+      }
+    ],
+    "coherence_score_formula": {
+      "formula": "(declarative_score * 0.25 + behavioral_prediction * 0.20 + lab_proven_score * 0.55)",
+      "normalization": "min(max(score, 0), 100)",
+      "interpretation": "Overall competency confidence score"
+    },
+    "detection_profiles": [
+      {
+        "name": "Overstatement Risk",
+        "description": "Declared competence significantly exceeds demonstrated ability",
+        "detection_logic": {
+          "condition": "(declarative_score - lab_proven_score) > 25",
+          "flag_severity": "high"
+        },
+        "recommended_action": "Request additional validation; adjust assessment expectations downward",
+        "confidence_threshold": 0.85
+      },
+      {
+        "name": "Underestimated Talent",
+        "description": "Demonstrated ability exceeds declared competence",
+        "detection_logic": {
+          "condition": "(lab_proven_score - declarative_score) > 20",
+          "flag_severity": "medium"
+        },
+        "recommended_action": "Explore reasons for conservative self-assessment; consider expanded opportunities",
+        "confidence_threshold": 0.80
+      },
+      {
+        "name": "High Potential",
+        "description": "Strong lab performance with gaps in specific competencies",
+        "detection_logic": {
+          "condition": "(lab_proven_score > 70) AND (gap_in_domains < 3)",
+          "flag_severity": "low"
+        },
+        "recommended_action": "Target specific domain training; consider for advancement track",
+        "confidence_threshold": 0.75
+      },
+      {
+        "name": "Critical Mismatch",
+        "description": "Role requirements and demonstrated competence diverge significantly",
+        "detection_logic": {
+          "condition": "(role_fit_score < 50) OR (multiple_critical_gaps)",
+          "flag_severity": "critical"
+        },
+        "recommended_action": "Role reassessment required; consider different role alignment",
+        "confidence_threshold": 0.90
+      }
+    ]
+  },
+  "governance": {
+    "auditability_principles": [
+      "All assessments must be traceable to source evidence",
+      "Scoring methodology must be transparent and reproducible",
+      "Assessment dates and reassessment intervals documented",
+      "Appeals process available for disputed assessments",
+      "Assessor credentials and qualifications recorded",
+      "Assessment data retention policy enforced (7 years minimum)",
+      "Changes to assessment standards documented with version control"
+    ],
+    "risk_detection_flags": [
+      {
+        "flag": "assessment_tampering",
+        "detection": "Inconsistent scoring logic or unexplained grade changes",
+        "mitigation": "Audit trail review, assessor interview"
+      },
+      {
+        "flag": "assessor_bias",
+        "detection": "Systematic skew in scoring by assessor or demographic",
+        "mitigation": "Blind assessment protocols, bias training, statistical monitoring"
+      },
+      {
+        "flag": "insufficient_evidence",
+        "detection": "Assessment with <3 independent evidence sources",
+        "mitigation": "Request additional validation before finalizing"
+      },
+      {
+        "flag": "capability_inflation",
+        "detection": "Proficiency claims exceed industry norms for time in role",
+        "mitigation": "Increase lab task difficulty, request references"
+      },
+      {
+        "flag": "concentration_risk",
+        "detection": "Team with overloaded expertise in single person",
+        "mitigation": "Knowledge transfer requirement, crosstrain initiatives"
+      }
+    ],
+    "bias_reduction_logic": [
+      {
+        "bias_type": "Recency bias",
+        "mitigation": "Equal weighting of historical performance; avoid recent-only focus"
+      },
+      {
+        "bias_type": "Halo effect",
+        "mitigation": "Domain-specific assessment; avoid overall competence inference"
+      },
+      {
+        "bias_type": "Confirmation bias",
+        "mitigation": "Require disconfirming evidence; structured assessment protocols"
+      },
+      {
+        "bias_type": "Demographic bias",
+        "mitigation": "Blind assessment where possible; bias monitoring and correction"
+      }
+    ],
+    "compliance_alignment": {
+      "ecf_mapping": {
+        "description": "Alignment with European e-Competence Framework",
+        "framework_version": "3.0",
+        "mapping": {
+          "proficiency_level_1": "e-1 (basic application)",
+          "proficiency_level_2": "e-2 (independent application)",
+          "proficiency_level_3": "e-3 (professional application)",
+          "proficiency_level_4": "e-4 (advanced application)",
+          "proficiency_level_5": "e-5 (expert/strategic)"
+        }
+      },
+      "eqf_mapping": {
+        "description": "Alignment with European Qualifications Framework",
+        "framework_version": "2008",
+        "mapping": {
+          "proficiency_level_1": "EQF 4 (Vocational/Technical)",
+          "proficiency_level_2": "EQF 5 (Higher Vocational)",
+          "proficiency_level_3": "EQF 6 (Bachelor/Applied)",
+          "proficiency_level_4": "EQF 7 (Master/Advanced)",
+          "proficiency_level_5": "EQF 8 (Doctoral/Research)"
+        }
+      },
+      "gdpr_considerations": [
+        "All assessment data is personal data; GDPR processing agreements required",
+        "Data minimization: collect only necessary assessment data",
+        "Data subject rights: assessees have access to assessment data",
+        "Data retention: purge assessment data after 7 years unless legally required",
+        "International transfers: if applicable, SCCs/BCRs for third-country transfers",
+        "Transparency: privacy notice required for all assessees"
+      ]
+    },
+    "transparency_requirements": [
+      "Framework documentation publicly available (this specification)",
+      "Scoring methodologies detailed and documented",
+      "Appeals and dispute resolution process established",
+      "Assessor qualifications and training requirements specified",
+      "Regular third-party audits of assessment accuracy",
+      "Publication of aggregate assessment statistics (anonymized)",
+      "Change log for framework modifications with effective dates"
+    ]
+  },
+  "extensions": {
+    "custom_competency_template": {
+      "id": "string (unique identifier)",
+      "name": "string (display name)",
+      "category": "enum (infrastructure|cloud_native|security|development|data|operations|governance)",
+      "description": "string (purpose and scope)",
+      "key_competencies": [
+        {
+          "name": "string",
+          "description": "string",
+          "observable_behaviors": ["array of strings"],
+          "measurable_outcomes": ["array of strings"]
+        }
+      ],
+      "risk_indicators": ["array of strings"]
+    },
+    "custom_role_template": {
+      "id": "string (unique identifier)",
+      "name": "string (display name)",
+      "category": "enum (infrastructure|cloud|security|development|data|architecture|management)",
+      "description": "string",
+      "competency_requirements": [
+        {
+          "domain_id": "string",
+          "weight": "number (0.0-1.0)",
+          "minimum_level": "number (1-5)"
+        }
+      ]
+    },
+    "v2_roadmap": [
+      "Multi-language framework support (DE, FR, ES, IT)",
+      "Real-time skill graph and dependency analysis",
+      "Predictive skill gap analysis and learning recommendations",
+      "Integration with major LMS platforms",
+      "AI-powered assessment generation based on competency domains",
+      "Enhanced mobile assessment UI",
+      "Competency marketplace integration",
+      "Federated assessment (cross-organization assessments)"
+    ]
+  }
+}

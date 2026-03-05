@@ -1,0 +1,68 @@
+name: "Container Orchestration - Kubernetes"
+id: domain-04
+version: "1.1"
+status: active
+decay_tier: 2
+validity_months: 24
+description: >
+  Kubernetes, Helm, Kustomize, Operators, and container orchestration.
+  The de-facto standard for workload scheduling, scaling, and application
+  lifecycle management in cloud-native environments.
+representative_technologies:
+  - Kubernetes
+  - Helm
+  - Kustomize
+  - Operators
+  - etcd
+proficiency_expectations:
+  L1:
+    summary: "Deploys applications to Kubernetes with guidance"
+    capabilities:
+      - "Deploys applications using kubectl and manifests"
+      - "Understands Pods, Services, and Deployments concepts"
+      - "Manages application configuration with ConfigMaps and Secrets"
+      - "Reads Kubernetes events and logs to troubleshoot issues"
+  L2:
+    summary: "Manages Kubernetes applications independently"
+    capabilities:
+      - "Designs Kubernetes manifests for production workloads"
+      - "Uses Helm charts for application deployment and updates"
+      - "Configures resource requests, limits, and probes"
+      - "Implements stateful workload management with StatefulSets"
+  L3:
+    summary: "Designs complex Kubernetes solutions independently"
+    capabilities:
+      - "Designs multi-replica, multi-zone Kubernetes architectures"
+      - "Implements network policies and service mesh integration"
+      - "Uses Operators for complex application lifecycle management"
+      - "Implements advanced scheduling with taints, tolerations, and affinity"
+  L4:
+    summary: "Architects Kubernetes platforms and standards"
+    capabilities:
+      - "Designs cluster architectures for multi-tenant environments"
+      - "Establishes Kubernetes governance and policy frameworks"
+      - "Evaluates and selects managed Kubernetes services"
+      - "Defines standards for application packaging and deployment"
+  L5:
+    summary: "Advances Kubernetes and container orchestration"
+    capabilities:
+      - "Contributes to Kubernetes or CNCF project development"
+      - "Designs Kubernetes architectures for extreme-scale deployments"
+      - "Recognized as authority in Kubernetes architecture"
+      - "Publishes or speaks on Kubernetes patterns and practices"
+role_relevance:
+  - role: "DevOps Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Cloud Engineer"
+    minimum_level: L2
+    requirement: required
+  - role: "Senior SRE"
+    minimum_level: L3
+    requirement: required
+  - role: "Platform Engineer"
+    minimum_level: L3
+    requirement: required
+  - role: "Cloud Architect"
+    minimum_level: L3
+    requirement: required

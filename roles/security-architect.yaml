@@ -1,0 +1,43 @@
+name: "Security Architect"
+id: role-20
+version: "1.1"
+category: core
+typical_level_range: "L4-L5"
+primary_behaviour: "Guardian"
+secondary_behaviour: "Explorer"
+description: >
+  Designs enterprise security strategies and architectures. Evaluates
+  security technologies, establishes governance frameworks, and drives
+  organizational security transformation. Influences security direction
+  and ensures compliance across the organization.
+domain_requirements:
+  required:
+    - domain: "Security Hardening and Compliance"
+      minimum_level: L4
+    - domain: "Identity and Access Management"
+      minimum_level: L4
+    - domain: "Networking and Protocols"
+      minimum_level: L4
+    - domain: "Cloud Computing (primary provider)"
+      minimum_level: L3
+    - domain: "Linux Systems Administration"
+      minimum_level: L3
+    - domain: "Incident Management"
+      minimum_level: L3
+    - domain: "Infrastructure as Code"
+      minimum_level: L2
+    - domain: "Container Orchestration (Kubernetes)"
+      minimum_level: L3
+    - domain: "Monitoring and Observability"
+      minimum_level: L3
+    - domain: "Database Administration"
+      minimum_level: L2
+  recommended:
+    - domain: "Chaos Engineering and Resilience"
+      minimum_level: L2
+    - domain: "Cost Optimization and FinOps"
+      minimum_level: L1
+behaviour_profile:
+  builder: 0.15
+  guardian: 0.65
+  explorer: 0.20
